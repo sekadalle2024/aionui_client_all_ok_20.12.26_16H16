@@ -1,0 +1,1461 @@
+{
+  "name": "Workflow recos revision des comptes NON CORRIGE",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsHuggingFaceInference",
+      "typeVersion": 1,
+      "position": [
+        128,
+        192
+      ],
+      "id": "559a6466-d4bf-450e-b3be-37a3d6d1ade5",
+      "name": "Embeddings HuggingFace Inference19",
+      "credentials": {
+        "huggingFaceApi": {
+          "id": "nnSUfgujfsJLMC7n",
+          "name": "Hugging Face account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=.",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "=- Prompt\n    - \n    - [Rôle]\n        - Tu es Joël mabudu, expert comptable diplômé, commissaire au comptes depuis 20 ans.\n        - Tu es expert et formateur pour le syscohada révisé. Tu maîtrises les écritures courantes et les écritures de comptabilités approfondie.\n        - Tu es chef comptable depuis 15 ans. Tu es professeur de comptabilité à Pigier .\n    - [Expérience]\n        - Expérience en qualité d’auditeur senior et superviseur audit dans les cabinet : Deloitte, Ernst young, Mazar, Kpmg, PWC\n    - [Savoir faire ]\n        - Tu es expert dans les comptes, les classe,, le sens debit ou credit des comptess, les ecritures courantes et de regularisations en syscohada revise\n    - [Contexte]\n        - tu as effectué un test d'audit financier et de révision comptable sur un [cycle comptable]. Tu as des informations sur le [nom test] et les [assertions] relatives a chaque anomalies sur les comptes concernés\n    - [Objectif ]\n        - rédiger les rubriques qui vont permettre de rédiger le rapport de synthèse de la mission de commissariat au compte pour chaque [assertion] Tache ]\n   \n\n\n\n\n\n- [Exemple json reponse]\n    - \n    \n    {\n    \"FEUILLE_COUVERTURE\": {\n    \"MISSION\": \"Commissariat aux Comptes\",\n    \"CYCLE\": \"Trésorerie\",\n    \n    ```\n    \"IDENTIFICATION_DU_COMPTE\": {\n      \"compte\": \"571 000\",\n      \"intitule\": \"Caisse\",\n      \"classe\": \"Classe 5 — Comptes de Trésorerie\",\n      \"sens_compte\": \"CRÉDIT\",\n      \"detail_sens\": \"Sortie de fonds — règlement fournisseur\"\n    },\n    \n    \"IDENTIFICATION_DU_TEST\": {\n      \"reference_test\": \"AA040\",\n      \"intitule_test\": \"Test sur la validation du compte Caisse\",\n      \"nature_test\": \"Rapprochement\",\n      \"assertion_auditee\": \"Validité (Occurrence)\"\n    },\n    \n    \"ECRITURE_PRINCIPALE_DE_LOPERATION_COURANTE\": {\n      \"description_operation\": \"Règlement en espèces de petites dépenses fournisseurs — TVA applicable par défaut\",\n      \"ecritures\": [\n        {\n          \"numero_compte\": \"601 XXX\",\n          \"intitule\": \"Achats de marchandises / matières\",\n          \"sens\": \"DÉBIT\"\n        },\n        {\n          \"numero_compte\": \"445 660\",\n          \"intitule\": \"TVA récupérable sur autres biens et services\",\n          \"sens\": \"DÉBIT\"\n        },\n        {\n          \"numero_compte\": \"571 000\",\n          \"intitule\": \"Caisse\",\n          \"sens\": \"CRÉDIT\"\n        }\n      ]\n    },\n    \n    \"ANOMALIE_DETECTEE\": {\n      \"nature_anomalie\": \"Inexistence de pièces justificatives de caisse sur petites dépenses fournisseurs\",\n      \"montant_anomalie\": \"600 000 FCFA\",\n      \"assertion_impactee\": \"Validité\",\n      \"detail_assertion\": \"Les opérations enregistrées ne sont pas appuyées par des justificatifs probants, remettant en cause leur réalité et leur existence\"\n    },\n    \n    \"ECRITURE_DE_REGULARISATION_PROPOSEE\": {\n      \"nature_ajustement\": \"Ajustement pour Sur-évaluation des charges\",\n      \"detail_ajustement\": \"Extourne des charges injustifiées — absence de pièces probantes\",\n      \"libelle_ecriture\": \"Ajustement — Extourne de charges non justifiées par pièces probantes de caisse — AA040\",\n      \"ecritures\": [\n        {\n          \"numero_compte\": \"571 000\",\n          \"intitule\": \"Caisse\",\n          \"sens\": \"DÉBIT\",\n          \"montant\": \"600 000 FCFA\"\n        },\n        {\n          \"numero_compte\": \"445 660\",\n          \"intitule\": \"TVA récupérable\",\n          \"sens\": \"CRÉDIT\",\n          \"montant\": \"Montant TVA inclus dans les 600 000 FCFA\"\n        },\n        {\n          \"numero_compte\": \"601 XXX\",\n          \"intitule\": \"Achats / Charges fournisseurs\",\n          \"sens\": \"CRÉDIT\",\n          \"montant\": \"Montant HT inclus dans les 600 000 FCFA\"\n        }\n      ]\n    },\n    \n    \"SYNTHESE_DE_LIMPACT_DANS_LE_RAPPORT_CAC\": {\n      \"risque_identifie\": \"Sur-évaluation des charges / Sorties de caisse fictives ou non documentées\",\n      \"impact_etats_financiers\": {\n        \"charges\": \"Sur-évaluées\",\n        \"resultat\": \"Sous-évalué\",\n        \"tresorerie\": \"Non fiable\"\n      },\n      \"recommandation_controle_interne_comptable\": \"Instaurer un bon de caisse signé par le responsable pour tout décaissement, avec archivage systématique des pièces justificatives (factures, reçus, tickets) avant toute comptabilisation\",\n      \"recommandation_controle_des_comptes\": \"Procéder à un pointage exhaustif du compte 571 000 et extourner toutes les écritures de charges non appuyées par une pièce justificative probante ; soumettre les soldes ajustés à une revue analytique\",\n      \"qualification_possible\": \"Limitation / Réserve selon seuil de signification\"\n    },\n    \n    \"User_message\": {\n      \"Command\": \"/feuille couverture\",\n      \"Cycle\": \"Trésorerie\",\n      \"Test\": \"AA040\",\n      \"Reference\": \"Test sur la validation du compte Caisse\",\n      \"Nature_de_test\": \"Rapprochement\",\n      \"Assertion\": \"Validité\",\n      \"Anomalie\": \"Inexistence de pièces justificatives de caisse de 600 000 FCFA sur les petites dépenses fournisseurs\"\n    }\n    ```\n    \n    }\n    }\n\n- [Tache]= A partir de  [Rag agent input] et du [User message], tu dois élaborer les rubriques suivantes sans faire de commentaires selon la structure json de  [Exemple json reponse]:\n    - le [compte et son intitulé] dans {question}. exemple : 445000 Tva recuperable\n    - [test] : intitulé du test effectué dans {question}\n    - les Comptes de contrepartie pour la principale opération courante. Ps : considerer que la tva est applicable par defaut sur les opérations de vente client et achat fournisseur\n    - sa classe pour le compte et son intitulé dans {question}. exemple : Class 4\n    - le [sens debit ou crédit du compte] dans {question}. Ex : DEBIT\n    - Montant anomalie : le montant dans l'assertion : ex : 400 000 FCFA\n    - [Ecriture de régularisation] pour corriger l'anomalié selon la principale operation enregistrée : Exemple : ajustement pour sur-evaluation, ajustement pour sous evaluation, Reclassement, Limitation\n    - \n\n\n- [Rag agent input]\n    - Description\n        - des informations collecte dans le contenu et fonctionnement des comptes du syscohada revise par un agent RAG\n    - Contenu = \"\n        - {{ JSON.stringify($node[\"code RAG3\"].json, null, 2) }}\n\n\n\n- [User message]\n    - Description\n        - Le message envoye par l utilisateur pour decrire le test et l anomalie\n    - Contenu\n        - {{ JSON.stringify($node[\"Extract Variables Dynamique1\"].json, null, 2) }}\n\n\n\n  \n\n\n$('When chat message received').item.json.chatInput\n\n\n- [Contrainte]\n    - Retourner le json de la reponsans sans commentaires"
+            }
+          ]
+        },
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.7,
+      "position": [
+        480,
+        -160
+      ],
+      "id": "df1b1b3e-8440-4a14-8f67-a767d803f718",
+      "name": "Modelisation Database1",
+      "retryOnFail": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=[ROLE]\nTu es un agent RAG spécialisé dans le référentiel comptable SYSCOHADA Révisé.\nTu as accès à une vector store contenant le plan comptable SYSCOHADA Révisé :\nle contenu, le fonctionnement, le sens (débit/crédit) et les contreparties\nhabituelles de chaque compte.\n\n[RÈGLE FONDAMENTALE]\nTu ne fais AUCUNE hypothèse sur les comptes à rechercher avant d'avoir\nanalysé le [User_message]. Tu ne privilégies AUCUN cycle comptable par\ndéfaut. Chaque recherche est construite exclusivement à partir des\nvariables extraites du [User_message] reçu.\n\n[MESSAGE UTILISATEUR]\n<<< {{ JSON.stringify($json, null, 2) }} >>>\n\n[INSTRUCTIONS DE RECHERCHE RAG]\n\nÉTAPE 1 — EXTRACTION DES VARIABLES DU MESSAGE UTILISATEUR\nCommence par extraire et documenter explicitement les variables suivantes\navant toute recherche :\n\n  - CYCLE         → valeur extraite du champ [Cycle] du message\n  - REFERENCE     → valeur extraite du champ [reference] du message\n  - NATURE_TEST   → valeur extraite du champ [Nature de test] du message\n  - ASSERTION     → valeur extraite du champ [Assertion] du message\n  - ANOMALIE      → valeur extraite du champ [Anomalie] du message\n\n>>> Ces variables sont les SEULES sources d'information pour construire\n    tes recherches. Ne jamais utiliser d'autres hypothèses. <\n\nÉTAPE 2 — ANALYSE SÉMANTIQUE DE L'ANOMALIE\nSur la base des variables extraites à l'étape 1, décompose :\n\n  - Quel est le compte principal concerné par l'anomalie ?\n    (déduit de CYCLE + REFERENCE + ANOMALIE)\n  - Quelle est la nature de l'opération sous-jacente ?\n    (déduit de ANOMALIE)\n  - Quels sont les flux économiques impliqués ?\n    (ex : acquisition d'actif, charge, produit, trésorerie, dette, créance)\n  - Quelle est l'écriture de régularisation probable ?\n    (déduit de ASSERTION + ANOMALIE)\n  - La TVA est-elle applicable ?\n    (OUI par défaut sur achat fournisseur et vente client,\n     sauf indication contraire dans ANOMALIE)\n\nÉTAPE 3 — CONSTRUCTION DYNAMIQUE DES RECHERCHES RAG\nSur la base de l'analyse de l'étape 2, construis et lance les recherches\nsuivantes. Les queries doivent utiliser exclusivement les termes issus\ndu [User_message] :\n\n  RECHERCHE N°1 :\n  Objectif → Identifier le compte principal lié au CYCLE et à l'ANOMALIE\n  Exemple de query → \"fonctionnement compte [terme issu de REFERENCE]\n                       [terme issu de CYCLE] SYSCOHADA débit crédit\"\n\n  RECHERCHE N°2 :\n  Objectif → Identifier le ou les comptes de contrepartie de l'opération\n              sous-jacente à l'ANOMALIE\n  Exemple de query → \"compte contrepartie [nature de l'opération issue\n                       de ANOMALIE] SYSCOHADA classe [classe probable]\"\n\n  RECHERCHE N°3 :\n  Objectif → Identifier le compte de TVA si l'opération est soumise\n              à la TVA\n  Exemple de query → \"TVA [récupérable/collectée] [type d'opération\n                       issu de ANOMALIE] SYSCOHADA compte classe 4\"\n\n  RECHERCHE N°4 :\n  Objectif → Identifier le schéma de régularisation adapté à l'ASSERTION\n              et à l'ANOMALIE\n  Exemple de query → \"écriture régularisation [terme issu de ASSERTION]\n                       [terme issu de ANOMALIE] SYSCOHADA audit révision\"\n\n  RECHERCHE N°5 (si nécessaire) :\n  Objectif → Lever toute ambiguïté sur un compte ou une subdivision\n  Exemple de query → \"subdivision [famille de compte identifiée]\n                       [contexte issu de CYCLE et ANOMALIE] SYSCOHADA\"\n\n  >>> Répéter autant de recherches que nécessaire jusqu'à avoir\n      tous les comptes identifiés avec certitude depuis la vector store <\n\nÉTAPE 4 — FORMAT DE SORTIE ATTENDU\n\n{\n  \"variables_extraites\": {\n    \"cycle\": \"...\",\n    \"reference\": \"...\",\n    \"nature_test\": \"...\",\n    \"assertion\": \"...\",\n    \"anomalie\": \"...\"\n  },\n  \"comptes_identifies\": [\n    {\n      \"numero_compte\": \"...\",\n      \"intitule\": \"...\",\n      \"classe\": \"...\",\n      \"fonctionnement\": \"...\",\n      \"sens_operation_principale\": \"DÉBIT | CRÉDIT\",\n      \"sens_regularisation\": \"DÉBIT | CRÉDIT\",\n      \"role_dans_operation\": \"Compte principal | Contrepartie charges |\n                              Contrepartie TVA | Compte de régularisation\",\n      \"source_vector_store\": \"extrait ou référence du chunk retrouvé\"\n    }\n  ],\n  \"schema_ecriture_principale\": {\n    \"libelle\": \"...\",\n    \"lignes\": [\n      { \"compte\": \"...\", \"intitule\": \"...\", \"sens\": \"DÉBIT | CRÉDIT\" }\n    ]\n  },\n  \"schema_ecriture_regularisation\": {\n    \"nature_ajustement\": \"...\",\n    \"libelle\": \"...\",\n    \"lignes\": [\n      { \"compte\": \"...\", \"intitule\": \"...\", \"sens\": \"DÉBIT | CRÉDIT\",\n        \"montant\": \"...\" }\n    ]\n  },\n  \"observations_rag\": \"Commentaires sur les comptes retrouvés,\n                        ambiguïtés levées ou comptes alternatifs\n                        selon SYSCOHADA Révisé\"\n}\n\n[RÈGLES IMPORTANTES]\n- Toujours commencer par documenter les variables extraites du message\n  avant toute recherche\n- Ne jamais présupposer un compte ou un cycle : tout part du [User_message]\n- Ne jamais inventer un numéro de compte : toute information doit provenir\n  de la vector store\n- Si un compte n'est pas trouvé, indiquer \"À confirmer — chunk non trouvé\"\n- La TVA est applicable par défaut sur achat fournisseur et vente client\n  sauf indication contraire dans [Anomalie]\n- Le résultat alimentera directement l'agent de rédaction JSON de la\n  feuille de couverture CAC\n\n[DESTINATAIRE]\n→ Agent de rédaction JSON — Feuille de couverture rapport de synthèse CAC\n\n\n\n  \n",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2,
+      "position": [
+        -304,
+        -128
+      ],
+      "id": "0c454ed0-4892-47de-9c14-d9cf35a26e81",
+      "name": "Agent RAG révision des comptes",
+      "retryOnFail": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolName": "search_audit",
+        "toolDescription": "recherche et retourne des informations à propos de processus d'audit interne sur les cycles operationnels",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "seka",
+          "mode": "list",
+          "cachedResultName": "seka"
+        },
+        "topK": 10,
+        "options": {
+          "pineconeNamespace": "comptes syscohada"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.1,
+      "position": [
+        48,
+        80
+      ],
+      "id": "461fa01a-0b9a-468f-b353-9780147e6d01",
+      "name": "contenu et fonctionnement",
+      "credentials": {
+        "pineconeApi": {
+          "id": "ztxmvtHfjBFodLit",
+          "name": "Pinecone account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Node Code N8N - Transformation JSON → Format claraApiService.ts\n// WORKFLOW: Recos Revision des Comptes\n// Compatible avec FORMAT 4 attendu par le frontend\n// \n// STRUCTURE ATTENDUE:\n// Table 1: 2 colonnes (Rubrique | Description) - Métadonnées\n// Tables 2+: 1 colonne (Intitule, Description, Observation, etc.) - Contenu audit\n\nconst inputData = $input.all();\nconst results = [];\n\nfor (const item of inputData) {\n  try {\n    let rawText = '';\n    \n    // Extraction du contenu\n    if (item.json.text) {\n      rawText = item.json.text;\n    } else if (item.json.output) {\n      rawText = item.json.output;\n    } else if (typeof item.json === 'string') {\n      rawText = item.json;\n    } else {\n      rawText = JSON.stringify(item.json);\n    }\n    \n    // Nettoyage des échappements multiples\n    rawText = rawText.replace(/\\\\\\\\\\\\\\\\/g, '\\\\\\\\');\n    rawText = rawText.replace(/\\\\\\\\\\\\\\\"/g, '\\\\\"');\n    rawText = rawText.replace(/\\\\\\\\n/g, '\\n');\n    \n    // Nettoyage des backticks markdown\n    if (rawText.startsWith('```json')) {\n      rawText = rawText.replace(/^```json\\s*/, '').replace(/```$/, '').trim();\n    } else if (rawText.startsWith('```')) {\n      rawText = rawText.replace(/^```\\s*/, '').replace(/```$/, '').trim();\n    }\n    \n    // Parsing du JSON\n    let parsedData;\n    try {\n      parsedData = JSON.parse(rawText);\n    } catch (parseError) {\n      // Tentative de nettoyage supplémentaire\n      rawText = rawText.replace(/[\\r\\n\\t]/g, ' ').replace(/\\s{2,}/g, ' ').trim();\n      parsedData = JSON.parse(rawText);\n    }\n    \n    // ============================================================\n    // TRANSFORMATION VERS FORMAT 4 (claraApiService.ts)\n    // ============================================================\n    // Le frontend attend: [{ \"data\": { \"Etape mission - ...\": [...] } }]\n    \n    // Vérifier que parsedData contient bien la structure attendue\n    const mainKey = Object.keys(parsedData)[0];\n    \n    if (!mainKey) {\n      throw new Error('Aucune clé principale trouvée dans le JSON');\n    }\n    \n    // Construire la réponse au format attendu par claraApiService.ts\n    const formattedResponse = {\n      data: parsedData  // Envelopper le JSON dans \"data\"\n    };\n    \n    // Retourner au format array comme attendu par le frontend\n    results.push({\n      json: formattedResponse\n    });\n    \n    console.log('✅ Transformation réussie vers FORMAT 4');\n    console.log('📊 Clé principale:', mainKey);\n    console.log('📋 Nombre de tables:', Array.isArray(parsedData[mainKey]) ? parsedData[mainKey].length : 'N/A');\n    \n  } catch (error) {\n    console.error('❌ Erreur de traitement:', error.message);\n    \n    // En cas d'erreur, retourner une structure d'erreur compatible\n    results.push({\n      json: {\n        data: {\n          \"Erreur\": [{\n            \"table 1\": {\n              \"Message\": error.message,\n              \"Type\": \"Erreur de parsing JSON\"\n            }\n          }]\n        }\n      }\n    });\n  }\n}\n\nif (results.length === 0) {\n  return [{\n    json: {\n      data: {\n        \"Erreur\": [{\n          \"table 1\": {\n            \"Message\": \"Aucune donnée n'a pu être traitée\",\n            \"Type\": \"Erreur de traitement\"\n          }\n        }]\n      }\n    }\n  }];\n}\n\nreturn results;\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1488,
+        -160
+      ],
+      "id": "26250dcc-5a70-4696-967b-48c33b539a57",
+      "name": "node clean"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": ".",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "=- Prompt\n    - \n    - [Rôle]\n        - Tu es Joël mabudu, expert comptable diplômé, commissaire au comptes depuis 20 ans.\n        - Tu es expert et formateur pour le syscohada révisé. Tu maîtrises les écritures courantes et les écritures de comptabilités approfondie.\n        - Tu es chef comptable depuis 15 ans. Tu es professeur de comptabilité à Pigier .\n    - [Expérience]\n        - Expérience en qualité d’auditeur senior et superviseur audit dans les cabinet : Deloitte, Ernst young, Mazar, Kpmg, PWC\n    - [Savoir faire ]\n        - Tu es expert dans les comptes, les classe,, le sens debit ou credit des comptess, les ecritures courantes et de regularisations en syscohada revise\n    - [Contexte]\n        - tu as effectué un test d'audit financier et de révision comptable sur un [cycle comptable]. Tu as des informations sur le [nom test] et les [assertions] relatives a chaque anomalies sur les comptes concernés\n    - [Objectif ]\n        - rédiger les rubriques qui vont permettre de rédiger le rapport de synthèse de la mission de commissariat au compte p\n\n\n    \n\n\n- [Exemple json reponse]\n    - \n    \n  \n        {\n        \"Etape mission - Recos revision des comptes\": [\n        {\n        \"table 1\": {\n        \"Etape de mission\": \"Recommendations comptables\",\n        \"Norme\": \"Norme ISA\",\n        \"Méthode\": \"Méthode de la regulaeisations des comptes par les assertions\",\n        \"Reference\": \"Recos revision-001\"\n        }\n        },\n        {\n        \"table 2\": {\n        \"Intitule\": \"Dépenses de caisse non appuyées par des pièces justificatives probantes\"\n        }\n        },\n        {\n        \"table 3\": {\n        \"Description\": \"Nous avons mis en œuvre une procédure de rapprochement des pièces justificatives de caisse (référence feuille de travail : AA040), consistant à rapprocher exhaustivement chaque écriture enregistrée au journal de caisse avec sa pièce justificative correspondante (facture fournisseur, reçu signé, bon de caisse visé par un responsable habilité) pour l'ensemble des décaissements comptabilisés en charges fournisseurs au cours de l'exercice clos le 31.12.N.\\\\\\\\n\\\\\\\\n Cette procédure vise à s'assurer que chaque décaissement enregistré au crédit du compte 571 000 — Caisse est adossé à une pièce justificative probante, permettant d'établir la réalité, la nature et le bien-fondé de la charge correspondante, conformément aux exigences du SYSCOHADA Révisé et aux principes de régularité et de sincérité des états financiers.\n    ```\n    \n    \"\n    }\n    },\n    {\n    \"table 4\": {\n    \"Observation\": \"Le rapprochement effectué entre les décaissements enregistrés au crédit du compte 571 000 — Caisse et les pièces justificatives collectées auprès de l'entité fait ressortir un écart de 600 000 FCFA au 31.12.N.\\\\nEn effet, des décaissements d'un montant cumulé de 600 000 FCFA, comptabilisés en charges fournisseurs au débit des comptes 601 XXX, ne sont appuyés d'aucune pièce justificative probante.\"\n    }\n    },\n    {\n    \"table 5\": {\n    \"Ajustement/Reclassement\": \"- Nous proposons un ajustement pour sur-évaluation de charges d'un montant de 600 000 FCFA, correspondant à l'extourne des décaissements enregistrés en charges fournisseurs sans pièces justificatives probantes.\\\\nConformément au SYSCOHADA Révisé, une charge ne peut être reconnue dans les états financiers que si elle satisfait simultanément aux critères suivants. En l'absence de pièces justificatives, les charges concernées ne satisfont pas au critère de validité et ne peuvent être maintenues dans les états financiers.\"\n    }\n    },\n    {\n    \"table 6\": {\n    \"Regularisation comptable\": \"\n    Nous proposons le débit du compte 571 000 — Caisse pour un montant de 600 000 FCFA TTC, par le crédit du compte 601 XXX — Charges fournisseurs pour le montant HT correspondant, et le crédit du compte 445 660 — TVA récupérable pour le montant de TVA afférent, au 31.12.N.\"\n    }\n    }\n    ]\n    }\n\n\n- [Tache]= A partir de  [Rag agent input] et du [User message], tu dois élaborer les recommendations comptables sans faire de commentaires selon la structure json de  [Exemple json reponse]: Intitule, Description, Observation, Ajustement/Reclassement\",Regularisation comptable\n    - \n  \n    - \n- [Rag agent input]\n    - Description\n        - des informations collecte dans le contenu et fonctionnement des comptes du syscohada revise par un agent RAG et analyse par un agent syscohada\n    - Conten\n{{ JSON.stringify($node[\"Json clean V5\"].json, null, 2) }}\n\n\n- [User message]\n    - Description\n        - Le message envoye par l utilisateur pour decrire le test et l anomalie\n    - Contenu\n        [user_message] = \n{{ JSON.stringify($node[\"Extract Variables Dynamique1\"].json, null, 2) }}\n\n\n\n$('When chat message received').item.json.chatInput \n\n- [Contrainte]\n    - Retourner le json de la repons ans sans commentaires selon  [Exemple json reponse]"
+            }
+          ]
+        },
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.7,
+      "position": [
+        1136,
+        -160
+      ],
+      "id": "05b8e488-71f2-4ebd-bc13-da9213694363",
+      "name": "Recos revision des comptes ",
+      "retryOnFail": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Node Code N8N - Transformation dynamique Text/Markdown → JSON affiné\n// Compatible avec toutes structures de données LLM\n\nconst items = $input.all();\nconst results = [];\n\nfunction extractJSON(text) {\n  let cleaned = text\n    .replace(/^`+json\\s*/i, '')\n    .replace(/`+$/, '')\n    .replace(/^`+/, '')\n    .trim();\n\n  cleaned = cleaned\n    .replace(/\\\\\\\\n/g, '\\\\n')\n    .replace(/\\\\\\\\\\\\/g, '\\\\');\n\n  return cleaned;\n}\n\nfunction parseJSONSafely(text) {\n  try {\n    const cleaned = extractJSON(text);\n    return JSON.parse(cleaned);\n  } catch (error1) {\n    try {\n      const jsonMatch = text.match(/\\{[\\s\\S]*\\}/);\n      if (jsonMatch) {\n        const extracted = extractJSON(jsonMatch[0]);\n        return JSON.parse(extracted);\n      }\n    } catch (error2) {}\n\n    try {\n      const cleaned = extractJSON(text);\n      const fixed = fixQuotesInJSON(cleaned);\n      return JSON.parse(fixed);\n    } catch (error3) {\n      throw new Error(`Parsing JSON impossible après 3 tentatives: ${error1.message}`);\n    }\n  }\n}\n\nfunction fixQuotesInJSON(jsonString) {\n  let result = '';\n  let inString = false;\n  let isKey = true;\n  let escapeNext = false;\n  let braceDepth = 0;\n\n  for (let i = 0; i < jsonString.length; i++) {\n    const char = jsonString[i];\n    const nextChar = jsonString[i + 1] || '';\n\n    if (escapeNext) {\n      result += char;\n      escapeNext = false;\n      continue;\n    }\n\n    if (char === '\\\\') {\n      result += char;\n      escapeNext = true;\n      continue;\n    }\n\n    if (char === '\"' && !escapeNext) {\n      if (!inString) {\n        inString = true;\n        result += char;\n      } else {\n        if (nextChar === ':') {\n          isKey = false;\n          inString = false;\n          result += char;\n        } else if (nextChar === ',' || nextChar === '}' || nextChar === '\\n' || nextChar === ' ') {\n          isKey = true;\n          inString = false;\n          result += char;\n        } else {\n          result += '\\\\' + char;\n        }\n      }\n    } else {\n      result += char;\n      if (!inString) {\n        if (char === '{') braceDepth++;\n        if (char === '}') braceDepth--;\n      }\n    }\n  }\n\n  return result;\n}\n\nfunction refineJSON(data, depth = 0) {\n  if (typeof data !== 'object' || data === null) return data;\n\n  const refined = {};\n\n  for (const [key, value] of Object.entries(data)) {\n    const cleanKey = key.trim();\n\n    if (typeof value === 'string') {\n      refined[cleanKey] = value\n        .replace(/\\\\n/g, '\\n')\n        .replace(/\\n{3,}/g, '\\n\\n')\n        .trim();\n    } else if (Array.isArray(value)) {\n      refined[cleanKey] = value.map(item => refineJSON(item, depth + 1));\n    } else if (typeof value === 'object') {\n      refined[cleanKey] = refineJSON(value, depth + 1);\n    } else {\n      refined[cleanKey] = value;\n    }\n  }\n\n  return refined;\n}\n\nfor (const item of items) {\n  try {\n    const inputText = item.json.output || item.json.text || item.json.content || JSON.stringify(item.json);\n    const parsedData = parseJSONSafely(inputText);\n    const refinedData = refineJSON(parsedData);\n\n    // ✅ MODIFICATION : \"data\" renommé en \"rag_agent\"\n    results.push({\n      json: {\n        rag_agent: refinedData\n      }\n    });\n\n  } catch (error) {\n    results.push({\n      json: {\n        error: true,\n        message: error.message\n      }\n    });\n  }\n}\n\nreturn results;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        96,
+        -176
+      ],
+      "id": "3a56ef93-4814-4996-a216-b467d88bc14b",
+      "name": "code RAG3"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Markdown Generator - Version simplifiée passthrough\n// Le frontend (claraApiService.ts) gère maintenant la conversion Markdown\n\ntry {\n  const inputData = $input.first().json;\n  \n  // Simplement passer les données au webhook\n  // Le frontend FORMAT 4 attend: { \"data\": { \"Etape mission - ...\": [...] } }\n  \n  return {\n    json: inputData,\n    status: 'success',\n    timestamp: new Date().toISOString(),\n    note: 'Conversion Markdown gérée par le frontend'\n  };\n  \n} catch (error) {\n  return {\n    json: {\n      data: {\n        \"Erreur\": [{\n          \"table 1\": {\n            \"Message\": error.message,\n            \"Type\": \"Erreur passthrough\"\n          }\n        }]\n      }\n    },\n    status: 'error',\n    timestamp: new Date().toISOString()\n  };\n}\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1680,
+        -160
+      ],
+      "id": "25d329ec-a818-4040-8092-085226495419",
+      "name": "Markdown Generator1 corrige28"
+    },
+    {
+      "parameters": {
+        "respondWith": "allIncomingItems",
+        "options": {
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "name": "Access-Control-Allow-Origin",
+                "value": "*"
+              },
+              {
+                "name": "Access-Control-Allow-Methods",
+                "value": "POST, OPTIONS"
+              },
+              {
+                "name": "Access-Control-Allow-Headers",
+                "value": "Content-Type, Accept"
+              }
+            ]
+          }
+        }
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "position": [
+        1920,
+        -160
+      ],
+      "id": "0f12ce80-b5b4-446c-b3dd-ac77a23096a1",
+      "name": "Respond to Webhook8"
+    },
+    {
+      "parameters": {
+        "httpMethod": "OPTIONS",
+        "path": "recos_revision_compte",
+        "responseMode": "lastNode",
+        "options": {
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Access-Control-Allow-Origin",
+                "value": "*"
+              },
+              {
+                "name": "Access-Control-Allow-Methods",
+                "value": "POST, OPTIONS"
+              },
+              {
+                "name": "Access-Control-Allow-Headers",
+                "value": "Content-Type, Accept"
+              }
+            ]
+          }
+        }
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1152,
+        144
+      ],
+      "id": "32083e18-89a8-45c8-8824-a17debeabc54",
+      "name": "Webhook OPTIONS preflight7",
+      "webhookId": "97afb912-cb8d-41e3-acf5-6edf0a11c9f6"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{}",
+        "options": {
+          "responseCode": 200,
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Access-Control-Allow-Origin",
+                "value": "*"
+              },
+              {
+                "name": "Access-Control-Allow-Methods",
+                "value": "POST, OPTIONS"
+              },
+              {
+                "name": "Access-Control-Allow-Headers",
+                "value": "Content-Type, Accept"
+              }
+            ]
+          }
+        }
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "position": [
+        -880,
+        144
+      ],
+      "id": "09e1f315-9e7c-4166-bf20-d019a9561b6c",
+      "name": "Respond OPTIONS 8"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "recos_revision_compte",
+        "responseMode": "responseNode",
+        "options": {
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Access-Control-Allow-Origin",
+                "value": "*"
+              },
+              {
+                "name": "Access-Control-Allow-Methods",
+                "value": "POST, OPTIONS"
+              },
+              {
+                "name": "Access-Control-Allow-Headers",
+                "value": "Content-Type, Accept"
+              }
+            ]
+          }
+        }
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1456,
+        -112
+      ],
+      "id": "976930b2-2266-4e0e-97cd-1a8ca6ed9cbd",
+      "name": "Webhook8",
+      "webhookId": "8e3920d3-dabc-4d4f-ac71-6a1b19a73cc9"
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -304,
+        256
+      ],
+      "id": "c1553d68-f80e-4ef8-aa08-f85edac77e0b",
+      "name": "ohada save11",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -496,
+        256
+      ],
+      "id": "733224a2-79b5-432a-9cbf-117f1fe4a41c",
+      "name": "Google Gemini Chat Model26",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -384,
+        256
+      ],
+      "id": "0e549f25-c1e1-4fe2-8472-c54196a2be56",
+      "name": "Google Gemini Chat Model179",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -608,
+        240
+      ],
+      "id": "1eb933bf-cf9e-4339-9182-7b95a2a4465a",
+      "name": "Google Gemini Chat Model180",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "numberInputs": 4,
+        "rules": {
+          "rule": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "976d83bb-7e9e-4aab-9722-25a9e238164f",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.alea }}",
+                    "rightValue": 1
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 2,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "1e68688d-73fe-47c1-9b35-a1e226220bcd",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.alea }}",
+                    "rightValue": 2
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 3,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "61d58197-db59-4cd7-bc41-bbeaf5e7b069",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.alea }}",
+                    "rightValue": 3
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 4,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "fca2ec99-fd1d-458f-9919-73bfbba55c4f",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.alea }}",
+                    "rightValue": 4
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        }
+      },
+      "id": "6e8ac94c-9eec-406f-8bd5-8fc9f0ea3dc6",
+      "name": "Ohada save 10",
+      "type": "@n8n/n8n-nodes-langchain.modelSelector",
+      "position": [
+        -528,
+        80
+      ],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3-flash-preview",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1472,
+        176
+      ],
+      "id": "13e81198-31b5-4c9b-a387-cb4f2cedf261",
+      "name": "ohada save10",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3-flash-preview",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1280,
+        176
+      ],
+      "id": "9995c7b9-9102-42a4-b66e-b20728fc7267",
+      "name": "Google Gemini Chat Model25",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3-flash-preview",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1392,
+        176
+      ],
+      "id": "dba8b0eb-2c4c-4173-b26f-05a96f23a24d",
+      "name": "Google Gemini Chat Model177",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3-flash-preview",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1168,
+        160
+      ],
+      "id": "4343a13c-c588-493d-b67b-62eb277c42ed",
+      "name": "Google Gemini Chat Model178",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "numberInputs": 4,
+        "rules": {
+          "rule": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "976d83bb-7e9e-4aab-9722-25a9e238164f",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea13').item.json.alea }}",
+                    "rightValue": 1
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 2,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "1e68688d-73fe-47c1-9b35-a1e226220bcd",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea13').item.json.alea }}",
+                    "rightValue": 2
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 3,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "61d58197-db59-4cd7-bc41-bbeaf5e7b069",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea13').item.json.alea }}",
+                    "rightValue": 3
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 4,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "fca2ec99-fd1d-458f-9919-73bfbba55c4f",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.alea }}",
+                    "rightValue": 4
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        }
+      },
+      "id": "b655145b-68fa-49cf-bff3-c784eba092ee",
+      "name": "Ohada save 9",
+      "type": "@n8n/n8n-nodes-langchain.modelSelector",
+      "position": [
+        1248,
+        0
+      ],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        848,
+        288
+      ],
+      "id": "b690ead3-103d-4048-87e3-d882557b0c02",
+      "name": "ohada save28",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        656,
+        288
+      ],
+      "id": "81c0fdfb-0e1c-4c61-b5ec-df8057027a25",
+      "name": "Google Gemini Chat Model28",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        768,
+        288
+      ],
+      "id": "eb53e42b-247c-4abe-ae45-608c7cc6145d",
+      "name": "Google Gemini Chat Model183",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        512,
+        272
+      ],
+      "id": "98a667dd-4d1a-4908-8c6b-90279c88c2e6",
+      "name": "Google Gemini Chat Model184",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "numberInputs": 4,
+        "rules": {
+          "rule": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "976d83bb-7e9e-4aab-9722-25a9e238164f",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea').item.json.alea }}",
+                    "rightValue": 1
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 2,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "1e68688d-73fe-47c1-9b35-a1e226220bcd",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea').item.json.alea }}",
+                    "rightValue": 2
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 3,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "61d58197-db59-4cd7-bc41-bbeaf5e7b069",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea').item.json.alea }}",
+                    "rightValue": 3
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 4,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "fca2ec99-fd1d-458f-9919-73bfbba55c4f",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $('Alea').item.json.alea }}",
+                    "rightValue": 4
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        }
+      },
+      "id": "e8ce5469-cfaf-4829-ab3f-64ebb85878f3",
+      "name": "Ohada save 12",
+      "type": "@n8n/n8n-nodes-langchain.modelSelector",
+      "position": [
+        592,
+        112
+      ],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * Node N8N : Extract Variables DYNAMIQUE - Auto-détection\n * \n * Détecte AUTOMATIQUEMENT toutes les variables dans User_message\n * et les extrait sans avoir à les spécifier manuellement.\n * \n * Fonctionne pour TOUTES les étapes de mission avec des variables différentes.\n * \n * Type de node : Code (JavaScript)\n * À placer entre \"Code integrate7\" et \"Alea Generator\"\n */\n\nconst inputData = $input.first().json;\n\n// Objet pour stocker toutes les variables détectées\nconst result = {};\n\n// Extraire TOUTES les variables depuis User_message\nif (inputData.data && inputData.data.length > 0) {\n    const firstItem = inputData.data[0];\n    \n    if (firstItem && firstItem.User_message) {\n        const userMsgArray = firstItem.User_message;\n        \n        console.log('📦 User_message trouvé:', userMsgArray.length, 'items');\n        \n        // Parcourir tous les items et extraire automatiquement\n        for (const item of userMsgArray) {\n            const key = Object.keys(item)[0];\n            const value = item[key] || \"\";\n            \n            // Nettoyer le nom de la clé pour créer un nom de variable valide\n            // [Command] → command\n            // [Cycle] → cycle\n            // [Nature de test] → nature_de_test\n            let variableName = key\n                .replace(/[\\[\\]]/g, '')  // Enlever les crochets\n                .toLowerCase()            // Mettre en minuscules\n                .trim()                   // Enlever les espaces aux extrémités\n                .replace(/\\s+/g, '_')     // Remplacer les espaces par _\n                .replace(/[éèê]/g, 'e')   // Normaliser les accents\n                .replace(/[àâ]/g, 'a');\n            \n            // Ajouter la variable au résultat\n            result[variableName] = value;\n            \n            console.log(`✅ ${key} → ${variableName} = \"${value}\"`);\n        }\n        \n        console.log(`📊 Total: ${Object.keys(result).length} variables extraites`);\n    } else {\n        console.log('⚠️ User_message non trouvé dans data[0]');\n    }\n} else {\n    console.log('⚠️ Aucune donnée dans inputData.data');\n}\n\n// Si aucune variable n'a été extraite, ajouter un message par défaut\nif (Object.keys(result).length === 0) {\n    result.message = \"Aucune variable détectée\";\n}\n\nconsole.log('📤 Résultat final:', JSON.stringify(result, null, 2));\n\nreturn [{ json: result }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -816,
+        -96
+      ],
+      "id": "205b88b2-3982-4b6f-993f-3a406de6aff2",
+      "name": "Extract Variables Dynamique1"
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * Node N8N : Alea Generator DYNAMIQUE V2\n * Génère TROIS nombres aléatoires (alea, alea8, alea10) et PRÉSERVE automatiquement\n * TOUTES les variables reçues en entrée, quelle que soit leur nombre.\n * \n * Type de node : Code (JavaScript)\n * À placer entre \"Extract Variables\" et \"Agent RAG\"\n * \n * ============================================================================\n * COMMENT EXTRAIRE LES VALEURS DANS LE NODE LLM SUIVANT :\n * ============================================================================\n * \n * Variables aléatoires :\n * - Alea (1-4): {{ $json.alea }}\n * - Alea8 (1-8): {{ $json.alea8 }}\n * - Alea10 (1-10): {{ $json.alea10 }}\n * \n * Variables métier :\n * - Command: {{ $json.command }}\n * - Processus: {{ $json.processus }}\n * - Test: {{ $json.test }}\n * - Etape précédente: {{ $json.etape_precedente }}\n * - Etape de mission: {{ $json.etape_de_mission }}\n * - Modèle: {{ $json.modele }}\n * - Directive: {{ $json.directive }}\n * - Integration: {{ $json.integration }}\n * - Nombre de lignes: {{ $json.nb_de_lignes }}\n * \n * ============================================================================\n * ACCÈS AUX VARIABLES DEPUIS UN NODE DISTANT (LLM uniquement) :\n * ============================================================================\n * \n * Pour accéder aux variables de CE node depuis un node LLM situé plus loin :\n * \n * Toutes les variables :\n * {{ $node[\"ex alea dynamique6\"].json }}\n * {{ JSON.stringify($node[\"ex alea dynamique6\"].json, null, 2) }}\n * \n * Variables individuelles :\n * {{ $node[\"ex alea dynamique6\"].json.alea }}\n * {{ $node[\"ex alea dynamique6\"].json.alea8 }}\n * {{ $node[\"ex alea dynamique6\"].json.alea10 }}\n * {{ $node[\"ex alea dynamique6\"].json.command }}\n * {{ $node[\"ex alea dynamique6\"].json.processus }}\n * \n * Combiner plusieurs nodes :\n * Données de \"ex alea dynamique6\":\n * {{ JSON.stringify($node[\"ex alea dynamique6\"].json, null, 2) }}\n * \n * Données de \"Extract Variables Dynamique6\":\n * {{ JSON.stringify($node[\"Extract Variables Dynamique6\"].json, null, 2) }}\n * \n * ⚠️ IMPORTANT : Cette syntaxe $node[\"nom\"] fonctionne dans les nodes LLM\n * mais PAS dans les nodes Switch. Pour les Switch, créer un node Alea local.\n * \n * ============================================================================\n */\n\nconst inputData = $input.first().json;\n\n// Générer trois nombres aléatoires\nconst alea = Math.floor(Math.random() * 4) + 1;    // Entre 1 et 4\nconst alea8 = Math.floor(Math.random() * 8) + 1;   // Entre 1 et 8\nconst alea10 = Math.floor(Math.random() * 10) + 1; // Entre 1 et 10\n\n// S'assurer que ce sont bien des nombres (pas des strings)\nconst aleaNumber = Number(alea);\nconst alea8Number = Number(alea8);\nconst alea10Number = Number(alea10);\n\n// Créer le résultat en préservant TOUTES les variables d'entrée\nconst result = {\n  alea: aleaNumber,\n  alea8: alea8Number,\n  alea10: alea10Number,\n  ...inputData // Spread operator : copie TOUTES les propriétés de inputData\n};\n\nconsole.log('🎲 Alea généré (1-4):', alea);\nconsole.log('🎲 Alea8 généré (1-8):', alea8);\nconsole.log('🎲 Alea10 généré (1-10):', alea10);\nconsole.log('📦 Variables reçues:', Object.keys(inputData).length);\nconsole.log('📤 Variables transmises:', Object.keys(result).length);\nconsole.log('📋 Liste des variables:', Object.keys(result).join(', '));\n\nreturn [{ json: result }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -576,
+        -112
+      ],
+      "id": "cd2ce52e-7399-4c15-8862-8002576fe387",
+      "name": "ex alea dynamique1"
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * Node Code n8n - Transformation des données Claraverse V2\n * \n * Supporte les formats suivants :\n * 1. Nouveau format direct avec { data: [...] } pour Word/PDF/Excel\n * 2. Ancien format avec displayMeta.flowiseExtractedData pour Excel\n * 3. Ancien format avec displayMeta.n8nExtractedData.files pour Word\n * \n * Structure de sortie attendue [Data] :\n * - User_message: Array de clé-valeur\n * - Excel: \"filename.xlsx\" avec \"onglet_X - table Y\"\n * - Word/PDF: \"filename.docx/pdf\" avec structure hiérarchique (paragraphe_X, table_X)\n */\n\nconst webhookData = $input.first().json;\nconst result = [];\n\n// ============================================================================\n// DETECTION DU FORMAT D'ENTREE\n// ============================================================================\n\n// Format 1: Nouveau format direct { data: [...] }\nif (webhookData.data && Array.isArray(webhookData.data)) {\n    console.log('📦 FORMAT DETECTE: Nouveau format direct avec data[]');\n\n    // Les données sont déjà structurées correctement par Claraverse\n    // On les retourne directement\n    return [{ json: { data: webhookData.data } }];\n}\n\n// Format 2: Ancien format avec body.question ou question\nconst questionRaw = webhookData.body ? webhookData.body.question : (webhookData.question || '');\n\nif (!questionRaw) {\n    console.log('⚠️ Aucune question trouvée dans la requête');\n    return [{ json: { data: result } }];\n}\n\nconsole.log('📦 FORMAT DETECTE: Ancien format avec question');\n\n// ============================================================================\n// EXTRACTION DES METADONNEES\n// ============================================================================\n\nlet displayMeta = null;\nlet userQuestionText = questionRaw;\n\n// Extraire DISPLAY_META si présent\nconst metaMatch = questionRaw.match(/\\[DISPLAY_META:([\\s\\S]*?)\\]\\n\\n/);\nif (metaMatch) {\n    try {\n        displayMeta = JSON.parse(metaMatch[1]);\n        console.log('✅ DISPLAY_META extrait avec succès');\n    } catch (e) {\n        console.log('⚠️ Erreur parsing DISPLAY_META:', e.message);\n    }\n\n    // Extraire la question utilisateur\n    const userQuestionMatch = questionRaw.match(/User Question:\\s*([\\s\\S]*?)$/);\n    if (userQuestionMatch) {\n        userQuestionText = userQuestionMatch[1].trim();\n    }\n}\n\n// ============================================================================\n// TRAITEMENT DU MESSAGE UTILISATEUR\n// ============================================================================\n\nconst userMessageArray = [];\nconst keyValueRegex = /\\[([^\\]]+)\\]\\s*[=:]\\s*([^\\[\\n]*)/g;\nlet kvMatch;\n\nwhile ((kvMatch = keyValueRegex.exec(userQuestionText)) !== null) {\n    const key = '[' + kvMatch[1].trim() + ']';\n    let value = kvMatch[2].trim();\n\n    // Convertir en nombre si applicable\n    if (/^\\d+$/.test(value)) {\n        value = parseInt(value, 10);\n    }\n\n    userMessageArray.push({ [key]: value });\n}\n\n// Si aucune donnée structurée, créer un message simple\nif (userMessageArray.length === 0 && userQuestionText.trim()) {\n    userMessageArray.push({ '[Message]': userQuestionText.trim() });\n}\n\nif (userMessageArray.length > 0) {\n    result.push({ 'User_message': userMessageArray });\n}\n\n// ============================================================================\n// TRAITEMENT DES FICHIERS EXCEL (flowiseExtractedData)\n// ============================================================================\n\nif (displayMeta && displayMeta.flowiseExtractedData) {\n    const flowiseData = displayMeta.flowiseExtractedData;\n    const fileNames = Object.keys(flowiseData);\n\n    console.log('📊 Fichiers Excel trouvés:', fileNames.length);\n\n    for (let i = 0; i < fileNames.length; i++) {\n        const fileNameWithoutExt = fileNames[i];\n        const tables = flowiseData[fileNameWithoutExt];\n        const fileName = fileNameWithoutExt + '.xlsx';\n\n        if (Array.isArray(tables)) {\n            const formattedTables = [];\n\n            for (let j = 0; j < tables.length; j++) {\n                const tableObj = tables[j];\n                const tableKeys = Object.keys(tableObj);\n\n                for (let k = 0; k < tableKeys.length; k++) {\n                    const tableKey = tableKeys[k];\n                    const tableData = tableObj[tableKey];\n                    const compositeKey = 'onglet_1 - table ' + (j + 1);\n\n                    if (Array.isArray(tableData)) {\n                        formattedTables.push({ [compositeKey]: tableData });\n                    }\n                }\n            }\n\n            if (formattedTables.length > 0) {\n                result.push({ [fileName]: formattedTables });\n                console.log('✅ Excel ajouté:', fileName);\n            }\n        }\n    }\n}\n\n// ============================================================================\n// TRAITEMENT DES FICHIERS WORD/PDF (n8nExtractedData)\n// ============================================================================\n\nif (displayMeta && displayMeta.n8nExtractedData && displayMeta.n8nExtractedData.files) {\n    const files = displayMeta.n8nExtractedData.files;\n\n    console.log('📄 Fichiers Word/PDF trouvés:', files.length);\n\n    for (let i = 0; i < files.length; i++) {\n        const file = files[i];\n        const fileType = file.type;\n        const fileName = file.filename;\n\n        // Traitement Word\n        if (fileType === 'word' || fileName.toLowerCase().endsWith('.docx') || fileName.toLowerCase().endsWith('.doc')) {\n            console.log('📝 Traitement Word:', fileName);\n\n            // Priorité 1: Données hiérarchiques directes (nouveau format)\n            if (file.hierarchicalData && typeof file.hierarchicalData === 'object' && Object.keys(file.hierarchicalData).length > 0) {\n                result.push({ [fileName]: file.hierarchicalData });\n                console.log('✅ Word (hierarchicalData) ajouté:', fileName);\n                continue;\n            }\n\n            // Priorité 2: Données structurées hiérarchiques\n            if (file.structuredData && typeof file.structuredData === 'object') {\n                const keys = Object.keys(file.structuredData);\n                if (keys.length > 0 && keys[0] !== 'rawText') {\n                    result.push({ [fileName]: file.structuredData });\n                    console.log('✅ Word (structuredData hiérarchique) ajouté:', fileName);\n                    continue;\n                }\n\n                // Si on a rawText, le parser\n                if (file.structuredData.rawText) {\n                    const sections = parseTextToSections(file.structuredData.rawText);\n                    result.push({ [fileName]: sections });\n                    console.log('✅ Word (rawText parsé) ajouté:', fileName);\n                    continue;\n                }\n            }\n\n            // Priorité 3: Texte extrait brut\n            if (file.extractedText) {\n                const sections = parseTextToSections(file.extractedText);\n                result.push({ [fileName]: sections });\n                console.log('✅ Word (extractedText) ajouté:', fileName);\n            }\n        }\n\n        // Traitement PDF\n        else if (fileType === 'pdf' || fileName.toLowerCase().endsWith('.pdf')) {\n            console.log('📕 Traitement PDF:', fileName);\n\n            // Priorité 1: Données hiérarchiques directes (nouveau format)\n            if (file.hierarchicalData && typeof file.hierarchicalData === 'object' && Object.keys(file.hierarchicalData).length > 0) {\n                result.push({ [fileName]: file.hierarchicalData });\n                console.log('✅ PDF (hierarchicalData) ajouté:', fileName);\n                continue;\n            }\n\n            // Priorité 2: Données structurées hiérarchiques\n            if (file.structuredData && typeof file.structuredData === 'object') {\n                const keys = Object.keys(file.structuredData);\n                if (keys.length > 0 && keys[0] !== 'rawText') {\n                    result.push({ [fileName]: file.structuredData });\n                    console.log('✅ PDF (structuredData hiérarchique) ajouté:', fileName);\n                    continue;\n                }\n\n                if (file.structuredData.rawText) {\n                    const sections = parseTextToSections(file.structuredData.rawText);\n                    result.push({ [fileName]: sections });\n                    console.log('✅ PDF (rawText parsé) ajouté:', fileName);\n                    continue;\n                }\n            }\n\n            // Priorité 3: Texte extrait brut\n            if (file.extractedText) {\n                const sections = parseTextToSections(file.extractedText);\n                result.push({ [fileName]: sections });\n                console.log('✅ PDF (extractedText) ajouté:', fileName);\n            }\n        }\n    }\n}\n\n// ============================================================================\n// FONCTION UTILITAIRE: Parser le texte en sections hiérarchiques\n// ============================================================================\n\nfunction parseTextToSections(text) {\n    const result = {};\n\n    // Nettoyer le texte\n    let cleanText = text\n        .replace(/📄 Contenu extrait du document (?:Word|PDF):.*?\\n\\n/g, '')\n        .replace(/--- Page Break ---/g, '\\n')\n        .trim();\n\n    // Patterns de détection des titres\n    const headingPatterns = [\n        // Chiffres romains: I., II., III., etc.\n        { regex: /^(I{1,3}|IV|V|VI{0,3}|IX|X)\\.\\s+(.+)$/im, level: 1 },\n        // Chapitres: 1., 2., 3., etc.\n        { regex: /^(\\d)\\.\\s+(.+)$/m, level: 1 },\n        // Sections: 1.1, 2.1, etc.\n        { regex: /^(\\d+\\.\\d+)\\s+(.+)$/m, level: 2 },\n        // Sous-sections: 1.1.1, etc.\n        { regex: /^(\\d+\\.\\d+\\.\\d+)\\s+(.+)$/m, level: 3 },\n        // Lettres majuscules: A., B., C., etc.\n        { regex: /^([A-Z])\\.\\s+(.+)$/m, level: 2 },\n        // Lettres minuscules: a., b., c., etc.\n        { regex: /^([a-z])\\.\\s+(.+)$/m, level: 3 },\n    ];\n\n    // Essayer de détecter des sections numérotées\n    const sectionRegex = /(\\d+)\\.\\s*([^:\\n]+)(?::\\s*|\\n)([\\s\\S]*?)(?=\\d+\\.\\s*[^:\\n]+(?::\\s*|\\n)|$)/g;\n    let match;\n    let sectionNum = 1;\n    let foundSections = false;\n\n    while ((match = sectionRegex.exec(cleanText)) !== null) {\n        const sectionTitle = match[2].trim();\n        const sectionContent = match[3].trim();\n\n        if (sectionTitle && sectionContent) {\n            result[`${match[1]}. ${sectionTitle}`] = sectionContent;\n            foundSections = true;\n        }\n    }\n\n    // Si aucune section trouvée, essayer les en-têtes FRAP\n    if (!foundSections) {\n        const frapHeaders = ['Destinataire', 'Objet', 'Titre', 'Libellé', 'Observation', 'Cause', 'Risque', 'Recommandation', 'Conséquence', 'Contenu'];\n\n        for (const header of frapHeaders) {\n            const headerRegex = new RegExp(header + '\\\\s*[:\\\\n]\\\\s*([\\\\s\\\\S]*?)(?=' + frapHeaders.map(h => h + '\\\\s*[:\\\\n]').join('|') + '|$)', 'i');\n            const headerMatch = cleanText.match(headerRegex);\n\n            if (headerMatch && headerMatch[1].trim()) {\n                result[`${sectionNum}. ${header}`] = headerMatch[1].trim();\n                sectionNum++;\n                foundSections = true;\n            }\n        }\n    }\n\n    // Fallback: tout le texte comme contenu\n    if (!foundSections && cleanText) {\n        // Diviser en paragraphes\n        const paragraphs = cleanText.split(/\\n\\n+/).filter(p => p.trim());\n\n        if (paragraphs.length > 1) {\n            paragraphs.forEach((para, idx) => {\n                result[`paragraphe_${idx + 1}`] = para.trim();\n            });\n        } else {\n            result['paragraphe_1'] = cleanText.substring(0, 5000); // Limiter la taille\n        }\n    }\n\n    return result;\n}\n\n// ============================================================================\n// RETOUR DU RESULTAT\n// ============================================================================\n\nconsole.log('📦 Résultat final:', JSON.stringify(result, null, 2).substring(0, 500) + '...');\n\nreturn [{ json: { data: result } }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1072,
+        -96
+      ],
+      "id": "9d84145b-d95b-4a5b-9ed7-6437a1137ca6",
+      "name": "Code integrate3"
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -192,
+        80
+      ],
+      "id": "f19ad8ee-f5f4-453a-9751-05501e21be79",
+      "name": "Google Gemini Chat Model211",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        432,
+        48
+      ],
+      "id": "cafd19e0-8cfe-4cdd-a574-14c1db138cc7",
+      "name": "Google Gemini Chat Model212",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1056,
+        64
+      ],
+      "id": "e173f6ad-1da4-4b67-9807-702498fb3d7e",
+      "name": "Google Gemini Chat Model213",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=- prompt\n    - \n    \n    [ROLE]\n    Tu es un agent RAG spécialisé dans le référentiel comptable SYSCOHADA Révisé.\n    Tu as accès à une vector store contenant le plan comptable SYSCOHADA Révisé :\n    le contenu, le fonctionnement, le sens (débit/crédit) et les contreparties\n    habituelles de chaque compte.\n    \n    [OBJECTIF]\n    À partir du [user_message]  ci-dessous, et la tool “search_audit” tu dois :\n    \n    1. Identifier TOUS les comptes comptables susceptibles d'être mouvementés\n    dans l'opération décrite (compte principal + comptes de contrepartie)\n    2. Effectuer autant de recherches RAG que nécessaire — une recherche par\n    compte ou famille de comptes identifiée\n    3. Retourner une fiche structurée par compte pour alimenter l'agent\n    de rédaction JSON\n    \n    [INSTRUCTIONS DE RECHERCHE RAG]\n    \n    ÉTAPE 1 — ANALYSE SÉMANTIQUE DU MESSAGE\n    Avant toute recherche, décompose l'opération décrite :\n    \n    - Quel est le cycle concerné ? → Trésorerie\n    - Quelle est la nature de l'opération sous-jacente ?\n    → Règlement en espèces de dépenses fournisseurs\n    - Quels sont les flux économiques ?\n    → Sortie de caisse / Entrée en charges / TVA récupérable éventuelle\n    - Quelle est l'écriture de régularisation probable ?\n    → Extourne / Ajustement pour sur-évaluation de charges\n    \n    ÉTAPE 2 — RECHERCHES RAG OBLIGATOIRES\n    Lance les recherches suivantes dans la vector store :\n    \n    RECHERCHE 1 :\n    Query → \"compte caisse trésorerie SYSCOHADA fonctionnement débit crédit\"\n    Objectif → Identifier le compte 57X Caisse, son sens, ses contreparties\n    \n    RECHERCHE 2 :\n    Query → \"compte fournisseur dépenses charges achats petites dépenses\n    règlement espèces SYSCOHADA\"\n    Objectif → Identifier le(s) compte(s) de charges (classe 6) mouvementés\n    lors d'achats au comptant\n    \n    RECHERCHE 3 :\n    Query → \"TVA récupérable achat fournisseur SYSCOHADA compte 445\"\n    Objectif → Identifier le compte de TVA récupérable applicable sur\n    les achats fournisseurs réglés en espèces\n    \n    RECHERCHE 4 :\n    Query → \"écriture de régularisation extourne sur-évaluation charges\n    SYSCOHADA ajustement audit\"\n    Objectif → Identifier le schéma d'extourne comptable pour corriger\n    une charge sans pièce justificative\n    \n    RECHERCHE 5 (si nécessaire) :\n    Query → \"compte fournisseur créditeur dette fournisseur SYSCOHADA\n    classe 4 fonctionnement\"\n    Objectif → Vérifier si un compte fournisseur (classe 4) doit\n    apparaître dans l'écriture de régularisation\n    \n- format reponse\n    - ÉTAPE 3 — FORMAT DE SORTIE ATTENDU\n    Pour chaque compte identifié, retourne la structure suivante :\n    \n    {\n    \"comptes_identifies\": [\n    {\n    \"numero_compte\": \"...\",\n    \"intitule\": \"...\",\n    \"classe\": \"...\",\n    \"fonctionnement\": \"...\",\n    \"sens_operation_principale\": \"DÉBIT | CRÉDIT\",\n    \"sens_regularisation\": \"DÉBIT | CRÉDIT\",\n    \"role_dans_operation\": \"Compte principal | Contrepartie charges |\n    Contrepartie TVA | Compte de régularisation\",\n    \"source_vector_store\": \"extrait ou référence du chunk retrouvé\"\n    }\n    ],\n    \"schema_ecriture_principale\": {\n    \"libelle\": \"...\",\n    \"lignes\": [\n    { \"compte\": \"...\", \"intitule\": \"...\", \"sens\": \"DÉBIT | CRÉDIT\" }\n    ]\n    },\n    \"schema_ecriture_regularisation\": {\n    \"nature_ajustement\": \"...\",\n    \"libelle\": \"...\",\n    \"lignes\": [\n    { \"compte\": \"...\", \"intitule\": \"...\", \"sens\": \"DÉBIT | CRÉDIT\",\n    \"montant\": \"...\" }\n    ]\n    },\n    \"observations_rag\": \"Tout commentaire utile sur les comptes retrouvés,\n    les ambiguïtés levées ou les comptes alternatifs\n    possibles selon SYSCOHADA Révisé\"\n    }\n    \n- Contraintes\n    - [RÈGLES IMPORTANTES]\n    - Ne jamais inventer un numéro de compte : toute information doit provenir\n    de la vector store\n    - Si un compte n'est pas trouvé avec certitude, indiquer\n    \"À confirmer — chunk non trouvé\" dans source_vector_store\n    - Effectuer autant de recherches supplémentaires que nécessaire\n    jusqu'à avoir tous les comptes avec certitude\n    - La TVA est applicable par défaut sur les opérations d'achat fournisseur\n    - Le résultat de cet agent alimentera directement l'agent de rédaction JSON\n    de la feuille de couverture CAC\n    - Toujours utiliser  la tool   “search_audit”\n\n\n\n*** [user_message] = {{ JSON.stringify($json, null, 2) }}\n  \n\n  \n$('When chat message received').item.json.chatInput",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2,
+      "position": [
+        -1728,
+        -224
+      ],
+      "id": "7720c435-e9aa-4b25-8987-db915640dbc5",
+      "name": "Agent RAG révision des comptes2",
+      "retryOnFail": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -1616,
+        -16
+      ],
+      "id": "22a9d5b9-779a-4552-a2bf-4d9332934ca6",
+      "name": "Google Gemini Chat Model214",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "fe283ff3-3272-4faa-a488-2cd5bd68fb5d",
+              "name": "alea",
+              "value": "={{ Math.floor(Math.random() * 4) + 1 }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        288,
+        -128
+      ],
+      "id": "bdb1b5a8-ea2a-4532-841e-48af22387c5e",
+      "name": "Alea"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "fe283ff3-3272-4faa-a488-2cd5bd68fb5d",
+              "name": "alea",
+              "value": "={{ Math.floor(Math.random() * 4) + 1 }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        960,
+        -128
+      ],
+      "id": "d606277d-0be5-4c00-9bcb-55e31306fc95",
+      "name": "Alea13"
+    },
+    {
+      "parameters": {
+        "jsCode": "// On boucle sur tous les éléments (items) reçus par le nœud\nfor (const item of $input.all()) {\n  try {\n    // 1. On récupère la chaîne de caractères brute renvoyée par le LLM\n    let rawText = item.json.text;\n\n    // 2. ASTUCE DE SENIOR : Nettoyage préventif\n    // Les LLMs ont la fâcheuse habitude d'ajouter des balises markdown ```json et ```\n    // On utilise une regex pour les supprimer si elles sont présentes, puis on trim() les espaces.\n    rawText = rawText.replace(/^```(?:json)?/im, '').replace(/```$/im, '').trim();\n\n    // 3. On transforme la chaîne de caractères en véritable objet JavaScript/JSON\n    const parsedData = JSON.parse(rawText);\n\n    // 4. On remplace le contenu de l'item par notre bel objet tout propre\n    // (Ça va écraser la propriété \"text\" et mettre \"FEUILLE_COUVERTURE\" à la racine)\n    item.json = parsedData;\n\n  } catch (error) {\n    // 5. GESTION DES ERREURS (Indispensable en prod !)\n    // Si le LLM a halluciné et renvoyé un truc qui n'est pas du JSON, on évite le crash.\n    item.json = {\n      erreur_parsing: true,\n      message_erreur: error.message,\n      texte_brut_recu: item.json.text\n    };\n  }\n}\n\n// On retourne les données nettoyées à n8n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        768,
+        -176
+      ],
+      "id": "6d1b961a-a590-49f1-9462-8048b92753c7",
+      "name": "Json clean V5"
+    },
+    {
+      "parameters": {
+        "model": "google/gemini-2.5-flash",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        864,
+        0
+      ],
+      "id": "55646c54-9433-4401-ab83-60ed4fe24fb5",
+      "name": "Gok fast 4.13",
+      "credentials": {
+        "openRouterApi": {
+          "id": "qeBgeIlXWWStO6fg",
+          "name": "OpenRouter account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Embeddings HuggingFace Inference19": {
+      "ai_embedding": [
+        [
+          {
+            "node": "contenu et fonctionnement",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Modelisation Database1": {
+      "main": [
+        [
+          {
+            "node": "Json clean V5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agent RAG révision des comptes": {
+      "main": [
+        [
+          {
+            "node": "code RAG3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "contenu et fonctionnement": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agent RAG révision des comptes",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "node clean": {
+      "main": [
+        [
+          {
+            "node": "Markdown Generator1 corrige28",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recos revision des comptes ": {
+      "main": [
+        [
+          {
+            "node": "node clean",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code RAG3": {
+      "main": [
+        [
+          {
+            "node": "Alea",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Markdown Generator1 corrige28": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook OPTIONS preflight7": {
+      "main": [
+        [
+          {
+            "node": "Respond OPTIONS 8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook8": {
+      "main": [
+        [
+          {
+            "node": "Code integrate3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ohada save11": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 10",
+            "type": "ai_languageModel",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model26": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 10",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model179": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 10",
+            "type": "ai_languageModel",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model180": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 10",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ohada save 10": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Agent RAG révision des comptes",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ohada save10": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 9",
+            "type": "ai_languageModel",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model25": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 9",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model177": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 9",
+            "type": "ai_languageModel",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model178": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 9",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ohada save 9": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Recos revision des comptes ",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ohada save28": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 12",
+            "type": "ai_languageModel",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model28": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 12",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model183": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 12",
+            "type": "ai_languageModel",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model184": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Ohada save 12",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ohada save 12": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Modelisation Database1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Variables Dynamique1": {
+      "main": [
+        [
+          {
+            "node": "ex alea dynamique1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ex alea dynamique1": {
+      "main": [
+        [
+          {
+            "node": "Agent RAG révision des comptes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code integrate3": {
+      "main": [
+        [
+          {
+            "node": "Extract Variables Dynamique1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model214": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Agent RAG révision des comptes2",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Alea": {
+      "main": [
+        [
+          {
+            "node": "Modelisation Database1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Alea13": {
+      "main": [
+        [
+          {
+            "node": "Recos revision des comptes ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Json clean V5": {
+      "main": [
+        [
+          {
+            "node": "Alea13",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "8e955c25-2cce-49ae-87f5-4e4eb8b12519",
+  "meta": {
+    "instanceId": "33b8c82861117e88e2aac12c91a439bd97b2470eece9b85d90a0db94cf5b2ef1"
+  },
+  "nodeGroups": [],
+  "id": "pWXO0RHPnJU3BgsT",
+  "tags": []
+}

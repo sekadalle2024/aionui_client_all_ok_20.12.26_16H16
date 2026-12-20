@@ -1,0 +1,136 @@
+{
+  "name": "E-audit Demo Google Sheet",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "eaudit-demo-sheet",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "1ae62ad1-a328-406c-9d9c-7f9f5d7a8e01",
+      "name": "Webhook - Demo Input",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [-240, 256],
+      "webhookId": "eaudit-demo-sheet"
+    },
+    {
+      "parameters": {
+        "jsCode": "const inputItem = $input.first()?.json || {};\nconst body = (inputItem.body && typeof inputItem.body === 'object') ? inputItem.body : inputItem;\nconst filters = (body.filters && typeof body.filters === 'object') ? body.filters : {};\n\nfunction norm(val) {\n  return String(val || '')\n    .normalize('NFD')\n    .replace(/[\\u0300-\\u036f]/g, '')\n    .toLowerCase()\n    .replace(/[^a-z0-9]+/g, ' ')\n    .trim();\n}\n\nfunction extractTag(text, tags) {\n  for (const tag of tags) {\n    const escaped = tag.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');\n    const m = String(text || '').match(new RegExp('\\\\[' + escaped + '\\\\]\\s*[=:]\\s*([^\\n\\r\\[]+)', 'i'));\n    if (m && m[1]) return m[1].trim().replace(/^[\"']|[\"']$/g, '');\n  }\n  return '';\n}\n\nconst question = String(body.question || '');\nconst Logiciel = String(filters.Logiciel || body.Logiciel || body.logiciel || extractTag(question, ['Logiciel', 'Software']) || 'E-audit pro').trim();\nconst Command = String(filters.Command || body.Command || body.command || extractTag(question, ['Command', 'Commande']) || '').trim();\nconst EtapeDeMission = String(\n  filters['Etape de mission'] ||\n  body['Etape de mission'] ||\n  body.etapeDeMission ||\n  extractTag(question, ['Etape de mission', 'reference', 'Points']) ||\n  Command\n).trim();\nconst Mode = String(filters.Mode || body.Mode || body.mode || extractTag(question, ['Mode']) || 'Normal').trim();\n\nreturn [{\n  json: {\n    Logiciel,\n    Command,\n    'Etape de mission': EtapeDeMission,\n    Mode,\n    normLogiciel: norm(Logiciel),\n    normCommand: norm(Command),\n    normEtape: norm(EtapeDeMission),\n    normMode: norm(Mode),\n    spreadsheet: String(body.spreadsheet || 'hello seka'),\n    sheet: String(body.sheet || 'E-audit_demo')\n  }\n}];"
+      },
+      "id": "c7f19f13-4b4e-4d58-9e2a-1d2e3f4a5b02",
+      "name": "Code - Extract Filters",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [0, 256]
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1zARvQiB3S-SSwn88FAAxJFrcxM4tGahhS45bImbrHxI",
+          "mode": "list",
+          "cachedResultName": "hello seka",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1zARvQiB3S-SSwn88FAAxJFrcxM4tGahhS45bImbrHxI/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1631867162,
+          "mode": "list",
+          "cachedResultName": "E-audit_demo",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1zARvQiB3S-SSwn88FAAxJFrcxM4tGahhS45bImbrHxI/edit#gid=1631867162"
+        },
+        "options": {}
+      },
+      "id": "07039741-60f3-47c9-ae60-b800b5e131f9",
+      "name": "Google Sheets - E-audit_demo (hello seka)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [240, 256],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "nl4tVt74wLIfHtgn",
+          "name": "Google Sheets account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "c33d10e6-671e-4cf0-9aca-41e17a076397",
+              "leftValue": "={{ (($json[\"Etape de mission\"] || \"\") + \" \" + ($json[\"Command\"] || \"\")).normalize(\"NFD\").replace(/[\\u0300-\\u036f]/g, \"\").toLowerCase() }}",
+              "rightValue": "={{ ($('Code - Extract Filters').first().json['Etape de mission'] || $('Code - Extract Filters').first().json.Command || \"\").normalize(\"NFD\").replace(/[\\u0300-\\u036f]/g, \"\").toLowerCase() }}",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "80c6c05a-16eb-4da8-8215-05b5049779e3",
+      "name": "Filter",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.4,
+      "position": [480, 256],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "const rows = $input.all().map((i) => i.json || {});\nconst target = $('Code - Extract Filters').first().json;\n\nconst FALLBACK_OUTPUT =\n  '| Notification |\\n|---|\\n| Le serveur est surchargé pour le moment. Merci de contacter l\\'éditeur logiciel par whatsapps |';\n\nfunction norm(val) {\n  return String(val || '')\n    .normalize('NFD')\n    .replace(/[\\u0300-\\u036f]/g, '')\n    .toLowerCase()\n    .replace(/[^a-z0-9]+/g, ' ')\n    .trim();\n}\n\nfunction extractCommandTag(val) {\n  const m = String(val || '').match(/\\[Command(?:e)?\\]\\s*[=:]\\s*([^\\n\\r\\[]+)/i);\n  return m && m[1] ? norm(m[1]) : '';\n}\n\nfunction modeMatches(rMode, tMode) {\n  if (!tMode || !rMode) return true;\n  return rMode === tMode || rMode === 'mode ' + tMode || 'mode ' + rMode === tMode;\n}\n\nconst validRows = rows.filter((r) => r && !r.error && String(r.Json_demo ?? r.json_demo ?? '').trim() !== '');\n\nlet bestRow = null;\nlet bestScore = -1;\n\nfor (const row of validRows) {\n  const rLogiciel = norm(row.Logiciel ?? row.logiciel);\n  const rCommandFull = norm(row.Command ?? row.command);\n  const rCommandTag = extractCommandTag(row.Command ?? row.command);\n  const rEtape = norm(row['Etape de mission'] ?? row.etape_de_mission);\n  const rMode = norm(row.Mode ?? row.mode);\n\n  if (target.normLogiciel && rLogiciel && rLogiciel !== target.normLogiciel) continue;\n  if (!modeMatches(rMode, target.normMode)) continue;\n\n  let score = 0;\n  if (target.normEtape && rEtape) {\n    if (rEtape === target.normEtape) score += 100;\n    else if (rEtape.includes(target.normEtape) || target.normEtape.includes(rEtape)) score += 60;\n  }\n  if (target.normCommand) {\n    if (rCommandTag && rCommandTag === target.normCommand) score += 50;\n    else if (rCommandFull === target.normCommand) score += 50;\n    else if (rCommandFull.includes(target.normCommand)) score += 30;\n  }\n\n  if (score > 0 && score > bestScore) {\n    bestScore = score;\n    bestRow = row;\n  }\n}\n\nif (!bestRow) {\n  return [{\n    json: {\n      status: 'fallback',\n      fallback: true,\n      output: FALLBACK_OUTPUT,\n      Json_demo: FALLBACK_OUTPUT\n    }\n  }];\n}\n\nconst jsonDemo = bestRow.Json_demo ?? bestRow.json_demo;\nreturn [{\n  json: {\n    status: 'ok',\n    fallback: false,\n    no: bestRow.no ?? '',\n    Logiciel: bestRow.Logiciel ?? target.Logiciel,\n    Command: bestRow.Command ?? target.Command,\n    Mode: bestRow.Mode ?? target.Mode,\n    'Etape de mission': bestRow['Etape de mission'] ?? target['Etape de mission'],\n    Json_demo: jsonDemo,\n    output: jsonDemo\n  }\n}];"
+      },
+      "id": "e4a9b102-8e4c-4c31-8b77-9900aabbcc03",
+      "name": "Code - Filter Json_demo & Fallback",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [720, 256]
+    },
+    {
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "9f8e7d6c-5b4a-4321-8765-fedcba098704",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [960, 256]
+    }
+  ],
+  "connections": {
+    "Webhook - Demo Input": {
+      "main": [[{"node": "Code - Extract Filters", "type": "main", "index": 0}]]
+    },
+    "Code - Extract Filters": {
+      "main": [[{"node": "Google Sheets - E-audit_demo (hello seka)", "type": "main", "index": 0}]]
+    },
+    "Google Sheets - E-audit_demo (hello seka)": {
+      "main": [[{"node": "Filter", "type": "main", "index": 0}]]
+    },
+    "Filter": {
+      "main": [[{"node": "Code - Filter Json_demo & Fallback", "type": "main", "index": 0}]]
+    },
+    "Code - Filter Json_demo & Fallback": {
+      "main": [[{"node": "Respond to Webhook", "type": "main", "index": 0}]]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ed0ef48a42dd83a213788555ab515ff583428a0f4cbc1ce0e3f649d170ce11b2"
+  }
+}

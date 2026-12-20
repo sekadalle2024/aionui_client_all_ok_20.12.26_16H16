@@ -1,0 +1,556 @@
+- [Exemple json rapport audit]
+    - Description
+        - Le json d’un rapport d’audit interne selon son contenu
+    - Contenu
+        - 
+        
+        ```json
+        [
+          {
+            "[Json schema]": "[Racine : [Etape mission - Rapport final] : [table 1 (objet) : [Etape de mission : Rapport provisoire | Rapport final] [Norme : texte] [Méthode : texte] [Reference : texte] [Statut : texte] [Date d’émission : JJ/MM/AAAA]] [table 2 - Page de couverture (objet) : [Direction émettrice : texte] [Confidentialité : texte] [Titre : texte] [Processus : texte] [Outil : texte]] [table 3 - Périmètre et cadre (objet) : [Objectifs de la mission : liste] [Entités et sites audités : liste] [Période auditée : liste] [Cadre normatif : liste] [Limitations d'étendue : liste]] [table 4 - Équipe et destinataires (objet) : [Direction de la mission : liste] [Pour action : liste] [Pour information : liste]] [table 5 - Synthèse de l’opinion (objet) : [Assurance globale : texte] [Risque résiduel : texte] [Maturité du contrôle : texte] [Évaluation gouvernance et risques : texte] [Impact financier cumulé : texte avec FCFA] [Conclusion : texte]] [table 6 - Synthèse (liste de N objets) : [no : entier] [Constat : [Reference] [Intitule]] [Évaluation du constat : [Criticité : Critique | Majeur | Modéré | Faible] [Assertions : liste] [Impact chiffré : texte]] [Plan d’action : [Nombre de recommandations : entier] [Responsable : texte] [Échéance : date]]] [table 7 - FRAP détaillées (liste de N objets) : [section_entete : [Etape de mission : Frap] [Reference : Frap-00n] [Criticité : Critique | Majeur | Modéré | Faible] [Assertions : liste]] [section_intitule : texte] [section_observation : liste] [section_constat : liste] [section_causes_racines : liste] [section_risques : liste] [section_plan_action : [Introduction : texte] [Recommandations : liste de [no : entier] [Priorité : P1 - Immédiate | P2 - Court terme | P3 - Moyen terme] [action : texte] [Responsable : texte] [Échéance : date] [Statut d'acceptation : Acceptée | Acceptée avec réserve | Refusée | Non renseigné]]] [section_commentaires_audites : texte]] [table 8 - Visas (objet) : [Directeur de l’audit interne : texte] [Audités pour action : liste de [Fonction et nom : texte] [Engagement : texte]]]] [Regles : [Type : rapport final] [constats factuels, chiffrés en FCFA et reliés aux assertions] [information absente de la source = Non renseigné]] [Regles_modelisation_rendu : [Page 1 = table 2 - Page de couverture + Reference, Statut, Date d'émission uniquement, puis saut de page] [Page 2 = Sommaire paginé incluant Cadre et synthèse de l'opinion, Tableau de synthèse, chaque Frap-00n avec criticité, et Visas] [Page 3 = Titre de section 'Cadre de la mission et synthèse de l'opinion' + table 1 (complet) + table 3 + table 4 + table 5] [Page 4 = Titre de section 'Synthèse des constats et plans d'action' + table 6 - Synthèse rendu OBLIGATOIREMENT en tableau à 3 groupes de colonnes (Constat | Évaluation du constat | Plan d'action) et 9 sous-colonnes avec entête 'Nb recos' en colonne 7, interdiction de résumer] [Pages 5 à N = 1 section dédiée (nouvelle page) par FRAP de table 7 - FRAP détaillées. INTERDICTION FORMELLE de modéliser une FRAP dans un tableau englobant. Rendu OBLIGATOIRE en titres, sous-sections, paragraphes et puces hors tableau : Titre de section (n° + Reference + section_intitule + badge Criticité), paragraphe Assertions concernées, sous-section Observation (paragraphes), sous-section Constat (puces), sous-section Causes racines (puces), sous-section Risques (puces), sous-section Recommandations (paragraphe Introduction + tableau autonome du plan d'action à 6 colonnes : no, Priorité, Recommandation, Responsable, Échéance, Statut), sous-section Commentaires des audités (paragraphe)] [Dernière page = Titre de section 'Visas et engagements d'exécution' + table 8 - Visas exclusivement] [Interdiction formelle de générer une page blanche]]",
+            "data": {
+              "Etape mission - Rapport final": [
+                {
+                  "table 1": {
+                    "Etape de mission": "Rapport final",
+                    "Norme": "15.1 Communication des résultats définitifs de la mission",
+                    "Méthode": "Restitution des constats FRAP par les risques critiques",
+                    "Reference": "RAP-AUD-VTE-2026-001",
+                    "Statut": "Rapport final (plans d'action à valider avec les audités)",
+                    "Date d’émission": "20/10/2026"
+                  }
+                },
+                {
+                  "table 2 - Page de couverture": {
+                    "Direction émettrice": "Direction de l'Audit Interne",
+                    "Confidentialité": "STRICTEMENT CONFIDENTIEL",
+                    "Titre": "Rapport d’audit interne",
+                    "Processus": "Expéditions et facturation des ventes",
+                    "Outil": "Logiciel automatisé E-audit pro 2.0"
+                  }
+                },
+                {
+                  "table 3 - Périmètre et cadre": {
+                    "Objectifs de la mission": [
+                      "Non renseigné"
+                    ],
+                    "Entités et sites audités": [
+                      "Direction commerciale et Administration des ventes (ADV)",
+                      "Entrepôt et logistique",
+                      "Comptabilité générale et comptabilité clients"
+                    ],
+                    "Période auditée": [
+                      "Six derniers mois (semestre sous revue)"
+                    ],
+                    "Cadre normatif": [
+                      "CRIPP (Normes 14.1, 14.2, 14.3, 14.4, 14.5 et 15.1)",
+                      "Méthodologie de conduite de mission de l'IFACI"
+                    ],
+                    "Limitations d'étendue": [
+                      "Rétention physique délibérée de plus de 40 % des liasses originales de bons de livraison par la Direction commerciale jusqu'à la veille de la clôture des travaux de terrain, empêchant les vérifications d'émargement contradictoire des clients, le rapprochement séquentiel et la validation de la réalité des réceptions sur un échantillon représentatif (Norme 14.5 – voir Frap-002)."
+                    ]
+                  }
+                },
+                {
+                  "table 4 - Équipe et destinataires": {
+                    "Direction de la mission": [
+                      "M. ASSI Christian, Directeur de l'audit interne",
+                      "M. N'GUESSAN Marcel, Chef de mission"
+                    ],
+                    "Pour action": [
+                      "Directeur Administratif et Financier (DAF)",
+                      "M. SORO Adama, Directeur commercial"
+                    ],
+                    "Pour information": [
+                      "Comité d'audit",
+                      "M. KONÉ Seydou, Président du Conseil d'Administration (PCA)",
+                      "Direction Générale et Commissaires aux comptes"
+                    ]
+                  }
+                },
+                {
+                  "table 5 - Synthèse de l’opinion": {
+                    "Assurance globale": "FAIBLE – rapport avec réserves majeures",
+                    "Risque résiduel": "CRITIQUE – zone rouge",
+                    "Maturité du contrôle": "Niveau 1 – Initial (second niveau de contrôle absent, circuits manuels parallèles)",
+                    "Évaluation gouvernance et risques": "Non renseigné",
+                    "Impact financier cumulé": "188 500 000 FCFA (150 000 000 FCFA de livraisons non facturées + 38 500 000 FCFA de livraisons hors plafonds de crédit)",
+                    "Conclusion": "Dispositif de contrôle du cycle Ventes-Clients insuffisant : 150 000 000 FCFA de livraisons non facturées depuis plus de six mois, aucun rapprochement entre expéditions et journal des ventes, expéditions hors plafonds de crédit, carnets de livraison manuels parallèles et rétention documentaire ayant limité l'étendue des travaux."
+                  }
+                },
+                {
+                  "table 6 - Synthèse": [
+                    {
+                      "no": 1,
+                      "Constat": {
+                        "Reference": "Frap-001",
+                        "Intitule": "Expéditions non facturées de 150 M FCFA et dissimulation"
+                      },
+                      "Évaluation du constat": {
+                        "Criticité": "Critique",
+                        "Assertions": [
+                          "Exhaustivité",
+                          "Validité",
+                          "Évaluation"
+                        ],
+                        "Impact chiffré": "150 000 000 FCFA"
+                      },
+                      "Plan d’action": {
+                        "Nombre de recommandations": 4,
+                        "Responsable": "Non renseigné",
+                        "Échéance": "Non renseignée"
+                      }
+                    },
+                    {
+                      "no": 2,
+                      "Constat": {
+                        "Reference": "Frap-002",
+                        "Intitule": "Rétention documentaire des liasses de livraison"
+                      },
+                      "Évaluation du constat": {
+                        "Criticité": "Critique",
+                        "Assertions": [
+                          "Formalisation",
+                          "Droits et obligations"
+                        ],
+                        "Impact chiffré": "Non chiffré (> 40 % des liasses BL retenues – limitation d'étendue)"
+                      },
+                      "Plan d’action": {
+                        "Nombre de recommandations": 4,
+                        "Responsable": "Non renseigné",
+                        "Échéance": "Non renseignée"
+                      }
+                    },
+                    {
+                      "no": 3,
+                      "Constat": {
+                        "Reference": "Frap-003",
+                        "Intitule": "Absence de rapprochement expéditions / journal des ventes"
+                      },
+                      "Évaluation du constat": {
+                        "Criticité": "Majeur",
+                        "Assertions": [
+                          "Exhaustivité",
+                          "Exactitude"
+                        ],
+                        "Impact chiffré": "Non chiffré"
+                      },
+                      "Plan d’action": {
+                        "Nombre de recommandations": 4,
+                        "Responsable": "Non renseigné",
+                        "Échéance": "Non renseignée"
+                      }
+                    },
+                    {
+                      "no": 4,
+                      "Constat": {
+                        "Reference": "Frap-004",
+                        "Intitule": "Expéditions au-delà des plafonds de crédit clients"
+                      },
+                      "Évaluation du constat": {
+                        "Criticité": "Majeur",
+                        "Assertions": [
+                          "Autorisation",
+                          "Évaluation"
+                        ],
+                        "Impact chiffré": "38 500 000 FCFA"
+                      },
+                      "Plan d’action": {
+                        "Nombre de recommandations": 4,
+                        "Responsable": "Non renseigné",
+                        "Échéance": "Non renseignée"
+                      }
+                    },
+                    {
+                      "no": 5,
+                      "Constat": {
+                        "Reference": "Frap-005",
+                        "Intitule": "Carnets de livraison manuels et ruptures de séquence"
+                      },
+                      "Évaluation du constat": {
+                        "Criticité": "Majeur",
+                        "Assertions": [
+                          "Formalisation",
+                          "Exhaustivité"
+                        ],
+                        "Impact chiffré": "Non chiffré (27 bordereaux manuels volants recensés)"
+                      },
+                      "Plan d’action": {
+                        "Nombre de recommandations": 4,
+                        "Responsable": "Non renseigné",
+                        "Échéance": "Non renseignée"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "table 7 - FRAP détaillées": [
+                    {
+                      "section_entete": {
+                        "Etape de mission": "Frap",
+                        "Reference": "Frap-001",
+                        "Criticité": "Critique",
+                        "Assertions": [
+                          "Exhaustivité",
+                          "Validité",
+                          "Évaluation"
+                        ]
+                      },
+                      "section_intitule": "Expéditions non facturées de 150 M FCFA et dissimulation",
+                      "section_observation": [
+                        "Le référentiel de contrôle interne et les procédures de gestion des ventes imposent que toute sortie physique de stock fasse l'objet d'un bon de livraison (BL) séquentiel rapproché sans délai de la facture correspondante et comptabilisé au journal des ventes au cours de la période d'expédition, afin de garantir les assertions d'Exhaustivité, de Validité et de Séparation des exercices.",
+                        "Dans le cadre de nos travaux d'audit sur le cycle Ventes-Clients, l'équipe a procédé au rapprochement contradictoire entre les états d'expéditions magasin, les bordereaux de livraison émargés par les clients et les journaux des ventes sur les six derniers mois, complété par l'analyse des communications de la direction commerciale."
+                      ],
+                      "section_constat": [
+                        "Identification d'un encours de 150 000 000 FCFA de bons de livraison émis, sortis des magasins et réceptionnés par les clients depuis plus de six mois, sans aucune émission de facture ni enregistrement dans les comptes de produits et créances clients.",
+                        "Dissimulation délibérée et rétention documentaire exercée par la Direction commerciale jusqu'à l'émission tardive d'un mémo d'aveu unilatéral par le Directeur commercial (M. Soro Adama) adressé directement au Président du Conseil d'Administration (M. Koné Seydou) pour annoncer une régularisation a posteriori.",
+                        "Violation caractérisée des assertions d'Exhaustivité (omission massive de chiffre d'affaires), de Validité (sorties de stocks sans contrepartie financière reconnue) et d'Évaluation (altération du solde des créances et des stocks)."
+                      ],
+                      "section_causes_racines": [
+                        "Absence totale de contrôle de second niveau (rapprochement périodique BL / Factures) par le service Administration des Ventes (ADV) et la Comptabilité générale.",
+                        "Dissimulation et rétention documentaire exercées par la Direction commerciale."
+                      ],
+                      "section_risques": [
+                        "Perte financière irrécouvrable de 150 000 000 FCFA.",
+                        "Distorsion des états financiers (chiffre d'affaires et résultat sous-évalués).",
+                        "Fraude ou détournement de stocks sous couvert de livraisons non suivies.",
+                        "Rejet des comptes et refus de quitus par le Conseil d'Administration, avec sanctions disciplinaires."
+                      ],
+                      "section_plan_action": {
+                        "Introduction": "Afin de restaurer la conformité aux exigences des Normes 14.3 et 14.4 du CRIPP et de sécuriser durablement la chaîne de revenus, nous formulons les recommandations prioritaires suivantes :",
+                        "Recommandations": [
+                          {
+                            "no": 1,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Émettre et notifier sans délai les factures relatives aux 150 000 000 FCFA d'expéditions en souffrance, procéder à leur comptabilisation intégrale après circularisation et confirmation de réception par les clients concernés.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 2,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Configurer dans l'ERP un blocage informatique strict et infranchissable (3-way matching automatisé) interdisant toute génération de bon de sortie magasin sans génération synchronisée et irréversible de la facture de vente.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 3,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Mettre en place un rapprochement mensuel contradictoire et formalisé entre les registres d'expéditions, les BL émargés et le journal des ventes, contresigné obligatoirement par le Responsable ADV et le Directeur Administratif et Financier (DAF).",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 4,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Diligenter immédiatement une mission d'investigation interne approfondie (audit forensic) mandatée par le Comité d'Audit afin de qualifier les responsabilités individuelles dans la chaîne commerciale et soumettre un rapport circonstancié au Conseil d'Administration.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          }
+                        ]
+                      },
+                      "section_commentaires_audites": "Non renseigné"
+                    },
+                    {
+                      "section_entete": {
+                        "Etape de mission": "Frap",
+                        "Reference": "Frap-002",
+                        "Criticité": "Critique",
+                        "Assertions": [
+                          "Formalisation",
+                          "Droits et obligations"
+                        ]
+                      },
+                      "section_intitule": "Rétention documentaire des liasses de livraison",
+                      "section_observation": [
+                        "La Charte d'audit interne approuvée par les organes de gouvernance et la Norme 14.1 du CRIPP (« Collecte d’informations pour l’analyse et l’évaluation ») consacrent un accès libre, direct, exhaustif et sans restriction de l'audit interne à l'ensemble des locaux, personnels, systèmes et pièces justificatives nécessaires à la conduite des travaux d'assurance.",
+                        "Dans le cadre de la vérification de régularité du cycle Ventes-Clients, l'équipe d'audit a formellement sollicité dès l'ouverture des travaux de terrain la communication intégrale des liasses physiques des bons de livraison (BL) relatives aux six derniers mois, afin de tester les assertions de Formalisation et de Droits et obligations."
+                      ],
+                      "section_constat": [
+                        "Rétention physique délibérée de plus de 40 % des liasses originales de bons de livraison exercée par les équipes de la Direction commerciale, conservées hors circuit comptable dans les bureaux des commerciaux.",
+                        "Blocage documentaire maintenu malgré de multiples relances formelles jusqu'à la veille de la clôture des travaux de terrain, neutralisant la capacité opérationnelle du chef de mission (Marcel N'Guessan) à exécuter les tests de conformité dans le calendrier arrêté.",
+                        "Impossibilité d'effectuer les vérifications d'émargement contradictoire des clients, de rapprochement séquentiel et de validation de la réalité des réceptions sur un échantillon représentatif.",
+                        "Atteinte flagrante à l'assertion de Formalisation (absence de centralisation et de traçabilité des pièces probantes) et à l'assertion de Droits et obligations (incapacité de prouver le transfert juridique de propriété des biens expédiés)."
+                      ],
+                      "section_causes_racines": [
+                        "Conservation des liasses originales hors circuit comptable dans les bureaux des commerciaux et absence de centralisation et de traçabilité des pièces probantes."
+                      ],
+                      "section_risques": [
+                        "Rupture de la piste d'audit, imposant une conclusion avec réserve ou une limitation d'étendue (Norme 14.5).",
+                        "Dissimulation de fraudes, de sorties fictives ou de retards de facturation.",
+                        "Exposition juridique et fiscale faute de preuves de livraison.",
+                        "Atteinte aux prérogatives d'investigation de l'audit interne."
+                      ],
+                      "section_plan_action": {
+                        "Introduction": "Afin de rétablir la transparence opérationnelle et de se conformer aux exigences méthodologiques de la Norme 14.1, nous formulons les recommandations suivantes :",
+                        "Recommandations": [
+                          {
+                            "no": 1,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Émettre sans délai une note de service de la Direction Générale rappelant à l'ensemble des directions opérationnelles l'obligation d'accès immédiat et sans réserve de l'audit interne à toutes les pièces probantes de l'entreprise.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 2,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Instaurer une procédure contraignante imposant la transmission quotidienne, sous bordereau de décharge numéroté, de l'exemplaire original émargé de chaque bon de livraison au service Comptabilité clients dès retour du transporteur.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 3,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Confier la garde exclusive et l'archivage (physique et scanné) des liasses de livraison à la Direction Financière, avec interdiction formelle de conservation de dossiers probants originaux au sein des équipes commerciales.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 4,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Inscrire au procès-verbal du Comité d'Audit cet incident de limitation d'accès comme entrave majeure à la mission, avec évaluation de sanctions disciplinaires à l'encontre des auteurs de la rétention.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          }
+                        ]
+                      },
+                      "section_commentaires_audites": "Non renseigné"
+                    },
+                    {
+                      "section_entete": {
+                        "Etape de mission": "Frap",
+                        "Reference": "Frap-003",
+                        "Criticité": "Majeur",
+                        "Assertions": [
+                          "Exhaustivité",
+                          "Exactitude"
+                        ]
+                      },
+                      "section_intitule": "Absence de rapprochement expéditions / journal des ventes",
+                      "section_observation": [
+                        "Les standards internationaux de contrôle interne et la méthodologie professionnelle d'audit interne prévoient la mise en œuvre d'un contrôle clé de surveillance permanente consistant à réconcilier périodiquement les flux logistiques (sorties physiques et bons de livraison émargés) avec les flux comptables (journal des ventes et comptes clients), afin de satisfaire aux assertions d'Exhaustivité et d'Exactitude des produits.",
+                        "Dans le cadre de l'évaluation de l'efficacité du dispositif de contrôle du cycle Ventes-Clients, l'équipe d'audit a examiné les feuilles de travail, les fiches de contrôle et les états périodiques censés matérialiser la surveillance de 2nd niveau exercée par la Direction Administrative et Financière sur les expéditions de l'exercice."
+                      ],
+                      "section_constat": [
+                        "Inexistence absolue d'états de rapprochement formalisés, documentés et signés entre les quantités sorties d'entrepôt (bons de livraison) et les quantités facturées (journal des ventes) sur l'ensemble de la période sous revue.",
+                        "Incapacité des services financiers d'identifier en temps opportun les décalages de quantités, les retards d'émission de factures ainsi que les sorties d'échantillons ou dotations commerciales non régularisées.",
+                        "Violation caractérisée de l'assertion d'Exhaustivité (absence de certitude sur la facturation de l'intégralité des biens expédiés) et de l'assertion d'Exactitude (absence de contrôle sur la concordance stricte des volumes facturés par rapport aux livraisons réelles)."
+                      ],
+                      "section_causes_racines": [
+                        "Fonctionnement en silos étanches entre la gestion des stocks/expéditions (entrepôt) et le service de facturation (ADV/Comptabilité), sans aucun recoupement contradictoire systématique."
+                      ],
+                      "section_risques": [
+                        "Angle mort de la surveillance permanente, propice aux fraudes et à l'évaporation d'actifs.",
+                        "Expéditions non facturées non détectées : perte financière et résultat minoré.",
+                        "Échantillons et promotions non régularisés : redressements fiscaux (TVA, IS).",
+                        "Créances clients et stocks non fiables au bilan."
+                      ],
+                      "section_plan_action": {
+                        "Introduction": "Afin de remédier à cette lacune de surveillance permanente conformément aux exigences des Normes professionnelles 14.3 et 14.4, nous recommandons :",
+                        "Recommandations": [
+                          {
+                            "no": 1,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Mettre en place un état de rapprochement hebdomadaire obligatoire et exhaustif entre les bordereaux de sortie d'entrepôt, les bons de livraison émis et le journal des ventes généré par l'ERP.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 2,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Instaurer une fiche de réconciliation normée, matérialisant le contrôle par le visa et la signature conjointe du Responsable Entrepôt et du Chef Comptable, avec identification et traitement immédiat des écarts sous 48 heures.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 3,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Définir une procédure spécifique d'émission des échantillons commerciaux et dons, soumise à bon de sortie valorisé et autorisation préalable conjointe du Directeur Commercial et du DAF.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 4,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Rendre obligatoire la validation mensuelle de la synthèse de ces rapprochements par le Directeur Administratif et Financier, avec conservation de la piste d'audit pour les revues de l'audit interne et des commissaires aux comptes.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          }
+                        ]
+                      },
+                      "section_commentaires_audites": "Non renseigné"
+                    },
+                    {
+                      "section_entete": {
+                        "Etape de mission": "Frap",
+                        "Reference": "Frap-004",
+                        "Criticité": "Majeur",
+                        "Assertions": [
+                          "Autorisation",
+                          "Évaluation"
+                        ]
+                      },
+                      "section_intitule": "Expéditions au-delà des plafonds de crédit clients",
+                      "section_observation": [
+                        "La politique de crédit management de l'entreprise et le recueil des délégations de pouvoirs stipulent que toute livraison de marchandises à crédit est strictement subordonnée au respect de la limite d'encours préalablement accordée au client et à l'absence d'arriérés de paiement non régularisés. Tout déblocage exceptionnel d'expédition en situation d'encours dépassé ou d'échéance échue nécessite une autorisation formelle, écrite et conjointe de la Direction Administrative et Financière et de la Direction Générale.",
+                        "Dans le cadre de l'audit du cycle Ventes-Clients, l'équipe d'audit a croisé les données de la balance âgée, les limites de crédit paramétrées dans l'ERP et les bordereaux de livraison émis sur la période sous revue, afin d'évaluer la conformité des flux aux assertions d'Autorisation et d'Évaluation."
+                      ],
+                      "section_constat": [
+                        "Identification de livraisons de marchandises d'une valeur totale cumulée de 38 500 000 FCFA effectuées au profit de clients dont les plafonds de crédit autorisés étaient d'ores et déjà saturés et qui cumulaient des arriérés d'impayés de plus de 90 jours.",
+                        "Absence de toute dérogation écrite, fiche de déblocage d'encours ou visa préalable délivré par la Direction Générale ou la Direction Financière pour autoriser ces sorties de stock exceptionnelles.",
+                        "Violation directe de l'assertion d'Autorisation (engagements financiers accordés hors champ des délégations de pouvoirs régulières) et de l'assertion d'Évaluation (détérioration non anticipée de la valeur recouvrable des créances clients inscrites à l'actif)."
+                      ],
+                      "section_causes_racines": [
+                        "Inexistence d'un blocage applicatif dans l'ERP au stade de l'émission du bon de livraison, permettant aux équipes ADV et logistique d'expédier les commandes sans contrôle préalable de solvabilité."
+                      ],
+                      "section_risques": [
+                        "Créances de 38 500 000 FCFA devenant douteuses, avec provisions pour dépréciation.",
+                        "Tension sur la trésorerie (hausse du BFR et du DSO).",
+                        "Contournement des règles de gouvernance et perte d'autorité de la fonction Crédit.",
+                        "Aléa moral : clients défaillants encouragés à différer leurs règlements."
+                      ],
+                      "section_plan_action": {
+                        "Introduction": "Afin de protéger la trésorerie et d'assainir le portefeuille créances conformément aux Normes 14.3 et 14.4 du CRIPP, nous formulons les recommandations suivantes :",
+                        "Recommandations": [
+                          {
+                            "no": 1,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Paramétrer dans l'ERP un blocage automatique infranchissable (« hard stop ») empêchant toute génération ou validation de bon de livraison dès lors que le plafond de crédit accordé est atteint ou qu'un impayé excède 30 jours.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 2,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Conditionner tout forçage de commande exceptionnel à un workflow électronique de double validation obligatoire associant le Directeur Administratif et Financier et le Directeur Général, adossé à un engagement formel de paiement sous quinzaine.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 3,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Suspendre sur-le-champ toute nouvelle commande aux comptes clients totalisant les 38 500 000 FCFA d'arriérés, leur adresser une mise en demeure et convenir d'un protocole d'apurement échelonné assorti de garanties réelles.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 4,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Instaurer la tenue mensuelle formelle d'un Comité de Crédit présidé par le DAF pour réévaluer trimestriellement la solvabilité des clients, actualiser les plafonds de crédit et statuer sur les créances nécessitant un passage au contentieux.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          }
+                        ]
+                      },
+                      "section_commentaires_audites": "Non renseigné"
+                    },
+                    {
+                      "section_entete": {
+                        "Etape de mission": "Frap",
+                        "Reference": "Frap-005",
+                        "Criticité": "Majeur",
+                        "Assertions": [
+                          "Formalisation",
+                          "Exhaustivité"
+                        ]
+                      },
+                      "section_intitule": "Carnets de livraison manuels et ruptures de séquence",
+                      "section_observation": [
+                        "Les règles de contrôle interne et la méthodologie professionnelle d'audit interne prescrivent l'unicité et l'inviolabilité de la piste d'audit, matérialisées par la génération automatique, séquentielle et ininterrompue des bons de livraison (BL) au sein de l'ERP. L'usage de supports manuels volants ou non référencés constitue une défaillance de conception majeure qui altère les assertions de Formalisation et d'Exhaustivité des transactions de sortie de stock.",
+                        "En application de la Norme 14.2 (« Analyses et constats potentiels de la mission »), les auditeurs ont procédé à des tests d'audit assistés par ordinateur (requêtes d'intégrité séquentielle) sur la base de données des expéditions du semestre, corroborés par une inspection physique inopinée des postes de travail en magasin."
+                      ],
+                      "section_constat": [
+                        "Découverte et recensement de 27 bordereaux de livraison émis sur des carnets à souche manuels « papier » volants, totalement inconnus de l'ERP et dépourvus d'identifiant dans le système d'information comptable.",
+                        "Constat de sauts de numérotation inexpliqués et récurrents sur la série chronologique des bons de livraison informatisés au cours du semestre sous revue.",
+                        "Violation directe de l'assertion de Formalisation (rupture de la traçabilité des pièces d'expédition) et de l'assertion d'Exhaustivité (incapacité à vérifier si les marchandises sorties sur carnets manuels ont fait l'objet d'une commande client et d'une facturation)."
+                      ],
+                      "section_causes_racines": [
+                        "Inexistence d'un registre d'attribution, de garde et de restitution des carnets manuels, les souches étant en libre accès dans l'entrepôt sans habilitation formelle."
+                      ],
+                      "section_risques": [
+                        "Sorties frauduleuses et détournements de stocks sous couvert de bordereaux manuels.",
+                        "Expéditions non enregistrées : chiffre d'affaires incomplet et perte financière.",
+                        "Écarts d'inventaire impossibles à justifier ou à concilier.",
+                        "Irrégularité fiscale en cas de contrôle (stocks minorés, flux non justifiés)."
+                      ],
+                      "section_plan_action": {
+                        "Introduction": "Afin de rétablir l'intégrité de la piste d'audit et la maîtrise des sorties de stock conformément aux Normes 14.2 et 14.4 du CRIPP, nous recommandons :",
+                        "Recommandations": [
+                          {
+                            "no": 1,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Proscrire définitivement le recours aux carnets manuels de livraison par note de service de la Direction Générale ; procéder à la collecte et à la destruction sous contrôle d'huissier ou de l'audit interne de toutes les souches résiduelles.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 2,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Imposer l'émission exclusive des bons de livraison via l'ERP par numérotation séquentielle automatique, chronologique et non modifiable, bloquant toute impression non tracée.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 3,
+                            "Priorité": "P1 - Immédiate",
+                            "action": "Diligenter sous 72 heures un inventaire physique inopiné et contradictoire des stocks en entrepôt, mené conjointement par l'Audit interne, la Comptabilité et la Logistique, pour quantifier et solder les écarts réels.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          },
+                          {
+                            "no": 4,
+                            "Priorité": "P2 - Court terme",
+                            "action": "Mettre en place une requête automatique mensuelle de détection des sauts de numérotation et ruptures de séquence des BL, dont le rapport d'anomalies devra être visé et justifié chaque mois par le Responsable Logistique et le Contrôleur de gestion.",
+                            "Responsable": "Non renseigné",
+                            "Échéance": "Non renseignée",
+                            "Statut d'acceptation": "Non renseigné"
+                          }
+                        ]
+                      },
+                      "section_commentaires_audites": "Non renseigné"
+                    }
+                  ]
+                },
+                {
+                  "table 8 - Visas": {
+                    "Directeur de l'audit interne": "Visa à apposer – M. ASSI Christian",
+                    "Audités pour action": [
+                      {
+                        "Fonction et nom": "Directeur Administratif et Financier (DAF)",
+                        "Engagement": "Visa et engagement sur le plan d'action à apposer – DAF"
+                      },
+                      {
+                        "Fonction et nom": "M. SORO Adama, Directeur commercial",
+                        "Engagement": "Visa et engagement sur le plan d'action à apposer – M. SORO Adama"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "[Command_json_schema]": "[Command] = /Table rapport_final\n[Command Manuel] = Étape mission\n[Processus] = Expéditions et facturation des ventes\n[Etape de mission] = Rapport final\n[Nature de [Etape de mission]] = [Rapport final]\n[Style de [Etape de mission]] = [Recos]\n[Etape précédente] = Rapport provisoire\n[Document etape sequentiel] = 1.Frap, 2.Synthèse des Frap, 3.Rapport provisoire\n[Modélisation design] = [Constat], [Évaluation du constat], [Plan d’action]\n[Modele] = no, Reference, Intitule, Criticité, Assertions, Impact chiffré, Nombre de recommandations, Responsable, Échéance\n[Pièces jointes] = Rapport provisoire\n[Regles_modelisation_rendu] = Page 1: Couverture isolée (table 2 + Reference, Statut, Date d'émission) puis saut de page; Page 2: Sommaire paginé complet; Page 3: Titre de section 'Cadre de la mission et synthèse de l'opinion' + table 1 complet + table 3 + table 4 + table 5; Page 4: Titre de section 'Synthèse des constats et plans d'action' + table 6 - Synthèse obligatoirement en tableau structuré 9 colonnes (colonne 7 titrée 'Nb recos'); Pages 5+: 1 section par FRAP (table 7) rendue EXCLUSIVEMENT en titres, sous-sections et paragraphes/puces (aucun tableau englobant), avec uniquement un tableau autonome à 6 colonnes pour les recommandations; Dernière page: Titre de section 'Visas et engagements d'exécution' + table 8 - Visas uniquement; Zéro page blanche."
+          }
+        ]
+        ```
+        
+    - .
+- N

@@ -1,0 +1,606 @@
+{
+  "Integration phase etapes mission": {
+    "E-revision": [
+      {
+        "no": 1,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de reconduction et d'acceptation",
+        "Étapes de mission": "Questionnaire de reconduction et revue des conclusions de l'exercice précédent",
+        "Justification": "Questionnaire généré, points d'attention repris du dossier permanent N-1",
+        "Norme": "ISA 210 / ISA 220",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 1\n[Logiciel] = E-revision\n[Phase] = Phase de reconduction et d'acceptation\n[Etape de mission] = Questionnaire de reconduction et revue des conclusions de l'exercice précédent\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Questionnaire généré, points d'attention repris du dossier permanent N-1\n[Modele] : Rubrique, Conclusion N-1, Point d'attention, Statut N, Décision\n[Document etape sequentiel] = Dossier permanent N-1, Rapport de mission N-1\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Dossier permanent N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 210 / ISA 220\n[Documents [Contexte data]] = Dossier permanent N-1, Rapport de mission N-1, Note de synthèse fin de mission N-1, Lettre de mission N-1, Historique des honoraires"
+      },
+      {
+        "no": 2,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de reconduction et d'acceptation",
+        "Étapes de mission": "Évaluation des menaces à l'indépendance et revue des honoraires",
+        "Justification": "Questionnaire de menaces et ratio de dépendance économique calculé depuis les honoraires saisis",
+        "Norme": "ISA 220 / Code d'éthique IESBA",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 2\n[Logiciel] = E-revision\n[Phase] = Phase de reconduction et d'acceptation\n[Etape de mission] = Évaluation des menaces à l'indépendance et revue des honoraires\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Questionnaire de reconduction et revue des conclusions de l'exercice précédent\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Questionnaire de menaces et ratio de dépendance économique calculé depuis les honoraires saisis\n[Modele] : Menace, Nature, Source, Mesure de sauvegarde, Conclusion\n[Document etape sequentiel] = Honoraires N et N-1, Questionnaire d'indépendance\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Honoraires N et N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 220 / Code d'éthique IESBA\n[Documents [Contexte data]] = Honoraires audit et hors audit N et N-1, Liste des services rendus au client, Déclarations d'indépendance de l'équipe, Politique d'indépendance du cabinet, Liens financiers ou personnels déclarés"
+      },
+      {
+        "no": 3,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de reconduction et d'acceptation",
+        "Étapes de mission": "Contrôle de conformité LAB/FT du client",
+        "Justification": "Questionnaire de vigilance standard",
+        "Norme": "Réglementation LAB/FT / ISA 250",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 3\n[Logiciel] = E-revision\n[Phase] = Phase de reconduction et d'acceptation\n[Etape de mission] = Contrôle de conformité LAB/FT du client\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Évaluation des menaces à l'indépendance et revue des honoraires\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Questionnaire de vigilance standard\n[Modele] : Critère de vigilance, Réponse, Source, Niveau de risque, Mesure\n[Document etape sequentiel] = Fiche d'identité de l'entité\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Fiche d'identité de l'entité, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Réglementation LAB/FT / ISA 250\n[Documents [Contexte data]] = Statuts et extrait RCCM, Liste des bénéficiaires effectifs, Liste des administrateurs et dirigeants, Pays et zones d'activité, Résultats de screening PPE et sanctions"
+      },
+      {
+        "no": 4,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de reconduction et d'acceptation",
+        "Étapes de mission": "Confirmation de la compétence et des ressources de l'équipe",
+        "Justification": "Adéquation profils / secteur du client",
+        "Norme": "ISA 220",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 4\n[Logiciel] = E-revision\n[Phase] = Phase de reconduction et d'acceptation\n[Etape de mission] = Confirmation de la compétence et des ressources de l'équipe\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Contrôle de conformité LAB/FT du client\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Adéquation profils / secteur du client\n[Modele] : Poste, Profil requis, Collaborateur proposé, Adéquation, Formation requise\n[Document etape sequentiel] = Plan d'affectation N-1\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Plan d'affectation N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 220\n[Documents [Contexte data]] = Matrice des compétences du cabinet, Profils et certifications des collaborateurs, Disponibilités de l'équipe, Besoins sectoriels du client, Équipe N-1"
+      },
+      {
+        "no": 5,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de reconduction et d'acceptation",
+        "Étapes de mission": "Mise à jour de la lettre de mission",
+        "Justification": "Lettre pré-remplie avec périmètre, responsabilités et honoraires",
+        "Norme": "ISA 210",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 5\n[Logiciel] = E-revision\n[Phase] = Phase de reconduction et d'acceptation\n[Etape de mission] = Mise à jour de la lettre de mission\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Confirmation de la compétence et des ressources de l'équipe\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Lettre pré-remplie avec périmètre, responsabilités et honoraires\n[Modele] : Rubrique, Valeur N-1, Valeur N, Mise à jour effectuée\n[Document etape sequentiel] = Lettre de mission N-1, Évaluation des menaces à l'indépendance\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Lettre de mission N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 210\n[Documents [Contexte data]] = Lettre de mission N-1, Honoraires proposés N, Périmètre et référentiel comptable (SYSCOHADA révisé), Calendrier prévisionnel, Modifications réglementaires ou statutaires"
+      },
+      {
+        "no": 6,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Mise à jour de la fiche d'identité de l'entité",
+        "Justification": "Fiche reprise du dossier permanent, changements signalés",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 6\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Mise à jour de la fiche d'identité de l'entité\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Mise à jour de la lettre de mission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Fiche reprise du dossier permanent, changements signalés\n[Modele] : Rubrique, Valeur N-1, Valeur N, Changement, Source\n[Document etape sequentiel] = Dossier permanent N-1\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Dossier permanent N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Fiche d'identité N-1, Statuts à jour et RCCM, Organigramme juridique, Liste des dirigeants et administrateurs, Actionnariat actualisé"
+      },
+      {
+        "no": 7,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Note d'actualisation de l'activité et du modèle économique",
+        "Justification": "Synthèse des évolutions de l'exercice",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 7\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Note d'actualisation de l'activité et du modèle économique\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Mise à jour de la fiche d'identité de l'entité\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Synthèse des évolutions de l'exercice\n[Modele] : Axe, Situation N-1, Évolution N, Risque associé, Impact audit\n[Document etape sequentiel] = Fiche d'identité de l'entité, Rapport de gestion\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Fiche d'identité de l'entité, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Rapport de gestion N-1 et projet N, Plan stratégique et budget, Répartition du chiffre d'affaires par activité, Contrats clés clients et fournisseurs, Presse et communications de l'entité"
+      },
+      {
+        "no": 8,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Guide et compte rendu des entretiens de planification",
+        "Justification": "Guides par interlocuteur (direction, DAF, audit interne, gouvernance), comptes rendus structurés",
+        "Norme": "ISA 315 / ISA 260",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 8\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Guide et compte rendu des entretiens de planification\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Note d'actualisation de l'activité et du modèle économique\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Guides par interlocuteur (direction, DAF, audit interne, gouvernance), comptes rendus structurés\n[Modele] : Interlocuteur, Thème, Question, Réponse, Suite à donner\n[Document etape sequentiel] = Fiche d'identité de l'entité, Note d'actualisation de l'activité\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Fiche d'identité de l'entité, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 260\n[Documents [Contexte data]] = Organigramme N, Comptes rendus d'entretiens N-1, Cartographie des risques de l'entité, Rapports d'audit interne, PV du conseil d'administration"
+      },
+      {
+        "no": 9,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Analyse des faits marquants et des changements",
+        "Justification": "Opérations significatives et changements (organisation, systèmes, dirigeants) à partir des documents importés",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 9\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Analyse des faits marquants et des changements\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Guide et compte rendu des entretiens de planification\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Opérations significatives et changements (organisation, systèmes, dirigeants) à partir des documents importés\n[Modele] : Événement, Date, Domaine impacté, Risque d'anomalie, Procédure associée\n[Document etape sequentiel] = Note d'actualisation de l'activité\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Note d'actualisation de l'activité, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = PV d'assemblées et du conseil, Contrats et avenants signés, Notes de direction, Changements de systèmes d'information, Opérations de restructuration ou de financement"
+      },
+      {
+        "no": 10,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Analyse sectorielle, réglementaire et de l'environnement économique",
+        "Justification": "Note actualisée, risques par secteur",
+        "Norme": "ISA 315 / ISA 250",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 10\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Analyse sectorielle, réglementaire et de l'environnement économique\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Analyse des faits marquants et des changements\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Note actualisée, risques par secteur\n[Modele] : Facteur, Description, Source, Risque pour l'entité, Assertion concernée\n[Document etape sequentiel] = Note d'actualisation de l'activité\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Note d'actualisation de l'activité, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 250\n[Documents [Contexte data]] = Études sectorielles, Textes réglementaires applicables (OHADA, BCEAO, fiscal), Indicateurs macroéconomiques, Benchmark des concurrents, Évolutions fiscales de l'exercice"
+      },
+      {
+        "no": 11,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Revue des PV, du budget, des reportings et des contrôles en cours",
+        "Justification": "Synthèse des documents importés (décisions, litiges, écarts, redressements possibles)",
+        "Norme": "ISA 315 / ISA 250",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 11\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Revue des PV, du budget, des reportings et des contrôles en cours\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Analyse sectorielle, réglementaire et de l'environnement économique\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Synthèse des documents importés (décisions, litiges, écarts, redressements possibles)\n[Modele] : Document, Date, Décision ou écart, Impact comptable, Procédure à prévoir\n[Document etape sequentiel] = Faits marquants, Fiche d'identité de l'entité\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Faits marquants, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 250\n[Documents [Contexte data]] = PV d'assemblées et du conseil, Budget N et réalisé, Reportings de gestion, Courriers de l'administration fiscale, Correspondances avocats et litiges"
+      },
+      {
+        "no": 12,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de connaissance de l'entité",
+        "Étapes de mission": "Mise à jour de la liste des parties liées",
+        "Justification": "Reprise du dossier permanent",
+        "Norme": "ISA 550",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 12\n[Logiciel] = E-revision\n[Phase] = Phase de connaissance de l'entité\n[Etape de mission] = Mise à jour de la liste des parties liées\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Revue des PV, du budget, des reportings et des contrôles en cours\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Reprise du dossier permanent\n[Modele] : Partie liée, Nature du lien, Transactions N, Solde, Risque\n[Document etape sequentiel] = Dossier permanent N-1\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Dossier permanent N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 550\n[Documents [Contexte data]] = Liste des parties liées N-1, Registre des conventions réglementées, Organigramme du groupe, Comptes courants d'associés, Déclarations des dirigeants"
+      },
+      {
+        "no": 13,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de procédures analytiques",
+        "Étapes de mission": "Balance comparative N / N-1 et variations du bilan et du résultat",
+        "Justification": "Calcul par import des balances, complète Revue analytique générale et Lead balance",
+        "Norme": "ISA 315 / ISA 520",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 13\n[Logiciel] = E-revision\n[Phase] = Phase de procédures analytiques\n[Etape de mission] = Balance comparative N / N-1 et variations du bilan et du résultat\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Mise à jour de la liste des parties liées\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Calcul par import des balances, complète Revue analytique générale et Lead balance\n[Modele] : Compte, Libellé, Solde N, Solde N-1, Variation, Variation en pourcentage, Explication\n[Document etape sequentiel] = Balances générales N et N-1\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Balances générales N et N-1, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 520\n[Documents [Contexte data]] = Balance générale N, Balance générale N-1, Plan comptable SYSCOHADA révisé, Grand livre N, Bilan et compte de résultat N-1"
+      },
+      {
+        "no": 14,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de procédures analytiques",
+        "Étapes de mission": "Ratios financiers et indicateurs clés",
+        "Justification": "Calcul direct depuis la balance",
+        "Norme": "ISA 520",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 14\n[Logiciel] = E-revision\n[Phase] = Phase de procédures analytiques\n[Etape de mission] = Ratios financiers et indicateurs clés\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Balance comparative N / N-1 et variations du bilan et du résultat\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Calcul direct depuis la balance\n[Modele] : Ratio, Formule, Valeur N, Valeur N-1, Variation, Commentaire\n[Document etape sequentiel] = Balance comparative\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Balance comparative, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 520\n[Documents [Contexte data]] = Balance générale N, Balance générale N-1, Ratios sectoriels de référence, Budget N, Rapport de gestion"
+      },
+      {
+        "no": 15,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de procédures analytiques",
+        "Étapes de mission": "Analyse de la marge et du chiffre d'affaires par ligne d'activité",
+        "Justification": "Analyse sur import des données de ventes",
+        "Norme": "ISA 520",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 15\n[Logiciel] = E-revision\n[Phase] = Phase de procédures analytiques\n[Etape de mission] = Analyse de la marge et du chiffre d'affaires par ligne d'activité\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Ratios financiers et indicateurs clés\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Analyse sur import des données de ventes\n[Modele] : Ligne d'activité, Chiffre d'affaires N, Chiffre d'affaires N-1, Marge N, Marge N-1, Variation, Explication\n[Document etape sequentiel] = Balance comparative\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Balance comparative, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 520\n[Documents [Contexte data]] = Journal des ventes N, Journal des ventes N-1, Tarifs et grilles de prix, Statistiques de volumes, Comptabilité analytique"
+      },
+      {
+        "no": 16,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de procédures analytiques",
+        "Étapes de mission": "Rapprochement des données financières et non financières",
+        "Justification": "Test de vraisemblance sur données importées",
+        "Norme": "ISA 520",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 16\n[Logiciel] = E-revision\n[Phase] = Phase de procédures analytiques\n[Etape de mission] = Rapprochement des données financières et non financières\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Analyse de la marge et du chiffre d'affaires par ligne d'activité\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Test de vraisemblance sur données importées\n[Modele] : Indicateur non financier, Valeur, Donnée financière associée, Écart, Conclusion\n[Document etape sequentiel] = Analyse de la marge et du chiffre d'affaires\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Analyse de la marge et du chiffre d'affaires, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 520\n[Documents [Contexte data]] = Effectifs et masse salariale, Volumes produits et vendus, Consommations d'énergie, Kilomètres ou heures facturés, Balance générale N"
+      },
+      {
+        "no": 17,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de procédures analytiques",
+        "Étapes de mission": "Analyse prévisionnelle de la trésorerie et situations intermédiaires",
+        "Justification": "Calcul sur balance à date",
+        "Norme": "ISA 315 / ISA 570",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 17\n[Logiciel] = E-revision\n[Phase] = Phase de procédures analytiques\n[Etape de mission] = Analyse prévisionnelle de la trésorerie et situations intermédiaires\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Rapprochement des données financières et non financières\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Calcul sur balance à date\n[Modele] : Période, Solde de trésorerie, Encaissements, Décaissements, Variation, Alerte\n[Document etape sequentiel] = Balance comparative, Ratios financiers\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Balance comparative, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 570\n[Documents [Contexte data]] = Balance à date intermédiaire, Plan de trésorerie, Relevés bancaires, Échéancier des dettes et créances, Situations intermédiaires"
+      },
+      {
+        "no": 18,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Descriptions et cartographie des cycles significatifs",
+        "Justification": "Cycles retenus selon la matérialité",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 18\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Descriptions et cartographie des cycles significatifs\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Analyse prévisionnelle de la trésorerie et situations intermédiaires\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Cycles retenus selon la matérialité\n[Modele] : Cycle, Processus, Sous processus, Opération, Acteur, Système\n[Document etape sequentiel] = Balance comparative, Seuils de signification\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Balance comparative, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Manuel des procédures, Organigramme et fiches de poste, Balance générale N, Cartographie des applications, Descriptions de cycles N-1"
+      },
+      {
+        "no": 19,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Questionnaire de prise de connaissance par cycle",
+        "Justification": "Généré par cycle comptable",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 19\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Questionnaire de prise de connaissance par cycle\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Descriptions et cartographie des cycles significatifs\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Généré par cycle comptable\n[Modele] : Cycle, Question, Réponse, Contrôle clé identifié, Document\n[Document etape sequentiel] = Cartographie des cycles significatifs\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Cartographie des cycles significatifs, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Manuel des procédures, Descriptions de cycles, Questionnaires N-1, Comptes rendus d'entretiens, Matrice des contrôles N-1"
+      },
+      {
+        "no": 20,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Tests de cheminement (walkthroughs)",
+        "Justification": "Feuille de test générée par processus clé",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 20\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Tests de cheminement (walkthroughs)\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Questionnaire de prise de connaissance par cycle\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Feuille de test générée par processus clé\n[Modele] : Processus, Étape, Document suivi, Contrôle observé, Conclusion\n[Document etape sequentiel] = Questionnaire de prise de connaissance par cycle\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Questionnaire de prise de connaissance par cycle, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Cartographie des cycles, Échantillon d'opérations de bout en bout, Manuel des procédures, Pièces justificatives associées, Walkthroughs N-1"
+      },
+      {
+        "no": 21,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Évaluation de l'environnement de contrôle, de l'évaluation des risques et du suivi des contrôles",
+        "Justification": "Questionnaire structuré, conclusion rédigée",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 21\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Évaluation de l'environnement de contrôle, de l'évaluation des risques et du suivi des contrôles\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Tests de cheminement (walkthroughs)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Questionnaire structuré, conclusion rédigée\n[Modele] : Composante, Question, Réponse, Évaluation, Conclusion\n[Document etape sequentiel] = Rapport d'audit interne, Entretiens de planification\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Rapport d'audit interne, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Code de conduite et chartes, Organigramme de gouvernance, Dispositif de gestion des risques, Rapports d'audit interne, PV du comité d'audit"
+      },
+      {
+        "no": 22,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Matrice des contrôles clés par cycle",
+        "Justification": "Tirée de la base de contrôles, étend Matrice de contrôle des comptes",
+        "Norme": "ISA 315 / ISA 330",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 22\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Matrice des contrôles clés par cycle\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Évaluation de l'environnement de contrôle, de l'évaluation des risques et du suivi des contrôles\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Tirée de la base de contrôles, étend Matrice de contrôle des comptes\n[Modele] : Cycle, Risque, Assertion, Contrôle clé, Type, Fréquence, Preuve\n[Document etape sequentiel] = Cartographie des cycles, Tests de cheminement\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Cartographie des cycles, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 330\n[Documents [Contexte data]] = Base de contrôles E-revision, Manuel des procédures, Résultats des walkthroughs, Matrice des contrôles N-1, Cartographie des risques"
+      },
+      {
+        "no": 23,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Évaluation des contrôles informatiques généraux et applicatifs",
+        "Justification": "Questionnaire SI standard",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 23\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Évaluation des contrôles informatiques généraux et applicatifs\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Matrice des contrôles clés par cycle\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Questionnaire SI standard\n[Modele] : Domaine SI, Question, Réponse, Application concernée, Évaluation\n[Document etape sequentiel] = Cartographie des cycles\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Cartographie des cycles, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Cartographie des applications, Politique de sécurité SI, Plan de sauvegarde et continuité, Procédures de gestion des changements, Rapports d'audit SI"
+      },
+      {
+        "no": 24,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Revue des habilitations et de la séparation des tâches",
+        "Justification": "Test sur matrice d'habilitations importée",
+        "Norme": "ISA 315 / ISA 330",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 24\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Revue des habilitations et de la séparation des tâches\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Évaluation des contrôles informatiques généraux et applicatifs\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Test sur matrice d'habilitations importée\n[Modele] : Utilisateur, Profil, Fonction, Droit attribué, Conflit détecté, Conclusion\n[Document etape sequentiel] = Évaluation des contrôles informatiques\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Évaluation des contrôles informatiques, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 330\n[Documents [Contexte data]] = Matrice d'habilitations ERP, Liste des utilisateurs actifs, Fiches de poste, Liste du personnel et mouvements RH, Matrice de séparation des tâches"
+      },
+      {
+        "no": 25,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Tableau des déficiences de contrôle interne et suivi des recommandations N-1",
+        "Justification": "Déficiences qualifiées, suivi automatisé des recommandations",
+        "Norme": "ISA 265",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 25\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Tableau des déficiences de contrôle interne et suivi des recommandations N-1\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Revue des habilitations et de la séparation des tâches\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Déficiences qualifiées, suivi automatisé des recommandations\n[Modele] : Déficience, Cycle, Gravité, Recommandation, Statut N-1, Statut N\n[Document etape sequentiel] = Matrice des contrôles clés, Lettre de contrôle interne N-1\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Matrice des contrôles clés, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 265\n[Documents [Contexte data]] = Lettre de contrôle interne N-1, Suivi des recommandations N-1, Résultats des tests de contrôles, Rapports d'audit interne, Réponses de la direction"
+      },
+      {
+        "no": 26,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de compréhension du contrôle interne",
+        "Étapes de mission": "Évaluation des prestataires externalisés",
+        "Justification": "Questionnaire de risques de sous-traitance",
+        "Norme": "ISA 402",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 26\n[Logiciel] = E-revision\n[Phase] = Phase de compréhension du contrôle interne\n[Etape de mission] = Évaluation des prestataires externalisés\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Tableau des déficiences de contrôle interne et suivi des recommandations N-1\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Questionnaire de risques de sous-traitance\n[Modele] : Prestataire, Service externalisé, Risque, Rapport d'assurance disponible, Évaluation\n[Document etape sequentiel] = Cartographie des cycles\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Cartographie des cycles, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 402\n[Documents [Contexte data]] = Liste des prestataires externalisés, Contrats de sous-traitance, Rapports d'assurance du prestataire, Flux de données externalisés, Revues de performance des prestataires"
+      },
+      {
+        "no": 27,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Guide de l'atelier d'évaluation des risques de l'équipe",
+        "Justification": "Support généré depuis les risques identifiés",
+        "Norme": "ISA 315 / ISA 240",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 27\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Guide de l'atelier d'évaluation des risques de l'équipe\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Évaluation des prestataires externalisés\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Support généré depuis les risques identifiés\n[Modele] : Thème, Risque identifié, Question de discussion, Participant, Décision\n[Document etape sequentiel] = Entretiens de planification, Faits marquants\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Entretiens de planification, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 240\n[Documents [Contexte data]] = Compte rendu des entretiens, Note sur l'activité et le secteur, Analyse des faits marquants, Ratios et analyses préliminaires, Risques de fraude connus"
+      },
+      {
+        "no": 28,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Risques d'anomalies significatives (états financiers et assertions)",
+        "Justification": "Risques liés aux comptes et aux assertions, étend Évaluation risque",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 28\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Risques d'anomalies significatives (états financiers et assertions)\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Guide de l'atelier d'évaluation des risques de l'équipe\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Risques liés aux comptes et aux assertions, étend Évaluation risque\n[Modele] : Poste, Cycle, Risque, Assertion, Probabilité, Impact, Criticité\n[Document etape sequentiel] = Atelier d'évaluation des risques, Balance comparative\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Atelier d'évaluation des risques, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Balance comparative, Analyse des faits marquants, Cartographie des cycles, Résultats des analyses analytiques, Risques N-1"
+      },
+      {
+        "no": 29,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Risque inhérent et risque lié au contrôle interne par poste",
+        "Justification": "Cotation par poste du bilan",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 29\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Risque inhérent et risque lié au contrôle interne par poste\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Risques d'anomalies significatives (états financiers et assertions)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Cotation par poste du bilan\n[Modele] : Poste du bilan, Risque inhérent, Risque lié au contrôle interne, Risque combiné, Justification\n[Document etape sequentiel] = Risques d'anomalies significatives, Matrice des contrôles clés\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Risques d'anomalies significatives, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Risques d'anomalies significatives, Matrice des contrôles clés, Évaluation de l'environnement de contrôle, Balance comparative, Cotation N-1"
+      },
+      {
+        "no": 30,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Matrice de risques significatifs",
+        "Justification": "Isole les risques à attention particulière",
+        "Norme": "ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 30\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Matrice de risques significatifs\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Risque inhérent et risque lié au contrôle interne par poste\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Isole les risques à attention particulière\n[Modele] : Risque, Poste, Assertion, Raison du caractère significatif, Réponse prévue\n[Document etape sequentiel] = Risque inhérent et risque lié au contrôle\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Risque inhérent et risque lié au contrôle, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315\n[Documents [Contexte data]] = Cotation des risques par poste, Évaluation du risque de fraude, Estimations comptables, Opérations inhabituelles, Parties liées"
+      },
+      {
+        "no": 31,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Matrice risques – assertions – procédures",
+        "Justification": "Lien automatique vers les feuilles de test et le programme de contrôle",
+        "Norme": "ISA 315 / ISA 330",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 31\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Matrice risques – assertions – procédures\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Matrice de risques significatifs\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Lien automatique vers les feuilles de test et le programme de contrôle\n[Modele] : Risque, Assertion, Poste, Procédure, Feuille de test, Référence\n[Document etape sequentiel] = Matrice de risques significatifs\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Matrice de risques significatifs, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 330\n[Documents [Contexte data]] = Matrice de risques significatifs, Base des feuilles de test E-revision, Programme de contrôle N-1, Matrice des contrôles clés, Seuils de signification"
+      },
+      {
+        "no": 32,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Évaluation du risque de fraude",
+        "Justification": "Triangle de la fraude, produits, contournement par la direction",
+        "Norme": "ISA 240",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 32\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Évaluation du risque de fraude\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Matrice risques – assertions – procédures\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Triangle de la fraude, produits, contournement par la direction\n[Modele] : Facteur, Pression, Opportunité, Rationalisation, Risque de fraude, Réponse\n[Document etape sequentiel] = Atelier d'évaluation des risques\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Atelier d'évaluation des risques, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 240\n[Documents [Contexte data]] = Entretiens avec la direction et la gouvernance, Dispositif anti-fraude, Incidents et alertes éthiques, Objectifs et primes de la direction, Résultats des analyses analytiques"
+      },
+      {
+        "no": 33,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Analyse des indicateurs de fraude (red flags)",
+        "Justification": "Détection sur données importées (écritures manuelles, anomalies)",
+        "Norme": "ISA 240",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 33\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Analyse des indicateurs de fraude (red flags)\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Évaluation du risque de fraude\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Détection sur données importées (écritures manuelles, anomalies)\n[Modele] : Test, Population, Anomalie détectée, Montant, Gravité, Suite\n[Document etape sequentiel] = Évaluation du risque de fraude\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Évaluation du risque de fraude, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 240\n[Documents [Contexte data]] = Journal comptable complet N, Écritures manuelles et de clôture, Liste des utilisateurs saisisseurs, Écritures hors horaires, Balance générale N"
+      },
+      {
+        "no": 34,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Risques sur les estimations comptables et les parties liées",
+        "Justification": "Provisions, dépréciations, apparentés",
+        "Norme": "ISA 540 / ISA 550",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 34\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Risques sur les estimations comptables et les parties liées\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Analyse des indicateurs de fraude (red flags)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Provisions, dépréciations, apparentés\n[Modele] : Estimation, Poste, Méthode, Incertitude, Risque, Procédure\n[Document etape sequentiel] = Matrice de risques significatifs\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Matrice de risques significatifs, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 540 / ISA 550\n[Documents [Contexte data]] = Détail des provisions et dépréciations, Méthodes d'évaluation retenues, Liste des parties liées, Hypothèses de la direction, Conventions réglementées"
+      },
+      {
+        "no": 35,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Risques de non-conformité, informatique et première application SYSCOHADA",
+        "Justification": "Grilles d'évaluation standard",
+        "Norme": "ISA 250 / ISA 315",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 35\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Risques de non-conformité, informatique et première application SYSCOHADA\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Risques sur les estimations comptables et les parties liées\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Grilles d'évaluation standard\n[Modele] : Domaine, Exigence, Situation constatée, Risque, Réponse\n[Document etape sequentiel] = Évaluation des contrôles informatiques, Analyse réglementaire\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Évaluation des contrôles informatiques, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 250 / ISA 315\n[Documents [Contexte data]] = Textes applicables, Plan comptable SYSCOHADA révisé, Évaluation SI, Notes de transition comptable, Déclarations fiscales et sociales"
+      },
+      {
+        "no": 36,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Continuité d'exploitation, litiges, événements postérieurs et opérations inhabituelles",
+        "Justification": "Analyses structurées depuis les données importées",
+        "Norme": "ISA 570 / ISA 560 / ISA 501",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 36\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Continuité d'exploitation, litiges, événements postérieurs et opérations inhabituelles\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Risques de non-conformité, informatique et première application SYSCOHADA\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Analyses structurées depuis les données importées\n[Modele] : Thème, Indice relevé, Montant, Risque, Procédure prévue\n[Document etape sequentiel] = Analyse prévisionnelle de la trésorerie, Faits marquants\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Analyse prévisionnelle de la trésorerie, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 570 / ISA 560 / ISA 501\n[Documents [Contexte data]] = Plan de trésorerie et budget, Courriers d'avocats, Litiges en cours, PV postérieurs à la clôture, Opérations inhabituelles"
+      },
+      {
+        "no": 37,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase d'évaluation des risques",
+        "Étapes de mission": "Mise à jour de l'évaluation en cours de mission",
+        "Justification": "Recalcul selon les constats des feuilles de test",
+        "Norme": "ISA 315 / ISA 330",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 37\n[Logiciel] = E-revision\n[Phase] = Phase d'évaluation des risques\n[Etape de mission] = Mise à jour de l'évaluation en cours de mission\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Continuité d'exploitation, litiges, événements postérieurs et opérations inhabituelles\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Recalcul selon les constats des feuilles de test\n[Modele] : Risque, Cotation initiale, Constat, Cotation révisée, Modification du programme\n[Document etape sequentiel] = Matrice risques – assertions – procédures\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Matrice risques – assertions – procédures, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 315 / ISA 330\n[Documents [Contexte data]] = Constats des feuilles de test, Anomalies relevées, Matrice de risques initiale, Programme de contrôle, Notes de revue manager"
+      },
+      {
+        "no": 38,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de seuils de signification",
+        "Étapes de mission": "Choix du référentiel et seuil de signification global",
+        "Justification": "Calcul sur produits, résultat, total actif ou capitaux propres",
+        "Norme": "ISA 320",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 38\n[Logiciel] = E-revision\n[Phase] = Phase de seuils de signification\n[Etape de mission] = Choix du référentiel et seuil de signification global\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Mise à jour de l'évaluation en cours de mission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Calcul sur produits, résultat, total actif ou capitaux propres\n[Modele] : Référentiel, Base, Montant de la base, Taux appliqué, Seuil global, Justification\n[Document etape sequentiel] = Balance comparative\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Balance comparative, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 320\n[Documents [Contexte data]] = Balance générale N, Comptes de résultat prévisionnels, Total bilan et capitaux propres, Grille de seuils du cabinet, Seuils N-1"
+      },
+      {
+        "no": 39,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de seuils de signification",
+        "Étapes de mission": "Seuil d'exécution",
+        "Justification": "Pourcentage appliqué au seuil global",
+        "Norme": "ISA 320",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 39\n[Logiciel] = E-revision\n[Phase] = Phase de seuils de signification\n[Etape de mission] = Seuil d'exécution\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Choix du référentiel et seuil de signification global\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Pourcentage appliqué au seuil global\n[Modele] : Seuil global, Pourcentage, Seuil d'exécution, Facteur de risque, Justification\n[Document etape sequentiel] = Seuil de signification global\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Seuil de signification global, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 320\n[Documents [Contexte data]] = Seuil global, Évaluation des risques, Anomalies historiques N-1, Environnement de contrôle, Grille du cabinet"
+      },
+      {
+        "no": 40,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de seuils de signification",
+        "Étapes de mission": "Seuils spécifiques et seuil de remontée des anomalies",
+        "Justification": "Calculs par poste sensible",
+        "Norme": "ISA 320 / ISA 450",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 40\n[Logiciel] = E-revision\n[Phase] = Phase de seuils de signification\n[Etape de mission] = Seuils spécifiques et seuil de remontée des anomalies\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Seuil d'exécution\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Calculs par poste sensible\n[Modele] : Poste sensible, Seuil spécifique, Seuil de remontée, Motif, Montant retenu\n[Document etape sequentiel] = Seuil d'exécution, Matrice de risques significatifs\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Seuil d'exécution, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 320 / ISA 450\n[Documents [Contexte data]] = Seuil d'exécution, Parties liées et rémunérations, Postes à risque significatif, Exigences réglementaires, Grille du cabinet"
+      },
+      {
+        "no": 41,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de seuils de signification",
+        "Étapes de mission": "Note de justification des seuils",
+        "Justification": "Note rédigée automatiquement, validation par l'associé hors automatisation",
+        "Norme": "ISA 320",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 41\n[Logiciel] = E-revision\n[Phase] = Phase de seuils de signification\n[Etape de mission] = Note de justification des seuils\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Seuils spécifiques et seuil de remontée des anomalies\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Note rédigée automatiquement, validation par l'associé hors automatisation\n[Modele] : Seuil, Base de calcul, Montant, Justification, Validation associé\n[Document etape sequentiel] = Seuils global, d'exécution et spécifiques\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Seuils global, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 320\n[Documents [Contexte data]] = Seuil global, Seuil d'exécution, Seuils spécifiques, Évaluation des risques, Seuils N-1"
+      },
+      {
+        "no": 42,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de seuils de signification",
+        "Étapes de mission": "Révision des seuils en cours de mission",
+        "Justification": "Recalcul depuis la balance actualisée",
+        "Norme": "ISA 320",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 42\n[Logiciel] = E-revision\n[Phase] = Phase de seuils de signification\n[Etape de mission] = Révision des seuils en cours de mission\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Note de justification des seuils\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Recalcul depuis la balance actualisée\n[Modele] : Seuil initial, Base actualisée, Seuil révisé, Écart, Motif\n[Document etape sequentiel] = Seuil de signification global\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Seuil de signification global, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 320\n[Documents [Contexte data]] = Balance actualisée, Seuils initiaux, Résultat intermédiaire, Faits postérieurs, Note de justification des seuils"
+      },
+      {
+        "no": 43,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Stratégie générale d'audit",
+        "Justification": "Étendue, calendrier et direction déduits des risques et seuils",
+        "Norme": "ISA 300",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 43\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Stratégie générale d'audit\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Révision des seuils en cours de mission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Étendue, calendrier et direction déduits des risques et seuils\n[Modele] : Rubrique, Description, Risque lié, Décision, Responsable\n[Document etape sequentiel] = Matrice de risques significatifs, Seuils de signification\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Matrice de risques significatifs, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 300\n[Documents [Contexte data]] = Matrice de risques significatifs, Seuils de signification, Évaluation du contrôle interne, Calendrier d'intervention, Stratégie N-1"
+      },
+      {
+        "no": 44,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plan de mission détaillé",
+        "Justification": "Décline la stratégie en procédures",
+        "Norme": "ISA 300",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 44\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plan de mission détaillé\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Stratégie générale d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Décline la stratégie en procédures\n[Modele] : Cycle, Risque, Procédure, Nature, Étendue, Date, Responsable\n[Document etape sequentiel] = Stratégie générale d'audit\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Stratégie générale d'audit, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 300\n[Documents [Contexte data]] = Stratégie générale d'audit, Matrice risques – assertions – procédures, Cartographie des cycles, Plan de mission N-1, Seuils d'exécution"
+      },
+      {
+        "no": 45,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Approche par cycle et décisions d'appui (contrôle interne, audit interne)",
+        "Justification": "Approche proposée selon l'évaluation des contrôles",
+        "Norme": "ISA 330 / ISA 610",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 45\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Approche par cycle et décisions d'appui (contrôle interne, audit interne)\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan de mission détaillé\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Approche proposée selon l'évaluation des contrôles\n[Modele] : Cycle, Évaluation du contrôle interne, Approche (contrôles ou substantive), Appui audit interne, Justification\n[Document etape sequentiel] = Matrice des contrôles clés, Plan de mission\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Matrice des contrôles clés, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 330 / ISA 610\n[Documents [Contexte data]] = Matrice des contrôles clés, Résultats des walkthroughs, Rapports d'audit interne, Évaluation des risques, Déficiences relevées"
+      },
+      {
+        "no": 46,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plan d'échantillonnage",
+        "Justification": "Tailles calculées selon risque et seuils",
+        "Norme": "ISA 530 / ISA 500",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 46\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plan d'échantillonnage\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Approche par cycle et décisions d'appui (contrôle interne, audit interne)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Tailles calculées selon risque et seuils\n[Modele] : Population, Poste, Méthode, Risque, Seuil d'exécution, Taille d'échantillon\n[Document etape sequentiel] = Seuils d'exécution, Approche par cycle\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Seuils d'exécution, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 530 / ISA 500\n[Documents [Contexte data]] = Balance générale N, Seuil d'exécution, Niveau de risque par cycle, Populations (journaux, listes), Grille d'échantillonnage du cabinet"
+      },
+      {
+        "no": 47,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plans de circularisation et d'assistance aux inventaires",
+        "Justification": "Listes de tiers et d'inventaires générées depuis la balance",
+        "Norme": "ISA 505 / ISA 501",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 47\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plans de circularisation et d'assistance aux inventaires\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan d'échantillonnage\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Listes de tiers et d'inventaires générées depuis la balance\n[Modele] : Tiers ou site, Compte, Solde, Type de confirmation, Date, Responsable\n[Document etape sequentiel] = Plan d'échantillonnage\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Plan d'échantillonnage, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 505 / ISA 501\n[Documents [Contexte data]] = Balance auxiliaire clients et fournisseurs, Liste des banques et comptes, Liste des sites de stockage, Liste des avocats et assureurs, Calendrier d'inventaire"
+      },
+      {
+        "no": 48,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plan des techniques informatisées et de revue des écritures manuelles",
+        "Justification": "Extractions et tests définis par risque",
+        "Norme": "ISA 240 / ISA 330",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 48\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plan des techniques informatisées et de revue des écritures manuelles\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plans de circularisation et d'assistance aux inventaires\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Extractions et tests définis par risque\n[Modele] : Test, Source de données, Critère, Population, Risque couvert, Responsable\n[Document etape sequentiel] = Analyse des red flags, Plan de mission\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Analyse des red flags, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 240 / ISA 330\n[Documents [Contexte data]] = Journal comptable N, Liste des écritures manuelles, Habilitations de saisie, Scripts d'extraction N-1, Dictionnaire de données ERP"
+      },
+      {
+        "no": 49,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plan de travail sur les estimations et les experts",
+        "Justification": "Diligences par estimation",
+        "Norme": "ISA 540 / ISA 620",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 49\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plan de travail sur les estimations et les experts\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan des techniques informatisées et de revue des écritures manuelles\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Diligences par estimation\n[Modele] : Estimation, Méthode de la direction, Diligence, Expert, Date\n[Document etape sequentiel] = Risques sur les estimations comptables\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Risques sur les estimations comptables, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 540 / ISA 620\n[Documents [Contexte data]] = Détail des estimations N, Méthodes et hypothèses de la direction, Rapports d'experts, Évaluations d'actifs, Données de marché"
+      },
+      {
+        "no": 50,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plan de coordination (co-commissariat) et d'audit des filiales et agences",
+        "Justification": "Répartition des cycles et du périmètre",
+        "Norme": "ISA 600",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 50\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plan de coordination (co-commissariat) et d'audit des filiales et agences\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan de travail sur les estimations et les experts\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Répartition des cycles et du périmètre\n[Modele] : Entité, Cycle, Auditeur responsable, Seuil de composante, Échéance\n[Document etape sequentiel] = Plan de mission\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Plan de mission, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 600\n[Documents [Contexte data]] = Organigramme juridique, Liste des filiales et agences, Seuils de composante, Contrats de co-commissariat, Instructions du groupe"
+      },
+      {
+        "no": 51,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Programmes de travail adaptés par cycle",
+        "Justification": "Généré depuis les feuilles de test, étend Programme de contrôle",
+        "Norme": "ISA 330",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 51\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Programmes de travail adaptés par cycle\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan de coordination (co-commissariat) et d'audit des filiales et agences\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Généré depuis les feuilles de test, étend Programme de contrôle\n[Modele] : Cycle, Test, Objectif, Assertion, Procédure, Échantillon, Référence\n[Document etape sequentiel] = Plan de mission, Plan d'échantillonnage\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Plan de mission, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 330\n[Documents [Contexte data]] = Base des feuilles de test E-revision, Plan de mission, Plan d'échantillonnage, Matrice risques – assertions – procédures, Programmes N-1"
+      },
+      {
+        "no": 52,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de stratégie et de plan de mission",
+        "Étapes de mission": "Plan de vérifications spécifiques",
+        "Justification": "Conventions réglementées, conformité légale, rapport de gestion",
+        "Norme": "ISA 250 / ISA 720",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 52\n[Logiciel] = E-revision\n[Phase] = Phase de stratégie et de plan de mission\n[Etape de mission] = Plan de vérifications spécifiques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Programmes de travail adaptés par cycle\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Conventions réglementées, conformité légale, rapport de gestion\n[Modele] : Vérification, Texte de référence, Procédure, Document, Échéance\n[Document etape sequentiel] = Stratégie générale d'audit\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Stratégie générale d'audit, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 250 / ISA 720\n[Documents [Contexte data]] = Textes légaux applicables, Liste des conventions réglementées, Rapport de gestion projet, Registre des assemblées, Liste des vérifications N-1"
+      },
+      {
+        "no": 53,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de ressources et de calendrier",
+        "Étapes de mission": "Budget d'heures par cycle et par grade",
+        "Justification": "Ventilation selon les risques et les cycles",
+        "Norme": "ISA 300 / ISA 220",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 53\n[Logiciel] = E-revision\n[Phase] = Phase de ressources et de calendrier\n[Etape de mission] = Budget d'heures par cycle et par grade\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan de vérifications spécifiques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Ventilation selon les risques et les cycles\n[Modele] : Cycle, Grade, Heures budgétées, Taux, Coût, Écart N-1\n[Document etape sequentiel] = Plan de mission détaillé\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Plan de mission détaillé, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 300 / ISA 220\n[Documents [Contexte data]] = Plan de mission, Matrice des risques, Budget N-1 et réalisé, Grille de taux horaires, Honoraires convenus"
+      },
+      {
+        "no": 54,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de ressources et de calendrier",
+        "Étapes de mission": "Calendrier d'intervention et de clôture",
+        "Justification": "Phases intérim, pré-clôture et final",
+        "Norme": "ISA 300",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 54\n[Logiciel] = E-revision\n[Phase] = Phase de ressources et de calendrier\n[Etape de mission] = Calendrier d'intervention et de clôture\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Budget d'heures par cycle et par grade\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Phases intérim, pré-clôture et final\n[Modele] : Phase, Date de début, Date de fin, Cycle, Livrable, Responsable\n[Document etape sequentiel] = Budget d'heures, Plan de mission\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Budget d'heures, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 300\n[Documents [Contexte data]] = Plan de mission, Calendrier de clôture de l'entité, Disponibilité de l'équipe, Échéances légales, Calendrier N-1"
+      },
+      {
+        "no": 55,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de ressources et de calendrier",
+        "Étapes de mission": "Matrice d'affectation de l'équipe",
+        "Justification": "Tâches réparties selon les compétences",
+        "Norme": "ISA 220",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 55\n[Logiciel] = E-revision\n[Phase] = Phase de ressources et de calendrier\n[Etape de mission] = Matrice d'affectation de l'équipe\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Calendrier d'intervention et de clôture\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Tâches réparties selon les compétences\n[Modele] : Collaborateur, Grade, Cycle affecté, Compétence, Charge\n[Document etape sequentiel] = Budget d'heures par cycle\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Budget d'heures par cycle, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 220\n[Documents [Contexte data]] = Budget d'heures, Matrice des compétences, Liste des collaborateurs, Calendrier d'intervention, Affectation N-1"
+      },
+      {
+        "no": 56,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de ressources et de calendrier",
+        "Étapes de mission": "Note de briefing de l'équipe",
+        "Justification": "Synthèse des risques, seuils et instructions",
+        "Norme": "ISA 220 / ISA 300",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 56\n[Logiciel] = E-revision\n[Phase] = Phase de ressources et de calendrier\n[Etape de mission] = Note de briefing de l'équipe\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Matrice d'affectation de l'équipe\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Synthèse des risques, seuils et instructions\n[Modele] : Rubrique, Contenu, Instruction, Responsable, Échéance\n[Document etape sequentiel] = Stratégie générale, Matrice d'affectation\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Stratégie générale, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 220 / ISA 300\n[Documents [Contexte data]] = Stratégie générale d'audit, Matrice de risques significatifs, Seuils de signification, Matrice d'affectation, Calendrier d'intervention"
+      },
+      {
+        "no": 57,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de ressources et de calendrier",
+        "Étapes de mission": "Liste des documents à fournir par le client (PBC)",
+        "Justification": "Générée par cycle depuis le plan de mission",
+        "Norme": "ISA 500 / ISA 300",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 57\n[Logiciel] = E-revision\n[Phase] = Phase de ressources et de calendrier\n[Etape de mission] = Liste des documents à fournir par le client (PBC)\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Note de briefing de l'équipe\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Générée par cycle depuis le plan de mission\n[Modele] : Cycle, Document demandé, Format, Échéance, Interlocuteur, Statut\n[Document etape sequentiel] = Plan de mission, Programmes de travail par cycle\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Plan de mission, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 500 / ISA 300\n[Documents [Contexte data]] = Plan de mission, Programmes de travail par cycle, PBC N-1, Calendrier d'intervention, Liste des interlocuteurs de l'entité"
+      },
+      {
+        "no": 58,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de communication et de validation",
+        "Étapes de mission": "Lettre de planification à la direction et aux gouvernants",
+        "Justification": "Approche, calendrier et responsabilités repris du plan",
+        "Norme": "ISA 260",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 58\n[Logiciel] = E-revision\n[Phase] = Phase de communication et de validation\n[Etape de mission] = Lettre de planification à la direction et aux gouvernants\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Liste des documents à fournir par le client (PBC)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Approche, calendrier et responsabilités repris du plan\n[Modele] : Rubrique, Contenu, Destinataire, Date, Suite\n[Document etape sequentiel] = Stratégie générale d'audit, Calendrier d'intervention\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Stratégie générale d'audit, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 260\n[Documents [Contexte data]] = Stratégie générale d'audit, Calendrier d'intervention, Lettre de mission actualisée, Risques significatifs, Liste des gouvernants"
+      },
+      {
+        "no": 59,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de communication et de validation",
+        "Étapes de mission": "Compte rendu de la réunion de lancement",
+        "Justification": "Trame pré-remplie, les engagements restent saisis par l'utilisateur",
+        "Norme": "ISA 260",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 59\n[Logiciel] = E-revision\n[Phase] = Phase de communication et de validation\n[Etape de mission] = Compte rendu de la réunion de lancement\n[Nature de [Etape de mission]] = [Modele document]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Lettre de planification à la direction et aux gouvernants\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Trame pré-remplie, les engagements restent saisis par l'utilisateur\n[Modele] : Point à l'ordre du jour, Discussion, Décision, Responsable, Échéance\n[Document etape sequentiel] = Lettre de planification, PBC\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Lettre de planification, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 260\n[Documents [Contexte data]] = Lettre de planification, Liste PBC, Calendrier d'intervention, Liste des participants, Compte rendu N-1"
+      },
+      {
+        "no": 60,
+        "Logiciel": "E-revision",
+        "Phases de mission": "Phase de communication et de validation",
+        "Étapes de mission": "Checklist de contrôle qualité de la phase de planification",
+        "Justification": "Vérification automatique de la complétude",
+        "Norme": "ISA 220 / ISQM 1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 60\n[Logiciel] = E-revision\n[Phase] = Phase de communication et de validation\n[Etape de mission] = Checklist de contrôle qualité de la phase de planification\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Compte rendu de la réunion de lancement\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Planification de la mission de révision des comptes\n[Objectif] = Vérification automatique de la complétude\n[Modele] : Étape de planification, Point de contrôle, Statut, Référence du dossier, Visa\n[Document etape sequentiel] = Ensemble des étapes de la phase de planification\n[Workflow de [Etape de mission]] = Activate\n[Workflow de [Etape de mission]] = Extraction des rubriques audit de Ensemble des étapes de la phase de planification, Comparaison automatique N / N-1\nNb de [Workflow de [Etape de mission]] = 2\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = ISA 220 / ISQM 1\n[Documents [Contexte data]] = Dossier de planification complet, Checklist qualité du cabinet, Politique qualité ISQM 1, Notes de revue manager, Revue de planification N-1"
+      }
+    ]
+  }
+}

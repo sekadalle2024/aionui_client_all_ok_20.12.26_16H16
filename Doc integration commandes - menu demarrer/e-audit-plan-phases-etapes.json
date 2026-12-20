@@ -1,0 +1,506 @@
+{
+  "Integration phase etapes mission": {
+    "E-audit plan": [
+      {
+        "no": 1,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Revue du dossier N-1",
+        "Étapes de mission": "Collecte du plan annuel d'audit N-1",
+        "Justification": "Point de départ de l'actualisation du plan",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 1\n[Logiciel] = E-audit plan\n[Phase] = Revue du dossier N-1\n[Etape de mission] = Collecte du plan annuel d'audit N-1\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Plan annuel d'audit N-1\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Point de départ de l'actualisation du plan\n[Modele] : Document, Phase, Référence N-1, Statut de collecte, Emplacement\n[Document etape sequentiel] = Plan annuel d'audit N-1, Rapport d'activité N-1\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Plan annuel d'audit N-1, Rapport d'activité N-1, PV du comité d'audit N-1, Charte d'audit interne, Univers d'audit N-1"
+      },
+      {
+        "no": 2,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Revue du dossier N-1",
+        "Étapes de mission": "Revue de l'univers d'audit N-1",
+        "Justification": "Identifier les entités et processus déjà couverts",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 2\n[Logiciel] = E-audit plan\n[Phase] = Revue du dossier N-1\n[Etape de mission] = Revue de l'univers d'audit N-1\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Collecte du plan annuel d'audit N-1\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Identifier les entités et processus déjà couverts\n[Modele] : Direction, Processus, Sous-processus, Dernière mission, Année, Statut\n[Document etape sequentiel] = Univers d'audit N-1, Organigramme\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Univers d'audit N-1, Organigramme, Cartographie des processus, Plan pluriannuel, Rapports finaux N-1"
+      },
+      {
+        "no": 3,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Revue du dossier N-1",
+        "Étapes de mission": "Revue de la cartographie des risques N-1",
+        "Justification": "Repérer les risques déjà cotés et leur évolution",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 3\n[Logiciel] = E-audit plan\n[Phase] = Revue du dossier N-1\n[Etape de mission] = Revue de la cartographie des risques N-1\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Revue de l'univers d'audit N-1\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Repérer les risques déjà cotés et leur évolution\n[Modele] : Processus, Risque, Criticité N-1, Dispositif de maîtrise, Évolution, Priorité de revue\n[Document etape sequentiel] = Cartographie des risques N-1, Échelles de cotation\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Cartographie des risques N-1, Échelles de cotation, Base des incidents, Rapports CAC, Suivi des recos"
+      },
+      {
+        "no": 4,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Revue du dossier N-1",
+        "Étapes de mission": "Revue du taux de réalisation du plan N-1",
+        "Justification": "Mesurer la capacité réelle à réaliser le plan",
+        "Norme CRIPP": "Norme 12.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 4\n[Logiciel] = E-audit plan\n[Phase] = Revue du dossier N-1\n[Etape de mission] = Revue du taux de réalisation du plan N-1\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Revue de la cartographie des risques N-1\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Mesurer la capacité réelle à réaliser le plan\n[Modele] : Mission, Statut, Jours-hommes prévus, Jours-hommes réalisés, Écart, Cause\n[Document etape sequentiel] = Plan annuel N-1, Feuilles de temps N-1\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 12.2\n[Documents [Contexte data]] = Plan annuel N-1, Feuilles de temps N-1, Tableau de bord des missions, Rapport d'activité, Budget N-1"
+      },
+      {
+        "no": 5,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Revue du dossier N-1",
+        "Étapes de mission": "Revue des missions reportées ou annulées N-1",
+        "Justification": "Replanifier les missions non réalisées en priorité",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 5\n[Logiciel] = E-audit plan\n[Phase] = Revue du dossier N-1\n[Etape de mission] = Revue des missions reportées ou annulées N-1\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Revue du taux de réalisation du plan N-1\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Replanifier les missions non réalisées en priorité\n[Modele] : Mission, Motif de report, Risque couvert, Criticité, Report en N O/N\n[Document etape sequentiel] = Plan annuel N-1, Notes de report\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Plan annuel N-1, Notes de report, PV du comité d'audit, Cartographie des risques, Demandes de la direction"
+      },
+      {
+        "no": 6,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Actualisation des étapes de mission N-1",
+        "Étapes de mission": "Actualisation de l'univers d'audit",
+        "Justification": "Mettre à jour l'univers plutôt que le reconstruire",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 6\n[Logiciel] = E-audit plan\n[Phase] = Actualisation des étapes de mission N-1\n[Etape de mission] = Actualisation de l'univers d'audit\n[Nature de [Etape de mission]] = [Actualisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Mettre à jour l'univers plutôt que le reconstruire\n[Modele] : Direction, Processus, Valeur N-1, Valeur N, Changement, Mise à jour effectuée\n[Document etape sequentiel] = Univers d'audit N-1, Organigramme actualisé\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Univers d'audit N-1, Organigramme actualisé, Nouveaux produits et projets, Notes de réorganisation, Cartographie des processus"
+      },
+      {
+        "no": 7,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Actualisation des étapes de mission N-1",
+        "Étapes de mission": "Actualisation de la cotation des risques",
+        "Justification": "Réévaluer probabilité et impact à partir de N-1",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 7\n[Logiciel] = E-audit plan\n[Phase] = Actualisation des étapes de mission N-1\n[Etape de mission] = Actualisation de la cotation des risques\n[Nature de [Etape de mission]] = [Actualisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Actualisation de l'univers d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Réévaluer probabilité et impact à partir de N-1\n[Modele] : Risque, Probabilité N-1, Probabilité N, Impact N-1, Impact N, Criticité N\n[Document etape sequentiel] = Cartographie des risques N-1, Base des incidents\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Cartographie des risques N-1, Base des incidents, KRI, Résultats de la surveillance permanente, Rapports CAC"
+      },
+      {
+        "no": 8,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Actualisation des étapes de mission N-1",
+        "Étapes de mission": "Actualisation de la hiérarchisation des risques",
+        "Justification": "Mettre à jour le classement des risques critiques",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 8\n[Logiciel] = E-audit plan\n[Phase] = Actualisation des étapes de mission N-1\n[Etape de mission] = Actualisation de la hiérarchisation des risques\n[Nature de [Etape de mission]] = [Actualisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Actualisation de la cotation des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Mettre à jour le classement des risques critiques\n[Modele] : Rang N-1, Risque, Criticité N, Rang N, Variation\n[Document etape sequentiel] = Cotation actualisée, Matrice de criticité\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Cotation actualisée, Matrice de criticité, Appétence au risque, Plan N-1, Incidents significatifs"
+      },
+      {
+        "no": 9,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Actualisation des étapes de mission N-1",
+        "Étapes de mission": "Actualisation du calendrier trimestriel",
+        "Justification": "Ajuster les jalons et périodes de forte activité",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 9\n[Logiciel] = E-audit plan\n[Phase] = Actualisation des étapes de mission N-1\n[Etape de mission] = Actualisation du calendrier trimestriel\n[Nature de [Etape de mission]] = [Actualisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Actualisation de la hiérarchisation des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Ajuster les jalons et périodes de forte activité\n[Modele] : Mission, T1, T2, T3, T4, Motif d'ajustement\n[Document etape sequentiel] = Calendrier N-1, Calendrier de clôture\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Calendrier N-1, Calendrier de clôture, Disponibilité des auditeurs, Plan actualisé, Contraintes des directions"
+      },
+      {
+        "no": 10,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Actualisation des étapes de mission N-1",
+        "Étapes de mission": "Actualisation du plan de charge",
+        "Justification": "Recalibrer les jours-hommes selon les écarts N-1",
+        "Norme CRIPP": "Norme 8.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 10\n[Logiciel] = E-audit plan\n[Phase] = Actualisation des étapes de mission N-1\n[Etape de mission] = Actualisation du plan de charge\n[Nature de [Etape de mission]] = [Actualisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Actualisation du calendrier trimestriel\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Recalibrer les jours-hommes selon les écarts N-1\n[Modele] : Mission, Jours-hommes N-1, Jours-hommes N, Écart, Cause, Ajustement\n[Document etape sequentiel] = Écarts budget réalisé N-1, Feuilles de temps\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 8.2\n[Documents [Contexte data]] = Écarts budget réalisé N-1, Feuilles de temps, Effectifs N, Plan actualisé, Compétences disponibles"
+      },
+      {
+        "no": 11,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Collecte et consolidation des données",
+        "Étapes de mission": "Importation de la cartographie des risques Excel",
+        "Justification": "Automatiser la reprise de la cartographie existante",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 11\n[Logiciel] = E-audit plan\n[Phase] = Collecte et consolidation des données\n[Etape de mission] = Importation de la cartographie des risques Excel\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele Excel]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Automatiser la reprise de la cartographie existante\n[Modele] : Onglet, Cycle, Processus, Risque, Probabilité, Impact, Criticité\n[Document etape sequentiel] = Cartographie Excel, Modèle d'import\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Cartographie Excel, Modèle d'import, Échelles de cotation, Taxonomie des risques, Dictionnaire de données"
+      },
+      {
+        "no": 12,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Collecte et consolidation des données",
+        "Étapes de mission": "Contrôle qualité des données importées",
+        "Justification": "Détecter doublons, vides et incohérences de cotation",
+        "Norme CRIPP": "Norme 12.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 12\n[Logiciel] = E-audit plan\n[Phase] = Collecte et consolidation des données\n[Etape de mission] = Contrôle qualité des données importées\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Importation de la cartographie des risques Excel\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Détecter doublons, vides et incohérences de cotation\n[Modele] : Ligne, Anomalie, Colonne, Gravité, Correction proposée\n[Document etape sequentiel] = Cartographie importée, Règles de contrôle\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 12.1\n[Documents [Contexte data]] = Cartographie importée, Règles de contrôle, Échelles de cotation, Taxonomie, Journal d'import"
+      },
+      {
+        "no": 13,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Collecte et consolidation des données",
+        "Étapes de mission": "Consolidation des sources de risques",
+        "Justification": "Fusionner cartographies, incidents et constats",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 13\n[Logiciel] = E-audit plan\n[Phase] = Collecte et consolidation des données\n[Etape de mission] = Consolidation des sources de risques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Contrôle qualité des données importées\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Fusionner cartographies, incidents et constats\n[Modele] : Source, Risque, Processus, Criticité, Doublon O/N, Risque consolidé\n[Document etape sequentiel] = Cartographie des risques, Base des incidents\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Cartographie des risques, Base des incidents, Rapports d'audit, Lettres du CAC, Suivi des recos"
+      },
+      {
+        "no": 14,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Collecte et consolidation des données",
+        "Étapes de mission": "Rapprochement cartographie et univers d'audit",
+        "Justification": "Relier chaque risque à une entité auditable",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 14\n[Logiciel] = E-audit plan\n[Phase] = Collecte et consolidation des données\n[Etape de mission] = Rapprochement cartographie et univers d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Consolidation des sources de risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Relier chaque risque à une entité auditable\n[Modele] : Risque, Processus, Entité, Univers d'audit, Écart de couverture\n[Document etape sequentiel] = Univers d'audit, Cartographie consolidée\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Univers d'audit, Cartographie consolidée, Organigramme, Cartographie des processus, Plan N-1"
+      },
+      {
+        "no": 15,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Collecte et consolidation des données",
+        "Étapes de mission": "Collecte des attentes des parties prenantes",
+        "Justification": "Intégrer les demandes du comité d'audit et de la direction",
+        "Norme CRIPP": "Norme 11.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 15\n[Logiciel] = E-audit plan\n[Phase] = Collecte et consolidation des données\n[Etape de mission] = Collecte des attentes des parties prenantes\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Rapprochement cartographie et univers d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Intégrer les demandes du comité d'audit et de la direction\n[Modele] : Partie prenante, Attente, Processus concerné, Priorité, Prise en compte O/N\n[Document etape sequentiel] = PV du comité d'audit, Demandes de la direction\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 11.1\n[Documents [Contexte data]] = PV du comité d'audit, Demandes de la direction, Plan stratégique, Exigences réglementaires, Courriers au service audit"
+      },
+      {
+        "no": 16,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Cotation et priorisation des risques",
+        "Étapes de mission": "Cotation des risques par criticité",
+        "Justification": "Calculer la criticité de chaque risque",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 16\n[Logiciel] = E-audit plan\n[Phase] = Cotation et priorisation des risques\n[Etape de mission] = Cotation des risques par criticité\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Calculer la criticité de chaque risque\n[Modele] : Risque, Probabilité, Impact, Criticité brute, Dispositif de maîtrise, Criticité nette\n[Document etape sequentiel] = Cartographie consolidée, Échelle de probabilité\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Cartographie consolidée, Échelle de probabilité, Échelle d'impact, Matrice de criticité, Évaluation de la maîtrise"
+      },
+      {
+        "no": 17,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Cotation et priorisation des risques",
+        "Étapes de mission": "Priorisation des risques",
+        "Justification": "Déterminer les risques à couvrir en priorité",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 17\n[Logiciel] = E-audit plan\n[Phase] = Cotation et priorisation des risques\n[Etape de mission] = Priorisation des risques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Cotation des risques par criticité\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Déterminer les risques à couvrir en priorité\n[Modele] : Risque, Criticité, Score de priorité, Rang, Justification\n[Document etape sequentiel] = Risques cotés, Appétence au risque\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Risques cotés, Appétence au risque, Plan stratégique, Incidents récents, Attentes des parties prenantes"
+      },
+      {
+        "no": 18,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Cotation et priorisation des risques",
+        "Étapes de mission": "Hiérarchisation des risques",
+        "Justification": "Classer les risques par niveau d'enjeu",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 18\n[Logiciel] = E-audit plan\n[Phase] = Cotation et priorisation des risques\n[Etape de mission] = Hiérarchisation des risques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Priorisation des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Classer les risques par niveau d'enjeu\n[Modele] : Niveau, Risque, Processus, Criticité, Direction concernée\n[Document etape sequentiel] = Risques priorisés, Seuils de criticité\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Risques priorisés, Seuils de criticité, Matrice de criticité, Univers d'audit, Cartographie consolidée"
+      },
+      {
+        "no": 19,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Cotation et priorisation des risques",
+        "Étapes de mission": "Score de priorisation pondéré",
+        "Justification": "Combiner risque, enjeu stratégique et historique de couverture",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 19\n[Logiciel] = E-audit plan\n[Phase] = Cotation et priorisation des risques\n[Etape de mission] = Score de priorisation pondéré\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Hiérarchisation des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Combiner risque, enjeu stratégique et historique de couverture\n[Modele] : Processus, Score de risque, Poids stratégique, Ancienneté du dernier audit, Score global, Rang\n[Document etape sequentiel] = Risques cotés, Poids de pondération\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Risques cotés, Poids de pondération, Historique de couverture, Plan stratégique, Résultats de contrôle permanent"
+      },
+      {
+        "no": 20,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Cotation et priorisation des risques",
+        "Étapes de mission": "Identification des risques critiques",
+        "Justification": "Isoler les risques imposant une mission",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 20\n[Logiciel] = E-audit plan\n[Phase] = Cotation et priorisation des risques\n[Etape de mission] = Identification des risques critiques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Score de priorisation pondéré\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Isoler les risques imposant une mission\n[Modele] : Risque critique, Criticité, Processus, Mission proposée, Délai d'intervention\n[Document etape sequentiel] = Risques hiérarchisés, Seuil critique\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Risques hiérarchisés, Seuil critique, Incidents significatifs, Exigences réglementaires, Rapports CAC"
+      },
+      {
+        "no": 21,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Élaboration du plan annuel d'audit",
+        "Étapes de mission": "Formulation du plan annuel d'audit",
+        "Justification": "Produire le plan annuel fondé sur les risques",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 21\n[Logiciel] = E-audit plan\n[Phase] = Élaboration du plan annuel d'audit\n[Etape de mission] = Formulation du plan annuel d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Produire le plan annuel fondé sur les risques\n[Modele] : Mission, Processus, Risque couvert, Criticité, Nature, Trimestre, Priorité\n[Document etape sequentiel] = Risques priorisés, Univers d'audit\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Risques priorisés, Univers d'audit, Plan N-1, Capacité disponible, Attentes des parties prenantes"
+      },
+      {
+        "no": 22,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Élaboration du plan annuel d'audit",
+        "Étapes de mission": "Plan d'audit par risques critiques",
+        "Justification": "Dédier des missions aux risques critiques",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 22\n[Logiciel] = E-audit plan\n[Phase] = Élaboration du plan annuel d'audit\n[Etape de mission] = Plan d'audit par risques critiques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Formulation du plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Dédier des missions aux risques critiques\n[Modele] : Risque critique, Mission, Objectif, Périmètre, Période, Responsable\n[Document etape sequentiel] = Risques critiques, Univers d'audit\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Risques critiques, Univers d'audit, Cartographie consolidée, Capacité disponible, Appétence au risque"
+      },
+      {
+        "no": 23,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Élaboration du plan annuel d'audit",
+        "Étapes de mission": "Fiches synthétiques de mission",
+        "Justification": "Préciser objectifs, périmètre et équipe de chaque mission",
+        "Norme CRIPP": "Norme 13.3",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 23\n[Logiciel] = E-audit plan\n[Phase] = Élaboration du plan annuel d'audit\n[Etape de mission] = Fiches synthétiques de mission\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Plan d'audit par risques critiques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Préciser objectifs, périmètre et équipe de chaque mission\n[Modele] : Mission, Objectif, Périmètre, Risques clés, Période, Équipe pressentie\n[Document etape sequentiel] = Plan annuel formulé, Cartographie des risques\n[Nb de lignes] = 15\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.3\n[Documents [Contexte data]] = Plan annuel formulé, Cartographie des risques, Univers d'audit, Plan de charge, Charte d'audit interne"
+      },
+      {
+        "no": 24,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Élaboration du plan annuel d'audit",
+        "Étapes de mission": "Définition de la nature des missions",
+        "Justification": "Distinguer assurance, conseil, investigation et suivi",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 24\n[Logiciel] = E-audit plan\n[Phase] = Élaboration du plan annuel d'audit\n[Etape de mission] = Définition de la nature des missions\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Fiches synthétiques de mission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Distinguer assurance, conseil, investigation et suivi\n[Modele] : Mission, Nature, Déclencheur, Justification, Livrable\n[Document etape sequentiel] = Plan annuel formulé, Demandes de la direction\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Plan annuel formulé, Demandes de la direction, Alertes et incidents, Recos ouvertes, Exigences réglementaires"
+      },
+      {
+        "no": 25,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Élaboration du plan annuel d'audit",
+        "Étapes de mission": "Plan pluriannuel d'audit",
+        "Justification": "Couvrir l'univers d'audit sur un cycle",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 25\n[Logiciel] = E-audit plan\n[Phase] = Élaboration du plan annuel d'audit\n[Etape de mission] = Plan pluriannuel d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Définition de la nature des missions\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Couvrir l'univers d'audit sur un cycle\n[Modele] : Processus, Fréquence, Dernier passage, Prochaine échéance, N+1, N+2, N+3\n[Document etape sequentiel] = Univers d'audit, Plan annuel N\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Univers d'audit, Plan annuel N, Historique de couverture, Criticité des risques, Capacité pluriannuelle"
+      },
+      {
+        "no": 26,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Ressources et budget du plan",
+        "Étapes de mission": "Plan de charge en jours-hommes",
+        "Justification": "Dimensionner chaque mission par phase",
+        "Norme CRIPP": "Norme 8.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 26\n[Logiciel] = E-audit plan\n[Phase] = Ressources et budget du plan\n[Etape de mission] = Plan de charge en jours-hommes\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Dimensionner chaque mission par phase\n[Modele] : Mission, Préparation, Réalisation, Conclusion, Total jours-hommes\n[Document etape sequentiel] = Plan annuel, Fiches de mission\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 8.2\n[Documents [Contexte data]] = Plan annuel, Fiches de mission, Écarts budget réalisé N-1, Effectifs, Jours disponibles"
+      },
+      {
+        "no": 27,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Ressources et budget du plan",
+        "Étapes de mission": "Affectation des compétences",
+        "Justification": "Associer les profils aux missions",
+        "Norme CRIPP": "Norme 10.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 27\n[Logiciel] = E-audit plan\n[Phase] = Ressources et budget du plan\n[Etape de mission] = Affectation des compétences\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Plan de charge en jours-hommes\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Associer les profils aux missions\n[Modele] : Mission, Compétence requise, Auditeur affecté, Niveau, Superviseur\n[Document etape sequentiel] = Plan de charge, Matrice de compétences\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 10.2\n[Documents [Contexte data]] = Plan de charge, Matrice de compétences, Effectifs, Certifications, Plan de formation"
+      },
+      {
+        "no": 28,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Ressources et budget du plan",
+        "Étapes de mission": "Budget de la fonction audit",
+        "Justification": "Chiffrer coûts internes, déplacements et expertise externe",
+        "Norme CRIPP": "Norme 10.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 28\n[Logiciel] = E-audit plan\n[Phase] = Ressources et budget du plan\n[Etape de mission] = Budget de la fonction audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Affectation des compétences\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Chiffrer coûts internes, déplacements et expertise externe\n[Modele] : Mission, Coût interne, Déplacements, Expertise externe, Budget total\n[Document etape sequentiel] = Plan de charge, Budget N-1\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 10.1\n[Documents [Contexte data]] = Plan de charge, Budget N-1, Barèmes de coûts, Besoins d'expertise, Outils et licences"
+      },
+      {
+        "no": 29,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Ressources et budget du plan",
+        "Étapes de mission": "Réserve de capacité et missions non couvertes",
+        "Justification": "Mesurer l'impact des domaines non couverts",
+        "Norme CRIPP": "Norme 8.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 29\n[Logiciel] = E-audit plan\n[Phase] = Ressources et budget du plan\n[Etape de mission] = Réserve de capacité et missions non couvertes\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Budget de la fonction audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Mesurer l'impact des domaines non couverts\n[Modele] : Domaine non couvert, Risque, Criticité, Impact sur l'assurance, Réserve de capacité\n[Document etape sequentiel] = Plan de charge, Risques hiérarchisés\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 8.2\n[Documents [Contexte data]] = Plan de charge, Risques hiérarchisés, Capacité totale, Missions ponctuelles, Demandes non planifiées"
+      },
+      {
+        "no": 30,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Ressources et budget du plan",
+        "Étapes de mission": "Coordination des assurances",
+        "Justification": "Articuler audit, contrôle permanent, conformité et CAC",
+        "Norme CRIPP": "Norme 9.5",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 30\n[Logiciel] = E-audit plan\n[Phase] = Ressources et budget du plan\n[Etape de mission] = Coordination des assurances\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Réserve de capacité et missions non couvertes\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Articuler audit, contrôle permanent, conformité et CAC\n[Modele] : Processus, Contrôle permanent, Conformité, Qualité, CAC, Niveau de confiance\n[Document etape sequentiel] = Plan du contrôle permanent, Plan de conformité\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.5\n[Documents [Contexte data]] = Plan du contrôle permanent, Plan de conformité, Programme du CAC, Univers d'audit, Matrice des lignes de défense"
+      },
+      {
+        "no": 31,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Validation et communication du plan",
+        "Étapes de mission": "Note de synthèse décisionnelle du plan",
+        "Justification": "Présenter faits marquants et décisions attendues",
+        "Norme CRIPP": "Norme 11.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 31\n[Logiciel] = E-audit plan\n[Phase] = Validation et communication du plan\n[Etape de mission] = Note de synthèse décisionnelle du plan\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Présenter faits marquants et décisions attendues\n[Modele] : Rubrique, Contenu, Décision attendue, Destinataire\n[Document etape sequentiel] = Plan annuel d'audit, Plan de charge\n[Nb de lignes] = 15\n[Nb de colonnes] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 11.3\n[Documents [Contexte data]] = Plan annuel d'audit, Plan de charge, Budget, Risques critiques, Charte d'audit interne"
+      },
+      {
+        "no": 32,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Validation et communication du plan",
+        "Étapes de mission": "Rapport du plan d'audit",
+        "Justification": "Formaliser méthodologie, univers, priorisation et calendrier",
+        "Norme CRIPP": "Norme 11.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 32\n[Logiciel] = E-audit plan\n[Phase] = Validation et communication du plan\n[Etape de mission] = Rapport du plan d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Note de synthèse décisionnelle du plan\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Formaliser méthodologie, univers, priorisation et calendrier\n[Modele] : Section, Contenu attendu, Norme CRIPP, Source\n[Document etape sequentiel] = Plan annuel d'audit, Cartographie des risques\n[Nb de lignes] = 15\n[Nb de colonnes] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 11.3\n[Documents [Contexte data]] = Plan annuel d'audit, Cartographie des risques, Univers d'audit, Plan de charge, Suivi des recos"
+      },
+      {
+        "no": 33,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Validation et communication du plan",
+        "Étapes de mission": "Présentation au comité d'audit",
+        "Justification": "Obtenir l'approbation du plan et des ressources",
+        "Norme CRIPP": "Norme 8.1",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 33\n[Logiciel] = E-audit plan\n[Phase] = Validation et communication du plan\n[Etape de mission] = Présentation au comité d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Rapport du plan d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Obtenir l'approbation du plan et des ressources\n[Modele] : Diapositive, Message clé, Donnée à présenter, Décision demandée\n[Document etape sequentiel] = Rapport du plan d'audit, Note de synthèse\n[Nb de lignes] = 15\n[Nb de colonnes] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 8.1\n[Documents [Contexte data]] = Rapport du plan d'audit, Note de synthèse, Risques critiques, Budget, Plan de charge"
+      },
+      {
+        "no": 34,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Validation et communication du plan",
+        "Étapes de mission": "PV de validation du plan",
+        "Justification": "Tracer approbation, réserves et limitations de périmètre",
+        "Norme CRIPP": "Norme 6.3",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 34\n[Logiciel] = E-audit plan\n[Phase] = Validation et communication du plan\n[Etape de mission] = PV de validation du plan\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Présentation au comité d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Tracer approbation, réserves et limitations de périmètre\n[Modele] : Décision, Instance, Date, Réserve, Responsable de suite\n[Document etape sequentiel] = Plan annuel d'audit, Note de synthèse\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 6.3\n[Documents [Contexte data]] = Plan annuel d'audit, Note de synthèse, Rapport du plan, Charte du comité d'audit, Ordre du jour du comité"
+      },
+      {
+        "no": 35,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Validation et communication du plan",
+        "Étapes de mission": "Communication du plan aux directions",
+        "Justification": "Informer les directions des missions et périodes prévues",
+        "Norme CRIPP": "Norme 11.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 35\n[Logiciel] = E-audit plan\n[Phase] = Validation et communication du plan\n[Etape de mission] = Communication du plan aux directions\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = PV de validation du plan\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Informer les directions des missions et périodes prévues\n[Modele] : Direction, Mission, Période, Interlocuteur, Accusé de réception\n[Document etape sequentiel] = Plan validé, Calendrier trimestriel\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 11.1\n[Documents [Contexte data]] = Plan validé, Calendrier trimestriel, Organigramme, Liste de diffusion, Politique de confidentialité"
+      },
+      {
+        "no": 36,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Analyse de données du plan",
+        "Étapes de mission": "Analyse statistique du plan",
+        "Justification": "Décrire répartition des missions par risque et direction",
+        "Norme CRIPP": "Norme 14.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 36\n[Logiciel] = E-audit plan\n[Phase] = Analyse de données du plan\n[Etape de mission] = Analyse statistique du plan\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Décrire répartition des missions par risque et direction\n[Modele] : Direction, Nb de missions, Nb de risques critiques, Criticité moyenne, Jours-hommes\n[Document etape sequentiel] = Plan annuel d'audit, Cartographie des risques\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 14.1\n[Documents [Contexte data]] = Plan annuel d'audit, Cartographie des risques, Plan de charge, Univers d'audit, Historique N-1"
+      },
+      {
+        "no": 37,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Analyse de données du plan",
+        "Étapes de mission": "Analyse de couverture des risques",
+        "Justification": "Vérifier que les risques majeurs sont couverts",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 37\n[Logiciel] = E-audit plan\n[Phase] = Analyse de données du plan\n[Etape de mission] = Analyse de couverture des risques\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Analyse statistique du plan\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Vérifier que les risques majeurs sont couverts\n[Modele] : Risque, Criticité, Mission couvrante, Couvert O/N, Écart de couverture\n[Document etape sequentiel] = Plan annuel d'audit, Risques hiérarchisés\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Plan annuel d'audit, Risques hiérarchisés, Univers d'audit, Plan pluriannuel, Programme du CAC"
+      },
+      {
+        "no": 38,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Analyse de données du plan",
+        "Étapes de mission": "Analyse des écarts criticité et effort d'audit",
+        "Justification": "Aligner l'effort sur la criticité",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 38\n[Logiciel] = E-audit plan\n[Phase] = Analyse de données du plan\n[Etape de mission] = Analyse des écarts criticité et effort d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Analyse de couverture des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Aligner l'effort sur la criticité\n[Modele] : Processus, Criticité, Jours-hommes alloués, Effort attendu, Écart\n[Document etape sequentiel] = Plan de charge, Risques cotés\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Plan de charge, Risques cotés, Plan annuel d'audit, Budget, Historique de couverture"
+      },
+      {
+        "no": 39,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Analyse de données du plan",
+        "Étapes de mission": "Analyse des tendances de criticité",
+        "Justification": "Détecter les risques en hausse ou émergents",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 39\n[Logiciel] = E-audit plan\n[Phase] = Analyse de données du plan\n[Etape de mission] = Analyse des tendances de criticité\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Analyse des écarts criticité et effort d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Détecter les risques en hausse ou émergents\n[Modele] : Risque, Criticité N-1, Criticité N, Variation, Tendance, Action de veille\n[Document etape sequentiel] = Cartographie N-1 et N, Base des incidents\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Cartographie N-1 et N, Base des incidents, KRI, Veille réglementaire, Rapports d'activité"
+      },
+      {
+        "no": 40,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Analyse de données du plan",
+        "Étapes de mission": "Tableau de bord des indicateurs du plan",
+        "Justification": "Piloter le plan par des indicateurs clés",
+        "Norme CRIPP": "Norme 12.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 40\n[Logiciel] = E-audit plan\n[Phase] = Analyse de données du plan\n[Etape de mission] = Tableau de bord des indicateurs du plan\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Analyse des tendances de criticité\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Piloter le plan par des indicateurs clés\n[Modele] : Indicateur, Valeur, Seuil, Tendance, Commentaire\n[Document etape sequentiel] = Plan annuel d'audit, Taux de réalisation\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 12.2\n[Documents [Contexte data]] = Plan annuel d'audit, Taux de réalisation, Suivi des missions, Suivi des recos, Feuilles de temps"
+      },
+      {
+        "no": 41,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Suivi post mission du plan",
+        "Étapes de mission": "Suivi de réalisation du plan",
+        "Justification": "Suivre l'avancement des missions planifiées",
+        "Norme CRIPP": "Norme 12.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 41\n[Logiciel] = E-audit plan\n[Phase] = Suivi post mission du plan\n[Etape de mission] = Suivi de réalisation du plan\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Suivre l'avancement des missions planifiées\n[Modele] : Mission, Statut, Date prévue, Date réelle, Jours de retard, Motif\n[Document etape sequentiel] = Plan annuel d'audit, Tableau de bord des missions\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 12.2\n[Documents [Contexte data]] = Plan annuel d'audit, Tableau de bord des missions, Feuilles de temps, Calendrier, Rapports de mission"
+      },
+      {
+        "no": 42,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Suivi post mission du plan",
+        "Étapes de mission": "Suivi des modifications du plan",
+        "Justification": "Tracer ajouts, reports et annulations en cours d'année",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 42\n[Logiciel] = E-audit plan\n[Phase] = Suivi post mission du plan\n[Etape de mission] = Suivi des modifications du plan\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Suivi de réalisation du plan\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Tracer ajouts, reports et annulations en cours d'année\n[Modele] : Mission, Modification, Motif, Décision, Date, Validé par\n[Document etape sequentiel] = Plan annuel d'audit, Demandes de la direction\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.4\n[Documents [Contexte data]] = Plan annuel d'audit, Demandes de la direction, Alertes et incidents, PV du comité d'audit, Capacité disponible"
+      },
+      {
+        "no": 43,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Suivi post mission du plan",
+        "Étapes de mission": "Suivi des recommandations issues des missions",
+        "Justification": "Intégrer l'état des recos dans le pilotage du plan",
+        "Norme CRIPP": "Norme 15.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 43\n[Logiciel] = E-audit plan\n[Phase] = Suivi post mission du plan\n[Etape de mission] = Suivi des recommandations issues des missions\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Suivi des modifications du plan\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Intégrer l'état des recos dans le pilotage du plan\n[Modele] : Mission, Recommandation, Statut, Échéance, Retard, Mission de suivi prévue\n[Document etape sequentiel] = Suivi des recos, Rapports finaux\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 15.2\n[Documents [Contexte data]] = Suivi des recos, Rapports finaux, Plan d'actions, Preuves de mise en œuvre, Plan annuel d'audit"
+      },
+      {
+        "no": 44,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Suivi post mission du plan",
+        "Étapes de mission": "Mise à jour de la cartographie après mission",
+        "Justification": "Réajuster la cotation selon les constats",
+        "Norme CRIPP": "Norme 13.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 44\n[Logiciel] = E-audit plan\n[Phase] = Suivi post mission du plan\n[Etape de mission] = Mise à jour de la cartographie après mission\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Suivi des recommandations issues des missions\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Réajuster la cotation selon les constats\n[Modele] : Risque, Criticité avant, Constat, Criticité après, Justification\n[Document etape sequentiel] = Rapports finaux, FRAP\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 13.2\n[Documents [Contexte data]] = Rapports finaux, FRAP, Cartographie des risques, Suivi des recos, Résultats des tests"
+      },
+      {
+        "no": 45,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Suivi post mission du plan",
+        "Étapes de mission": "Bilan annuel du plan d'audit",
+        "Justification": "Rendre compte du plan réalisé au comité d'audit",
+        "Norme CRIPP": "Norme 11.3",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 45\n[Logiciel] = E-audit plan\n[Phase] = Suivi post mission du plan\n[Etape de mission] = Bilan annuel du plan d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Mise à jour de la cartographie après mission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Rendre compte du plan réalisé au comité d'audit\n[Modele] : Rubrique, Prévu, Réalisé, Écart, Enseignement pour N+1\n[Document etape sequentiel] = Plan annuel d'audit, Taux de réalisation\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 11.3\n[Documents [Contexte data]] = Plan annuel d'audit, Taux de réalisation, Rapports finaux, Suivi des recos, Tableau de bord du plan"
+      },
+      {
+        "no": 46,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Modélisation des templates du plan",
+        "Étapes de mission": "Template de l'univers d'audit",
+        "Justification": "Standardiser la structure de l'univers d'audit",
+        "Norme CRIPP": "Norme 9.3",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 46\n[Logiciel] = E-audit plan\n[Phase] = Modélisation des templates du plan\n[Etape de mission] = Template de l'univers d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan annuel d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Standardiser la structure de l'univers d'audit\n[Modele] : Direction, Processus, Sous-processus, Site, Responsable, Dernier passage\n[Document etape sequentiel] = Univers d'audit existant, Organigramme\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.3\n[Documents [Contexte data]] = Univers d'audit existant, Organigramme, Cartographie des processus, Plan N-1, Taxonomie des risques"
+      },
+      {
+        "no": 47,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Modélisation des templates du plan",
+        "Étapes de mission": "Template de la fiche de mission",
+        "Justification": "Standardiser les fiches synthétiques de mission",
+        "Norme CRIPP": "Norme 9.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 47\n[Logiciel] = E-audit plan\n[Phase] = Modélisation des templates du plan\n[Etape de mission] = Template de la fiche de mission\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Template de l'univers d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Standardiser les fiches synthétiques de mission\n[Modele] : Rubrique, Description, Source, Obligatoire O/N\n[Document etape sequentiel] = Fiches de mission N-1, Lettre de mission\n[Nb de lignes] = 15\n[Nb de colonnes] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.3\n[Documents [Contexte data]] = Fiches de mission N-1, Lettre de mission, Plan annuel d'audit, Charte d'audit interne, Manuel d'audit interne"
+      },
+      {
+        "no": 48,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Modélisation des templates du plan",
+        "Étapes de mission": "Template du rapport du plan d'audit",
+        "Justification": "Standardiser le rapport de présentation du plan",
+        "Norme CRIPP": "Norme 9.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 48\n[Logiciel] = E-audit plan\n[Phase] = Modélisation des templates du plan\n[Etape de mission] = Template du rapport du plan d'audit\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Template de la fiche de mission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Standardiser le rapport de présentation du plan\n[Modele] : Section, Contenu attendu, Norme CRIPP, Longueur\n[Document etape sequentiel] = Rapport du plan N-1, Rapport d'activité\n[Nb de lignes] = 15\n[Nb de colonnes] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.3\n[Documents [Contexte data]] = Rapport du plan N-1, Rapport d'activité, Normes CRIPP, Charte d'audit interne, Manuel d'audit interne"
+      },
+      {
+        "no": 49,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Modélisation des templates du plan",
+        "Étapes de mission": "Template du calendrier et plan de charge",
+        "Justification": "Standardiser calendrier trimestriel et jours-hommes",
+        "Norme CRIPP": "Norme 9.3",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 49\n[Logiciel] = E-audit plan\n[Phase] = Modélisation des templates du plan\n[Etape de mission] = Template du calendrier et plan de charge\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele Excel]\n[Etape précédente] = Template du rapport du plan d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Standardiser calendrier trimestriel et jours-hommes\n[Modele] : Onglet, Mission, T1, T2, T3, T4, Jours-hommes\n[Document etape sequentiel] = Calendrier N-1, Plan de charge N-1\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.3\n[Documents [Contexte data]] = Calendrier N-1, Plan de charge N-1, Feuilles de temps, Effectifs, Modèle de planning"
+      },
+      {
+        "no": 50,
+        "Logiciel": "E-audit plan",
+        "Phases de mission": "Modélisation des templates du plan",
+        "Étapes de mission": "Template de la matrice de priorisation",
+        "Justification": "Standardiser cotation, pondération et classement",
+        "Norme CRIPP": "Norme 9.3",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 50\n[Logiciel] = E-audit plan\n[Phase] = Modélisation des templates du plan\n[Etape de mission] = Template de la matrice de priorisation\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele Excel]\n[Etape précédente] = Template du calendrier et plan de charge\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = plan annuel d'audit interne\n[Objectif] = Standardiser cotation, pondération et classement\n[Modele] : Onglet, Risque, Critère, Pondération, Score, Rang\n[Document etape sequentiel] = Cartographie des risques, Échelles de cotation\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Norme cripp] = Norme 9.3\n[Documents [Contexte data]] = Cartographie des risques, Échelles de cotation, Poids de pondération, Plan N-1, Méthodologie d'élaboration du plan"
+      }
+    ]
+  }
+}

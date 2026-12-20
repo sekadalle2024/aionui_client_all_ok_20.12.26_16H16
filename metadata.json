@@ -1,0 +1,8 @@
+{
+  "name": "aionui_client_all_ok_20.12.26_16H16",
+  "description": "Automatically installs the AionUI project and its dependencies using senior frontend development expertise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "name": "Chatbot Rotation Gemini - 01 Test 200 + Model Selector",
+  "nodes": [
+    {
+      "id": "d66b77b4-3136-4e05-848f-21320179c977",
+      "name": "Guide de configuration",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -900,
+        -260
+      ],
+      "parameters": {
+        "width": 470,
+        "height": 220,
+        "color": 4,
+        "content": "## Solution 1 — Test Statut 200 + Model Selector (1 seul AI Agent)\n1. Associez vos credentials Google Gemini sur les 4 nœuds **Gemini 3.5 Flash Lite - PROJET D/E/G/H**.\n2. Pour activer le test HTTP `200` préalable, définissez `GEMINI_KEY_D`, `GEMINI_KEY_E`, `GEMINI_KEY_G`, `GEMINI_KEY_H` (sinon rotation round-robin simple).\n3. `DEEP_PING = false` (GET modèle, 0 token) ou `true` (ping 1 token anti-429)."
+      }
+    },
+    {
+      "id": "77af48ee-7280-4d5e-872c-a92173a6f206",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -860,
+        40
+      ],
+      "webhookId": "0971ea64-e73a-4b6b-a92b-54037f4c2a00",
+      "parameters": {
+        "options": {}
+      }
+    },
+    {
+      "id": "a28eca0e-300a-4ab9-8056-97a74087cfd5",
+      "name": "Test Clés & Modèle (200) + Rotation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -600,
+        40
+      ],
+      "parameters": {
+        "jsCode": "// Test HTTP 200 (cle + modele gemini-3.5-flash-lite) + Rotation Round-Robin + Cooldown\n// Option DEEP_PING :\n//   - false (defaut) : GET /models/gemini-3.5-flash-lite (0 token de generation, verifie cle + acces modele)\n//   - true           : POST generateContent (maxOutputTokens: 1) pour detecter aussi un 429 RPM actif\nconst DEEP_PING = false;\nconst MODEL_ID = \"gemini-3.5-flash-lite\";\nconst COOLDOWN_429_MS = 60 * 1000;\nconst COOLDOWN_AUTH_MS = 5 * 60 * 1000;\n\nconst slots = [\n  { index: 1, label: \"PROJET D\", key: String($env.GEMINI_KEY_D || \"\").trim() },\n  { index: 2, label: \"PROJET E\", key: String($env.GEMINI_KEY_E || \"\").trim() },\n  { index: 3, label: \"PROJET G\", key: String($env.GEMINI_KEY_G || \"\").trim() },\n  { index: 4, label: \"PROJET H\", key: String($env.GEMINI_KEY_H || \"\").trim() },\n];\n\nconst staticData = $getWorkflowStaticData(\"global\");\nif (!staticData.cooldownUntil || typeof staticData.cooldownUntil !== \"object\") {\n  staticData.cooldownUntil = {};\n}\n\nconst execMode = String($execution?.mode || \"\").toLowerCase();\nconst isTestMode = execMode === \"manual\" || $workflow?.active === false;\nconst getStartIndex = (len) => {\n  if (!isTestMode) {\n    return Number.isInteger(staticData.rrIndex) ? staticData.rrIndex % len : 0;\n  }\n  const rawId = String($execution?.id || \"\");\n  return /^\\d+$/.test(rawId) ? parseInt(rawId, 10) % len : Math.floor(Math.random() * len);\n};\n\n// Dedoublonne les cles identiques (ex: PROJET G === PROJET H)\nconst seenKeys = new Set();\nconst activeSlots = [];\nfor (const s of slots) {\n  if (s.key && !seenKeys.has(s.key)) {\n    seenKeys.add(s.key);\n    activeSlots.push(s);\n  }\n}\n\nconst input = $input.first().json || {};\n\n// Si aucune variable $env n'est definie, bascule en mode round-robin simple (compatibilite credentials UI seules)\nif (!activeSlots.length) {\n  const prev = getStartIndex(4);\n  const keyIndex = prev + 1;\n  if (!isTestMode) staticData.rrIndex = (prev + 1) % 4;\n  return [{\n    json: {\n      ...input,\n      keyIndex,\n      selectedProject: slots[keyIndex - 1].label,\n      mode: isTestMode ? \"round_robin_test_mode_no_env_keys\" : \"round_robin_only_no_env_keys\",\n      checks: [],\n    }\n  }];\n}\n\nconst now = Date.now();\nconst start = getStartIndex(activeSlots.length);\nconst checks = [];\nlet chosen = null;\n\nfor (let offset = 0; offset < activeSlots.length; offset++) {\n  const pos = (start + offset) % activeSlots.length;\n  const slot = activeSlots[pos];\n  const until = Number(staticData.cooldownUntil[slot.label] || 0);\n  if (until > now) {\n    checks.push({ project: slot.label, status: \"cooldown\", remainingSec: Math.ceil((until - now) / 1000) });\n    continue;\n  }\n\n  try {\n    if (DEEP_PING) {\n      await this.helpers.httpRequest({\n        method: \"POST\",\n        url: \"https://generativelanguage.googleapis.com/v1beta/models/\" + MODEL_ID + \":generateContent?key=\" + encodeURIComponent(slot.key),\n        headers: { \"Content-Type\": \"application/json\" },\n        body: { contents: [{ role: \"user\", parts: [{ text: \"ok\" }] }], generationConfig: { maxOutputTokens: 1 } },\n        timeout: 5000,\n        json: true,\n      });\n    } else {\n      await this.helpers.httpRequest({\n        method: \"GET\",\n        url: \"https://generativelanguage.googleapis.com/v1beta/models/\" + MODEL_ID + \"?key=\" + encodeURIComponent(slot.key),\n        timeout: 5000,\n        json: true,\n      });\n    }\n\n    checks.push({ project: slot.label, status: 200 });\n    chosen = slot;\n    if (!isTestMode) staticData.rrIndex = (pos + 1) % activeSlots.length;\n    delete staticData.cooldownUntil[slot.label];\n    break;\n  } catch (err) {\n    const status = err?.statusCode || err?.response?.status || err?.cause?.status || 0;\n    checks.push({ project: slot.label, status: status || \"error\", message: String(err?.message || \"\").slice(0, 120) });\n    if (status === 429) staticData.cooldownUntil[slot.label] = now + COOLDOWN_429_MS;\n    else if (status === 401 || status === 403 || status === 404) staticData.cooldownUntil[slot.label] = now + COOLDOWN_AUTH_MS;\n  }\n}\n\nif (!chosen) {\n  throw new Error(\"Aucune cle Gemini disponible en statut 200 : \" + JSON.stringify(checks));\n}\n\nreturn [{\n  json: {\n    ...input,\n    keyIndex: chosen.index,\n    selectedProject: chosen.label,\n    mode: DEEP_PING ? \"deep_ping_200\" : \"model_check_200\",\n    rotationMode: isTestMode ? \"execution_id_test_mode\" : \"staticData_round_robin\",\n    checks,\n  }\n}];"
+      }
+    },
+    {
+      "id": "4c559ba5-d170-4fba-b4ae-f014f1fd57ea",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2,
+      "position": [
+        -260,
+        40
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.chatInput || $json.message || \"\" }}",
+        "options": {
+          "systemMessage": "Tu es un assistant IA utile, clair et concis. Réponds en français."
+        }
+      }
+    },
+    {
+      "id": "fc0fe63c-b5d3-4415-ae0d-277d14028cb1",
+      "name": "Simple Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        -120,
+        290
+      ],
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $(\"When chat message received\").item.json.sessionId || \"default\" }}",
+        "contextWindowLength": 8
+      }
+    },
+    {
+      "id": "fd6852e5-647b-4137-8242-29e13db38ce2",
+      "name": "Model Selector (Rotation)",
+      "type": "@n8n/n8n-nodes-langchain.modelSelector",
+      "typeVersion": 1,
+      "position": [
+        -420,
+        290
+      ],
+      "parameters": {
+        "numberInputs": 4,
+        "rules": {
+          "rule": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "dfa19efc-170a-4d7d-81e0-84845ef5e8ad",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 1
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 2,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "55afdbdf-896e-40a7-b538-5498a85a69f7",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 2
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 3,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "baec6be8-88c7-4248-ad4f-829b5185d147",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 3
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "modelIndex": 4,
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c864571f-dbd3-44f8-9dd1-8e4db43d1278",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 4
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "184d0db1-b7fd-4801-bf3f-2ea4490a7538",
+      "name": "Gemini 3.5 Flash Lite - PROJET D",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -680,
+        520
+      ],
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash-lite",
+        "options": {
+          "temperature": 0.3
+        }
+      }
+    },
+    {
+      "id": "d2a34f3b-6879-4c1e-82de-4be201b43e1e",
+      "name": "Gemini 3.5 Flash Lite - PROJET E",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -470,
+        520
+      ],
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash-lite",
+        "options": {
+          "temperature": 0.3
+        }
+      }
+    },
+    {
+      "id": "58a91e8b-e389-41e8-9971-132d736b91fa",
+      "name": "Gemini 3.5 Flash Lite - PROJET G",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -260,
+        520
+      ],
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash-lite",
+        "options": {
+          "temperature": 0.3
+        }
+      }
+    },
+    {
+      "id": "8c954512-0e89-46d5-954a-db0989f2c7fe",
+      "name": "Gemini 3.5 Flash Lite - PROJET H",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -50,
+        520
+      ],
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash-lite",
+        "options": {
+          "temperature": 0.3
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Test Clés & Modèle (200) + Rotation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Test Clés & Modèle (200) + Rotation": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Model Selector (Rotation)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini 3.5 Flash Lite - PROJET D": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini 3.5 Flash Lite - PROJET E": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Gemini 3.5 Flash Lite - PROJET G": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Gemini 3.5 Flash Lite - PROJET H": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 3
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveExecutionProgress": false,
+    "saveManualExecutions": false,
+    "saveDataSuccessExecution": "none"
+  }
+}

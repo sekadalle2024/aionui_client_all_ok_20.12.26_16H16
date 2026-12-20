@@ -1,0 +1,702 @@
+{
+  "name": "Chatbot Rotation Gemini - 04 (4 Google + Fallback OpenRouter Payant)",
+  "nodes": [
+    {
+      "id": "af083393-97fe-40fe-8096-5377e1657c69",
+      "name": "Guide de configuration",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -1280,
+        -420
+      ],
+      "parameters": {
+        "width": 680,
+        "height": 250,
+        "color": 4,
+        "content": "## Chatbot Rotation Gemini - 04 (4 Google + Fallback OpenRouter Payant)\n1. Ouvrez **`Edit Fields (Choix Modèle)`** et activez **un seul modèle Google** à `true` : `gemini_3_5_flash_lite`, `gemini_3_6_flash`, `gemini_hydrogen` ou `gemini_helium`.\n2. Les **4 nœuds `Test HTTP`** testent dynamiquement ce modèle (0 token consommé), filtrent les clés en **HTTP 200**, puis font tourner uniquement les clés saines.\n3. **Fallback OpenRouter payant** : si **aucune** clé Google ne répond `200 OK` (ou si `force_openrouter = true`), le routeur bascule automatiquement sur **OpenRouter** (`keyIndex = 5`)."
+      }
+    },
+    {
+      "id": "8dc52eb8-5040-48ea-a884-2b03edfc4035",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -1240,
+        120
+      ],
+      "webhookId": "6620b171-b479-4eef-a0d9-be7649e04e0d",
+      "parameters": {
+        "options": {}
+      }
+    },
+    {
+      "id": "4a612b13-3334-48c6-805e-3ea44dc73cc3",
+      "name": "Edit Fields (Choix Modèle)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -1000,
+        120
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "8ce0953c-4660-4ea0-83af-4eb43812d29a",
+              "name": "gemini_3_5_flash_lite",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "id": "01cc4b89-d8ad-4b7c-b798-3721ee18c4d9",
+              "name": "gemini_3_6_flash",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "id": "4fe4b784-ded8-4dae-b0af-7e0edb7dabff",
+              "name": "gemini_hydrogen",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "id": "ade78927-e5d7-415b-ae63-7226bc5ac37e",
+              "name": "gemini_helium",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "id": "c7aa15db-60a0-4dff-a5f7-2571f9140b9d",
+              "name": "force_openrouter",
+              "value": false,
+              "type": "boolean"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "dc691b3a-6874-4d4a-a80b-70aa58e8f7fd",
+      "name": "Test HTTP PROJET D",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -720,
+        -60
+      ],
+      "onError": "continueRegularOutput",
+      "alwaysOutputData": true,
+      "parameters": {
+        "method": "GET",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $json.gemini_helium ? 'gemini-helium' : $json.gemini_hydrogen ? 'gemini-4-hydrogen' : $json.gemini_3_6_flash ? 'gemini-3.6-flash' : 'gemini-3.5-flash-lite' }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googlePalmApi",
+        "options": {
+          "timeout": 5000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          }
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "6es4LLMZYU08VtCo",
+          "name": "OHADA D"
+        }
+      }
+    },
+    {
+      "id": "27da1eb5-dff6-4333-a177-82bc50a86506",
+      "name": "Test HTTP PROJET E",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -720,
+        60
+      ],
+      "onError": "continueRegularOutput",
+      "alwaysOutputData": true,
+      "parameters": {
+        "method": "GET",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $json.gemini_helium ? 'gemini-helium' : $json.gemini_hydrogen ? 'gemini-4-hydrogen' : $json.gemini_3_6_flash ? 'gemini-3.6-flash' : 'gemini-3.5-flash-lite' }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googlePalmApi",
+        "options": {
+          "timeout": 5000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          }
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "F9jwA8DNopmAUAAD",
+          "name": "OHADA E"
+        }
+      }
+    },
+    {
+      "id": "ad6dc487-fb0f-405d-8d9e-930b78e1845d",
+      "name": "Test HTTP PROJET G",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -720,
+        180
+      ],
+      "onError": "continueRegularOutput",
+      "alwaysOutputData": true,
+      "parameters": {
+        "method": "GET",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $json.gemini_helium ? 'gemini-helium' : $json.gemini_hydrogen ? 'gemini-4-hydrogen' : $json.gemini_3_6_flash ? 'gemini-3.6-flash' : 'gemini-3.5-flash-lite' }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googlePalmApi",
+        "options": {
+          "timeout": 5000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          }
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "iTsq5CG2HGxUQLSR",
+          "name": "OHADA G"
+        }
+      }
+    },
+    {
+      "id": "fe87b562-a5bb-4b94-977d-d0f7361712ce",
+      "name": "Test HTTP PROJET H",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -720,
+        300
+      ],
+      "onError": "continueRegularOutput",
+      "alwaysOutputData": true,
+      "parameters": {
+        "method": "GET",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $json.gemini_helium ? 'gemini-helium' : $json.gemini_hydrogen ? 'gemini-4-hydrogen' : $json.gemini_3_6_flash ? 'gemini-3.6-flash' : 'gemini-3.5-flash-lite' }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googlePalmApi",
+        "options": {
+          "timeout": 5000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          }
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "id": "b55a2821-5efb-465f-aa63-142c62374a95",
+      "name": "Merge Tests 200",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        -420,
+        120
+      ],
+      "parameters": {
+        "mode": "append",
+        "numberInputs": 4
+      }
+    },
+    {
+      "id": "d7901334-b61b-40ed-b943-034e3a009666",
+      "name": "Choisir Clé 200 OK (Round-Robin)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -200,
+        120
+      ],
+      "parameters": {
+        "jsCode": "// Lecture robuste (via $input.all() de Merge Tests 200) + choix modele + fallback OpenRouter optionnel\nconst tryFirstJson = (names) => {\n  for (const name of names) {\n    try {\n      const item = $(name).first();\n      if (item && item.json) return item.json;\n    } catch {}\n  }\n  return null;\n};\n\nconst inputItems = $input.all();\nconst labels = [{\"index\":1,\"label\":\"PROJET D\",\"nodeNames\":[\"Test HTTP PROJET D\",\"Test HTTP PROJET D1\",\"Test HTTP PROJET D2\"]},{\"index\":2,\"label\":\"PROJET E\",\"nodeNames\":[\"Test HTTP PROJET E\",\"Test HTTP PROJET E1\",\"Test HTTP PROJET E2\"]},{\"index\":3,\"label\":\"PROJET G\",\"nodeNames\":[\"Test HTTP PROJET G\",\"Test HTTP PROJET G1\",\"Test HTTP PROJET G2\"]},{\"index\":4,\"label\":\"PROJET H\",\"nodeNames\":[\"Test HTTP PROJET H\",\"Test HTTP PROJET H1\",\"Test HTTP PROJET H2\"]}];\nconst HAS_OPENROUTER_FALLBACK = true;\nconst OPENROUTER_INDEX = 5;\n\nconst modelConfig = tryFirstJson([\"Edit Fields (Choix Modèle)\", \"Edit Fields (Choix Modèle)1\", \"Edit Fields (Choix Modèle)2\"]) || {};\nconst forceOpenRouter = HAS_OPENROUTER_FALLBACK && modelConfig.force_openrouter === true;\n\nconst healthy = [];\nconst report = [];\nlet detectedLlmModelName = \"\";\n\nfor (let i = 0; i < labels.length; i++) {\n  const proj = labels[i];\n  const res = (inputItems[i] && inputItems[i].json) || tryFirstJson(proj.nodeNames) || {};\n  const statusCode = Number(res.statusCode || (res.name ? 200 : 0));\n  const bodyName = String(res.body?.name || res.name || \"\").trim();\n  const ok = statusCode === 200 || (statusCode === 0 && Boolean(bodyName));\n  report.push({ project: proj.label, status: statusCode || (ok ? 200 : \"error\"), model: bodyName || null });\n  if (ok) {\n    healthy.push(proj);\n    if (!detectedLlmModelName && bodyName) detectedLlmModelName = bodyName;\n  }\n}\n\nconst candidates = [\n  { flag: \"gemini_helium\", modelId: \"gemini-helium\", label: \"Gemini Helium\" },\n  { flag: \"gemini_hydrogen\", modelId: \"gemini-4-hydrogen\", label: \"Gemini 4 Hydrogen\" },\n  { flag: \"gemini_3_6_flash\", modelId: \"gemini-3.6-flash\", label: \"Gemini 3.6 Flash\" },\n  { flag: \"gemini_3_5_flash_lite\", modelId: \"gemini-3.5-flash-lite\", label: \"Gemini 3.5 Flash Lite\" },\n];\nconst enabled = candidates.filter((c) => modelConfig[c.flag] === true);\nconst activeModel = enabled.length > 0 ? enabled[0] : candidates[candidates.length - 1];\nconst llmModelName = detectedLlmModelName || (\"models/\" + activeModel.modelId);\nconst modelId = llmModelName.replace(/^models\\//, \"\");\nconst modelSelectionNote = enabled.length === 1\n  ? \"OK\"\n  : enabled.length === 0\n    ? (detectedLlmModelName ? \"Modele detecte depuis HTTP 200\" : \"Aucun modele a true -> fallback \" + modelId)\n    : \"Plusieurs modeles a true (\" + enabled.map((e) => e.modelId).join(\", \") + \") -> priorite \" + activeModel.modelId;\n\nconst chatData = tryFirstJson([\"When chat message received\", \"When chat message received1\", \"When chat message received2\"]) || modelConfig || {};\nconst execMode = String($execution?.mode || \"\").toLowerCase();\nconst isTestMode = execMode === \"manual\" || $workflow?.active === false;\n\nif (forceOpenRouter || !healthy.length) {\n  if (!HAS_OPENROUTER_FALLBACK) {\n    throw new Error(\"Aucune cle Gemini en statut 200 OK pour \" + modelId + \" : \" + JSON.stringify(report));\n  }\n  return [{\n    json: {\n      ...chatData,\n      modelId,\n      llmModelName,\n      modelLabel: \"OpenRouter (Fallback Payant)\",\n      modelSelectionNote: forceOpenRouter ? \"Fallback force via force_openrouter=true\" : \"Aucune cle Google 200 OK -> bascule OpenRouter\",\n      keyIndex: OPENROUTER_INDEX,\n      selectedProject: \"OPENROUTER PAYANT\",\n      usedFallback: true,\n      healthyCount: healthy.length,\n      rotationMode: forceOpenRouter ? \"forced_openrouter\" : \"openrouter_fallback\",\n      executionMode: execMode || \"unknown\",\n      workflowActive: Boolean($workflow?.active),\n      executionId: $execution?.id ?? null,\n      healthReport: report,\n    }\n  }];\n}\n\nconst staticData = $getWorkflowStaticData(\"global\");\nlet pickPos = 0;\nlet rotationMode = \"staticData_round_robin\";\nif (!isTestMode) {\n  const prev = Number.isInteger(staticData.rrIndex) ? staticData.rrIndex : 0;\n  pickPos = prev % healthy.length;\n  staticData.rrIndex = (prev + 1) % healthy.length;\n} else {\n  const rawId = String($execution?.id || \"\");\n  if (/^\\d+$/.test(rawId)) {\n    pickPos = parseInt(rawId, 10) % healthy.length;\n    rotationMode = \"execution_id_test_mode\";\n  } else {\n    pickPos = Math.floor(Math.random() * healthy.length);\n    rotationMode = \"random_test_mode\";\n  }\n}\n\nconst chosen = healthy[pickPos];\nreturn [{\n  json: {\n    ...chatData,\n    modelId,\n    llmModelName,\n    modelLabel: activeModel.label,\n    modelSelectionNote,\n    keyIndex: chosen.index,\n    selectedProject: chosen.label,\n    usedFallback: false,\n    healthyCount: healthy.length,\n    rotationMode,\n    executionMode: execMode || \"unknown\",\n    workflowActive: Boolean($workflow?.active),\n    executionId: $execution?.id ?? null,\n    healthReport: report,\n  }\n}];"
+      }
+    },
+    {
+      "id": "0d298f83-f422-4297-915c-8973de674b66",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2,
+      "position": [
+        80,
+        120
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.chatInput || $json.message || \"\" }}",
+        "options": {
+          "systemMessage": "Tu es un assistant IA utile, clair et concis. Réponds en français."
+        }
+      }
+    },
+    {
+      "id": "8084c7fc-f89a-42bd-9b89-1098265a19f3",
+      "name": "Simple Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        260,
+        380
+      ],
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $(\"When chat message received\").item.json.sessionId || \"default\" }}",
+        "contextWindowLength": 8
+      }
+    },
+    {
+      "id": "b7b06e08-eff2-470a-8724-0fbde6fa3445",
+      "name": "Model Selector (Rotation)",
+      "type": "@n8n/n8n-nodes-langchain.modelSelector",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        380
+      ],
+      "parameters": {
+        "numberInputs": 5,
+        "rules": {
+          "rule": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c75e3e8d-52d2-4fc0-b0b6-67045f4f9d8d",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 1
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "cd86a584-eb18-403d-8433-4d02781c1716",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 2
+                  }
+                ],
+                "combinator": "and"
+              },
+              "modelIndex": 2
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "e8aaf40f-a112-449a-8bd5-e7c8a0ec9ab6",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 3
+                  }
+                ],
+                "combinator": "and"
+              },
+              "modelIndex": 3
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "bef04765-d296-4939-883e-199d89edf3d9",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 4
+                  }
+                ],
+                "combinator": "and"
+              },
+              "modelIndex": 4
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "bfec33cd-0ba8-4c29-8f58-f991ef620cd6",
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.keyIndex }}",
+                    "rightValue": 5
+                  }
+                ],
+                "combinator": "and"
+              },
+              "modelIndex": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "152bd9e9-fb1e-4e5d-a423-67937ae7dcfb",
+      "name": "Gemini Dynamique - PROJET D",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -480,
+        640
+      ],
+      "parameters": {
+        "modelName": "={{ $('Choisir Clé 200 OK (Round-Robin)').first().json.llmModelName }}",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "6es4LLMZYU08VtCo",
+          "name": "OHADA D"
+        }
+      }
+    },
+    {
+      "id": "0d6ae121-ce09-41e8-89ac-499152f43281",
+      "name": "Gemini Dynamique - PROJET E",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -280,
+        640
+      ],
+      "parameters": {
+        "modelName": "={{ $('Choisir Clé 200 OK (Round-Robin)').first().json.llmModelName }}",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "F9jwA8DNopmAUAAD",
+          "name": "OHADA E"
+        }
+      }
+    },
+    {
+      "id": "8e9ad37e-a429-4981-a525-7e6dc24200d4",
+      "name": "Gemini Dynamique - PROJET G",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        640
+      ],
+      "parameters": {
+        "modelName": "={{ $('Choisir Clé 200 OK (Round-Robin)').first().json.llmModelName }}",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "iTsq5CG2HGxUQLSR",
+          "name": "OHADA G"
+        }
+      }
+    },
+    {
+      "id": "2262da93-04f1-498c-b468-0c6cc56330da",
+      "name": "Gemini Dynamique - PROJET H",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        120,
+        640
+      ],
+      "parameters": {
+        "modelName": "={{ $('Choisir Clé 200 OK (Round-Robin)').first().json.llmModelName }}",
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "credentials": {
+        "googlePalmApi": {
+          "id": "0Fc2h0Bfj3TbKSKy",
+          "name": "OHADA H"
+        }
+      }
+    },
+    {
+      "id": "8a3b0ce9-b779-4b5d-bc00-07e4d08d9d1b",
+      "name": "OpenRouter (Fallback Payant)",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        320,
+        640
+      ],
+      "credentials": {
+        "openRouterApi": {
+          "id": "qeBgeIlXWWStO6fg",
+          "name": "OpenRouter account"
+        }
+      },
+      "parameters": {
+        "model": "x-ai/grok-4.1-fast",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields (Choix Modèle)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields (Choix Modèle)": {
+      "main": [
+        [
+          {
+            "node": "Test HTTP PROJET D",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Test HTTP PROJET E",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Test HTTP PROJET G",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Test HTTP PROJET H",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Test HTTP PROJET D": {
+      "main": [
+        [
+          {
+            "node": "Merge Tests 200",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Test HTTP PROJET E": {
+      "main": [
+        [
+          {
+            "node": "Merge Tests 200",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Test HTTP PROJET G": {
+      "main": [
+        [
+          {
+            "node": "Merge Tests 200",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Test HTTP PROJET H": {
+      "main": [
+        [
+          {
+            "node": "Merge Tests 200",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Merge Tests 200": {
+      "main": [
+        [
+          {
+            "node": "Choisir Clé 200 OK (Round-Robin)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Choisir Clé 200 OK (Round-Robin)": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Model Selector (Rotation)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Dynamique - PROJET D": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Dynamique - PROJET E": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Gemini Dynamique - PROJET G": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Gemini Dynamique - PROJET H": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "OpenRouter (Fallback Payant)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Model Selector (Rotation)",
+            "type": "ai_languageModel",
+            "index": 4
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveExecutionProgress": false,
+    "saveManualExecutions": false,
+    "saveDataSuccessExecution": "none"
+  }
+}

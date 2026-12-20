@@ -1,0 +1,576 @@
+{
+  "Integration phase etapes mission": {
+    "E-cartographie": [
+      {
+        "no": 1,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de cadrage",
+        "Étapes de mission": "Note de cadrage et de lancement",
+        "Justification": "Périmètre, objectifs et gouvernance générés depuis les paramètres de l'entité",
+        "Norme CRIPP": "Norme 9.4 / Norme 13.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 1\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Aucune (début de la cartographie)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Périmètre, objectifs et gouvernance générés depuis les paramètres de l'entité\n[Modele] : Rubrique, Contenu, Responsable, Source\n[Document etape sequentiel] = Charte d'audit interne, Plan stratégique\n[Norme cripp] = Norme 9.4 / Norme 13.3\n[Nb de lignes] = 14\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Plan stratégique, Organigramme, Charte d'audit interne, Politique de gestion des risques, Cartographie N-1"
+      },
+      {
+        "no": 2,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de cadrage",
+        "Étapes de mission": "Méthodologie d'élaboration et cadre de référence",
+        "Justification": "Démarche type COSO ERM / ISO 31000 adaptée à l'entité",
+        "Norme CRIPP": "Norme 9.3 / Norme 13.2",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 2\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Note de cadrage et de lancement\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Démarche type COSO ERM / ISO 31000 adaptée à l'entité\n[Modele] : Chapitre, Étape de la démarche, Référentiel, Livrable\n[Document etape sequentiel] = Note de cadrage et de lancement\n[Norme cripp] = Norme 9.3 / Norme 13.2\n[Nb de lignes] = 14\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Note de cadrage et de lancement, COSO ERM, ISO 31000, Politique de gestion des risques, Manuel d'audit interne"
+      },
+      {
+        "no": 3,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de cadrage",
+        "Étapes de mission": "Taxonomie des risques",
+        "Justification": "Nomenclature par cycle et processus (base des 1000 risques)",
+        "Norme CRIPP": "Norme 9.1 / Norme 13.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 3\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Méthodologie d'élaboration et cadre de référence\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Nomenclature par cycle et processus (base des 1000 risques)\n[Modele] : no, Cycle, Processus, Famille de risque, Nature du risque\n[Document etape sequentiel] = Méthodologie d'élaboration\n[Norme cripp] = Norme 9.1 / Norme 13.2\n[Nb de lignes] = 40\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Méthodologie d'élaboration, Manuel des procédures, Cartographie N-1, Base des incidents, Plan comptable SYSCOHADA"
+      },
+      {
+        "no": 4,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de cadrage",
+        "Étapes de mission": "Échelles de cotation (probabilité, impact, maîtrise)",
+        "Justification": "Échelles standard pré-paramétrées, base de la criticité",
+        "Norme CRIPP": "Norme 13.2 / Norme 13.4",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 4\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Taxonomie des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Échelles standard pré-paramétrées, base de la criticité\n[Modele] : Critère, Niveau, Libellé, Description, Valeur numérique\n[Document etape sequentiel] = Méthodologie d'élaboration, Taxonomie des risques\n[Norme cripp] = Norme 13.2 / Norme 13.4\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Méthodologie d'élaboration, Taxonomie des risques, Seuils de matérialité, Appétence au risque, Échelles N-1"
+      },
+      {
+        "no": 5,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de cadrage",
+        "Étapes de mission": "Plan de travail, calendrier et propriétaires de risques",
+        "Justification": "Planning et liste des responsables déduits de l'organigramme et des processus",
+        "Norme CRIPP": "Norme 9.4 / Norme 13.5",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 5\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Échelles de cotation (probabilité, impact, maîtrise)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Planning et liste des responsables déduits de l'organigramme et des processus\n[Modele] : no, Tâche, Propriétaire du risque, Date début, Date fin\n[Document etape sequentiel] = Taxonomie des risques, Organigramme\n[Norme cripp] = Norme 9.4 / Norme 13.5\n[Nb de lignes] = 25\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Taxonomie des risques, Organigramme, Fiches de poste, Calendrier de clôture, Note de cadrage"
+      },
+      {
+        "no": 6,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Cartographie des processus",
+        "Justification": "Socle de l'identification, générée par cycle opérationnel",
+        "Norme CRIPP": "Norme 9.1 / Norme 13.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 6\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Plan de travail, calendrier et propriétaires de risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Socle de l'identification, générée par cycle opérationnel\n[Modele] : Cycle, Processus, Sous processus, Opérations, Acteur\n[Document etape sequentiel] = Taxonomie des risques, Manuel des procédures\n[Norme cripp] = Norme 9.1 / Norme 13.2\n[Nb de lignes] = 40\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Manuel des procédures, Organigramme, Fiches de poste, Taxonomie des risques, Flowcharts"
+      },
+      {
+        "no": 7,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Synthèse des sources documentaires",
+        "Justification": "Analyse des incidents, manuels, plan stratégique et rapports du CAC importés",
+        "Norme CRIPP": "Norme 9.1 / Norme 14.1",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 7\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Cartographie des processus\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Analyse des incidents, manuels, plan stratégique et rapports du CAC importés\n[Modele] : no, Source, Date, Information clé, Processus concerné, Risque évoqué\n[Document etape sequentiel] = Cartographie des processus\n[Norme cripp] = Norme 9.1 / Norme 14.1\n[Nb de lignes] = 30\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Base des incidents, Manuels des procédures, Plan stratégique, Rapports du CAC, Rapports d'audit antérieurs"
+      },
+      {
+        "no": 8,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Guide d'entretien",
+        "Justification": "Questionnaire généré par processus",
+        "Norme CRIPP": "Norme 11.1 / Norme 14.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 8\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Synthèse des sources documentaires\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Questionnaire généré par processus\n[Modele] : no, Processus, Question, Objectif de la question, Risque visé\n[Document etape sequentiel] = Cartographie des processus, Synthèse des sources documentaires\n[Norme cripp] = Norme 11.1 / Norme 14.1\n[Nb de lignes] = 30\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Cartographie des processus, Synthèse des sources documentaires, Organigramme, Taxonomie des risques, Fiches de poste"
+      },
+      {
+        "no": 9,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Questionnaire d'auto-évaluation (RCSA)",
+        "Justification": "Questionnaire généré par processus, réponses exploitables en cotation",
+        "Norme CRIPP": "Norme 13.2 / Norme 14.1",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 9\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Guide d'entretien\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Questionnaire généré par processus, réponses exploitables en cotation\n[Modele] : no, Processus, Risque, Question d'auto-évaluation, Probabilité, Impact, Maîtrise\n[Document etape sequentiel] = Guide d'entretien, Taxonomie des risques\n[Norme cripp] = Norme 13.2 / Norme 14.1\n[Nb de lignes] = 30\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Guide d'entretien, Taxonomie des risques, Échelles de cotation, Cartographie des processus, Liste des propriétaires de risques"
+      },
+      {
+        "no": 10,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Synthèse des ateliers et entretiens",
+        "Justification": "Consolidation des comptes rendus importés",
+        "Norme CRIPP": "Norme 11.1 / Norme 14.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 10\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Questionnaire d'auto-évaluation (RCSA)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Consolidation des comptes rendus importés\n[Modele] : no, Participant, Fonction, Risque évoqué, Cause, Action suggérée\n[Document etape sequentiel] = Guide d'entretien, Questionnaire RCSA\n[Norme cripp] = Norme 11.1 / Norme 14.2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Comptes rendus d'ateliers, Comptes rendus d'entretiens, Guide d'entretien, Questionnaire RCSA, Liste des participants"
+      },
+      {
+        "no": 11,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Identification des risques par cycle et processus",
+        "Justification": "Jusqu'à 1000 risques identifiés par cycle et processus",
+        "Norme CRIPP": "Norme 13.2 / Norme 9.1",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 11\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Synthèse des ateliers et entretiens\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Jusqu'à 1000 risques identifiés par cycle et processus\n[Modele] : no, Cycle, Processus, Sous processus, Tâche clé, Risque identifié, Cause racine\n[Document etape sequentiel] = Taxonomie des risques, Synthèse des ateliers et entretiens\n[Norme cripp] = Norme 13.2 / Norme 9.1\n[Nb de lignes] = 50\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Taxonomie des risques, Cartographie des processus, Synthèse des sources documentaires, Synthèse des ateliers, Base des incidents"
+      },
+      {
+        "no": 12,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'identification des risques",
+        "Étapes de mission": "Fiches de risque",
+        "Justification": "Cause, événement, conséquence et contrôles rédigés pour chaque risque",
+        "Norme CRIPP": "Norme 13.2 / Norme 14.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 12\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Identification des risques par cycle et processus\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Cause, événement, conséquence et contrôles rédigés pour chaque risque\n[Modele] : Référence, Risque, Cause, Événement redouté, Conséquence, Contrôles existants\n[Document etape sequentiel] = Identification des risques\n[Norme cripp] = Norme 13.2 / Norme 14.2\n[Nb de lignes] = 40\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Identification des risques, Base des incidents, Manuel des procédures, Synthèse des ateliers, Taxonomie des risques"
+      },
+      {
+        "no": 13,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'évaluation",
+        "Étapes de mission": "Évaluation du dispositif de maîtrise des risques",
+        "Justification": "Niveau de maîtrise évalué par risque",
+        "Norme CRIPP": "Norme 13.2 / Norme 13.4",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 13\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Fiches de risque\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Niveau de maîtrise évalué par risque\n[Modele] : no, Risque, Contrôle existant, Nature du contrôle, Conception, Application, Niveau de maîtrise\n[Document etape sequentiel] = Fiches de risque\n[Norme cripp] = Norme 13.2 / Norme 13.4\n[Nb de lignes] = 40\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Fiches de risque, Manuel des procédures, Référentiel de contrôle interne, Résultats des tests de contrôle, Rapports d'audit antérieurs"
+      },
+      {
+        "no": 14,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'évaluation",
+        "Étapes de mission": "Cotation du risque brut (probabilité × impact)",
+        "Justification": "Calcul de la criticité",
+        "Norme CRIPP": "Norme 13.2 / Norme 13.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 14\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Évaluation du dispositif de maîtrise des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Calcul de la criticité\n[Modele] : no, Risque, Probabilité, Impact, Criticité brute, Niveau\n[Document etape sequentiel] = Fiches de risque, Échelles de cotation\n[Norme cripp] = Norme 13.2 / Norme 13.4\n[Nb de lignes] = 40\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Fiches de risque, Échelles de cotation, Base des incidents, Seuils de matérialité, Synthèse des ateliers"
+      },
+      {
+        "no": 15,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'évaluation",
+        "Étapes de mission": "Cotation du risque résiduel",
+        "Justification": "Risque brut croisé avec le niveau de maîtrise",
+        "Norme CRIPP": "Norme 13.2 / Norme 13.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 15\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Cotation du risque brut (probabilité × impact)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Risque brut croisé avec le niveau de maîtrise\n[Modele] : no, Risque, Criticité brute, Niveau de maîtrise, Criticité nette, Niveau\n[Document etape sequentiel] = Cotation du risque brut, Évaluation du dispositif de maîtrise\n[Norme cripp] = Norme 13.2 / Norme 13.4\n[Nb de lignes] = 40\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Cotation du risque brut, Évaluation du dispositif de maîtrise, Échelles de cotation, Résultats des tests de contrôle, Appétence au risque"
+      },
+      {
+        "no": 16,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'évaluation",
+        "Étapes de mission": "Matrice de criticité",
+        "Justification": "Hiérarchisation des risques bruts et résiduels, par calcul direct",
+        "Norme CRIPP": "Norme 13.2 / Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 16\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Cotation du risque résiduel\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Hiérarchisation des risques bruts et résiduels, par calcul direct\n[Modele] : no, Risque, Criticité brute, Criticité nette, Rang, Niveau\n[Document etape sequentiel] = Cotation du risque résiduel\n[Norme cripp] = Norme 13.2 / Norme 9.4\n[Nb de lignes] = 40\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Cotation du risque brut, Cotation du risque résiduel, Échelles de cotation, Appétence au risque, Fiches de risque"
+      },
+      {
+        "no": 17,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'évaluation",
+        "Étapes de mission": "Cartographie des risques",
+        "Justification": "Fonction cœur : génération automatique en 1 minute",
+        "Norme CRIPP": "Norme 13.2 / Norme 9.1",
+        "Nb de colonnes": 8,
+        "Commandes pour mode normales": "[Commande no] = 17\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Matrice de criticité\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Fonction cœur : génération automatique en 1 minute\n[Modele] : no, Cycle, Processus, Risque, Probabilité, Impact, Criticité, Dispositif de maîtrise\n[Document etape sequentiel] = Matrice de criticité, Fiches de risque\n[Norme cripp] = Norme 13.2 / Norme 9.1\n[Nb de lignes] = 50\n[Nb de colonnes] = 8\n[Documents [Contexte data]] = Matrice de criticité, Fiches de risque, Évaluation du dispositif de maîtrise, Échelles de cotation, Cartographie des processus"
+      },
+      {
+        "no": 18,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'évaluation",
+        "Étapes de mission": "Plan de traitement des risques (plan d'action)",
+        "Justification": "Actions proposées selon la criticité, fonction existante",
+        "Norme CRIPP": "Norme 14.4 / Norme 13.2",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 18\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Cartographie des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Actions proposées selon la criticité, fonction existante\n[Modele] : no, Risque, Criticité, Option de traitement, Action, Responsable, Échéance\n[Document etape sequentiel] = Cartographie des risques\n[Norme cripp] = Norme 14.4 / Norme 13.2\n[Nb de lignes] = 30\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Cartographie des risques, Matrice de criticité, Appétence au risque, Budget de traitement, Propriétaires de risques"
+      },
+      {
+        "no": 19,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de validation",
+        "Étapes de mission": "Checklist de revue qualité",
+        "Justification": "Contrôle automatique de la complétude et de la cohérence",
+        "Norme CRIPP": "Norme 12.1 / Norme 12.3",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 19\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Plan de traitement des risques (plan d'action)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Contrôle automatique de la complétude et de la cohérence\n[Modele] : no, Point de revue, Critère, Résultat, Anomalie, Action corrective\n[Document etape sequentiel] = Cartographie des risques, Plan de traitement des risques\n[Norme cripp] = Norme 12.1 / Norme 12.3\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Cartographie des risques, Plan de traitement des risques, Fiches de risque, Échelles de cotation, Programme d'assurance qualité"
+      },
+      {
+        "no": 20,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de validation",
+        "Étapes de mission": "Rapport de challenge des cotations",
+        "Justification": "Détection des écarts et incohérences de cotation",
+        "Norme CRIPP": "Norme 12.3 / Norme 13.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 20\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Checklist de revue qualité\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Détection des écarts et incohérences de cotation\n[Modele] : Chapitre, Constat, Risque concerné, Écart de cotation, Recommandation\n[Document etape sequentiel] = Checklist de revue qualité, Matrice de criticité\n[Norme cripp] = Norme 12.3 / Norme 13.2\n[Nb de lignes] = 20\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Checklist de revue qualité, Matrice de criticité, Résultats RCSA, Base des incidents, Rapports d'audit antérieurs"
+      },
+      {
+        "no": 21,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de validation",
+        "Étapes de mission": "Tableau d'arbitrage des divergences",
+        "Justification": "Écarts entre cotations (RCSA vs évaluation) listés automatiquement",
+        "Norme CRIPP": "Norme 12.3 / Norme 13.2",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 21\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Rapport de challenge des cotations\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Écarts entre cotations (RCSA vs évaluation) listés automatiquement\n[Modele] : no, Risque, Cotation RCSA, Cotation évaluation, Écart, Arbitrage, Décideur\n[Document etape sequentiel] = Rapport de challenge des cotations\n[Norme cripp] = Norme 12.3 / Norme 13.2\n[Nb de lignes] = 30\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Rapport de challenge des cotations, Questionnaire RCSA, Cotation du risque brut, Synthèse des ateliers, Propriétaires de risques"
+      },
+      {
+        "no": 22,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de validation",
+        "Étapes de mission": "Matrice RACI de validation",
+        "Justification": "Rôles déduits des propriétaires de risques",
+        "Norme CRIPP": "Norme 9.4 / Norme 13.5",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 22\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Tableau d'arbitrage des divergences\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Rôles déduits des propriétaires de risques\n[Modele] : no, Activité de validation, Responsable, Autorisateur, Consulté, Informé\n[Document etape sequentiel] = Plan de travail et propriétaires de risques\n[Norme cripp] = Norme 9.4 / Norme 13.5\n[Nb de lignes] = 20\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Plan de travail et propriétaires de risques, Organigramme, Fiches de poste, Charte d'audit interne, Politique de gestion des risques"
+      },
+      {
+        "no": 23,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de validation",
+        "Étapes de mission": "Fiches de validation (propriétaires de risques, plans de traitement)",
+        "Justification": "Fiches pré-remplies, la signature reste hors automatisation",
+        "Norme CRIPP": "Norme 12.3 / Norme 14.4",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 23\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Matrice RACI de validation\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Fiches pré-remplies, la signature reste hors automatisation\n[Modele] : Rubrique, Contenu, Propriétaire, Statut de validation\n[Document etape sequentiel] = Matrice RACI de validation, Plan de traitement des risques\n[Norme cripp] = Norme 12.3 / Norme 14.4\n[Nb de lignes] = 14\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Matrice RACI de validation, Plan de traitement des risques, Cartographie des risques, Tableau d'arbitrage, Propriétaires de risques"
+      },
+      {
+        "no": 24,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Univers d'audit",
+        "Justification": "Lien entités, processus et risques déduit de la cartographie",
+        "Norme CRIPP": "Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 24\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Fiches de validation (propriétaires de risques, plans de traitement)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Lien entités, processus et risques déduit de la cartographie\n[Modele] : no, Direction, Processus, Risque, Criticité, Dernier audit\n[Document etape sequentiel] = Cartographie des risques\n[Norme cripp] = Norme 9.4\n[Nb de lignes] = 40\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Cartographie des risques, Organigramme, Plan annuel d'audit N-1, Cartographie des processus, Liste des sites"
+      },
+      {
+        "no": 25,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Référentiel de contrôle interne",
+        "Justification": "Rapprochement risques / contrôles à partir de la base de contrôles",
+        "Norme CRIPP": "Norme 13.4 / Norme 9.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 25\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Univers d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Rapprochement risques / contrôles à partir de la base de contrôles\n[Modele] : Processus, Tâche clé, Objectif de contrôle, Risque, Contrôle clé\n[Document etape sequentiel] = Cartographie des risques\n[Norme cripp] = Norme 13.4 / Norme 9.1\n[Nb de lignes] = 40\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Cartographie des risques, Base de contrôles, Manuel des procédures, Cartographie des processus, Résultats des tests"
+      },
+      {
+        "no": 26,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Matrice risques-contrôles (RCM)",
+        "Justification": "Croisement direct risques, contrôles et assertions",
+        "Norme CRIPP": "Norme 13.4 / Norme 14.1",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 26\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Référentiel de contrôle interne\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Croisement direct risques, contrôles et assertions\n[Modele] : no, Risque, Assertion, Contrôle clé, Type de contrôle, Niveau de maîtrise\n[Document etape sequentiel] = Référentiel de contrôle interne\n[Norme cripp] = Norme 13.4 / Norme 14.1\n[Nb de lignes] = 40\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Référentiel de contrôle interne, Cartographie des risques, Évaluation du dispositif de maîtrise, Manuel des procédures, Résultats des tests"
+      },
+      {
+        "no": 27,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Évaluation des risques de la mission et programme de travail",
+        "Justification": "Contrôles ciblés sur les risques",
+        "Norme CRIPP": "Norme 13.2 / Norme 13.6",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 27\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Matrice risques-contrôles (RCM)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Contrôles ciblés sur les risques\n[Modele] : Point de contrôle, Risque, Assertion, Anomalie courante, Contrôle audit, Document\n[Document etape sequentiel] = Matrice risques-contrôles, Univers d'audit\n[Norme cripp] = Norme 13.2 / Norme 13.6\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Matrice risques-contrôles, Cartographie des risques, Référentiel de contrôle interne, Univers d'audit, Rapport d'orientation"
+      },
+      {
+        "no": 28,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Plan de contrôle permanent",
+        "Justification": "Surveillance ciblée sur les risques majeurs",
+        "Norme CRIPP": "Norme 9.5 / Norme 13.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 28\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Évaluation des risques de la mission et programme de travail\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Surveillance ciblée sur les risques majeurs\n[Modele] : no, Risque majeur, Contrôle 1er niveau, Contrôle 2nd niveau, Périodicité, Preuve\n[Document etape sequentiel] = Matrice risques-contrôles\n[Norme cripp] = Norme 9.5 / Norme 13.4\n[Nb de lignes] = 30\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Matrice risques-contrôles, Cartographie des risques, Référentiel de contrôle interne, Organigramme, Manuel des procédures"
+      },
+      {
+        "no": 29,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Allocation des ressources fondée sur les risques",
+        "Justification": "Répartition proportionnelle à la criticité",
+        "Norme CRIPP": "Norme 8.2 / Norme 9.4",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 29\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele Excel]\n[Etape précédente] = Plan de contrôle permanent\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Répartition proportionnelle à la criticité\n[Modele] : no, Processus, Criticité, Charge (j/h), Part des ressources, Responsable\n[Document etape sequentiel] = Cartographie des risques, Univers d'audit\n[Norme cripp] = Norme 8.2 / Norme 9.4\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Cartographie des risques, Univers d'audit, Budget du service, Effectifs, Plan annuel d'audit N-1"
+      },
+      {
+        "no": 30,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Tableau de bord des risques",
+        "Justification": "Indicateurs d'exposition calculés depuis la cartographie",
+        "Norme CRIPP": "Norme 12.2 / Norme 11.3",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 30\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Allocation des ressources fondée sur les risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Indicateurs d'exposition calculés depuis la cartographie\n[Modele] : no, Indicateur, Valeur, Seuil, Tendance, Commentaire\n[Document etape sequentiel] = Cartographie des risques, Matrice de criticité\n[Norme cripp] = Norme 12.2 / Norme 11.3\n[Nb de lignes] = 20\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Cartographie des risques, Matrice de criticité, Plan de traitement, Base des incidents, Indicateurs clés de risque"
+      },
+      {
+        "no": 31,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Rapport annuel des risques",
+        "Justification": "Rédaction automatique depuis les données de la cartographie",
+        "Norme CRIPP": "Norme 11.3 / Norme 8.1",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 31\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Tableau de bord des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Rédaction automatique depuis les données de la cartographie\n[Modele] : Chapitre, Contenu, Indicateur, Décision attendue\n[Document etape sequentiel] = Tableau de bord des risques, Cartographie des risques\n[Norme cripp] = Norme 11.3 / Norme 8.1\n[Nb de lignes] = 18\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Tableau de bord des risques, Cartographie des risques, Plan de traitement, Base des incidents, Rapport CAC"
+      },
+      {
+        "no": 32,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase d'exploitation",
+        "Étapes de mission": "Synthèse au comité d'audit",
+        "Justification": "Synthèse des risques critiques générée",
+        "Norme CRIPP": "Norme 8.1 / Norme 11.3",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 32\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Rapport annuel des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Synthèse des risques critiques générée\n[Modele] : Rubrique, Risque critique, Criticité, Plan d'action, Décision demandée\n[Document etape sequentiel] = Rapport annuel des risques\n[Norme cripp] = Norme 8.1 / Norme 11.3\n[Nb de lignes] = 12\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Rapport annuel des risques, Matrice de criticité, Plan de traitement, PV du comité d'audit, Tableau de bord des risques"
+      },
+      {
+        "no": 33,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de diffusion",
+        "Étapes de mission": "Plan de communication et matrice de diffusion",
+        "Justification": "Qui reçoit quoi, déduit des propriétaires de risques",
+        "Norme CRIPP": "Norme 11.1 / Norme 11.3",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 33\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Synthèse au comité d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Qui reçoit quoi, déduit des propriétaires de risques\n[Modele] : no, Destinataire, Fonction, Document transmis, Canal, Date d'envoi\n[Document etape sequentiel] = Cartographie des risques, Propriétaires de risques\n[Norme cripp] = Norme 11.1 / Norme 11.3\n[Nb de lignes] = 20\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Propriétaires de risques, Organigramme, Cartographie des risques, Liste des directions, Règles de confidentialité"
+      },
+      {
+        "no": 34,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de diffusion",
+        "Étapes de mission": "Note de service de publication et lettre de transmission",
+        "Justification": "Modèles générés, adaptables par filiale ou agence",
+        "Norme CRIPP": "Norme 11.2 / Norme 11.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 34\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Plan de communication et matrice de diffusion\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Modèles générés, adaptables par filiale ou agence\n[Modele] : Rubrique, Contenu, Destinataire, Entité\n[Document etape sequentiel] = Plan de communication\n[Norme cripp] = Norme 11.2 / Norme 11.3\n[Nb de lignes] = 10\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Plan de communication, Cartographie des risques, Organigramme, Liste des filiales et agences, Modèle de note de service"
+      },
+      {
+        "no": 35,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de diffusion",
+        "Étapes de mission": "Synthèse exécutive",
+        "Justification": "Version courte pour la direction",
+        "Norme CRIPP": "Norme 11.2 / Norme 11.3",
+        "Nb de colonnes": 3,
+        "Commandes pour mode normales": "[Commande no] = 35\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Note de service de publication et lettre de transmission\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Version courte pour la direction\n[Modele] : Rubrique, Message clé, Chiffre clé\n[Document etape sequentiel] = Rapport annuel des risques\n[Norme cripp] = Norme 11.2 / Norme 11.3\n[Nb de lignes] = 10\n[Nb de colonnes] = 3\n[Documents [Contexte data]] = Rapport annuel des risques, Cartographie des risques, Matrice de criticité, Plan de traitement, Tableau de bord des risques"
+      },
+      {
+        "no": 36,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de diffusion",
+        "Étapes de mission": "Présentation au conseil et aux comités",
+        "Justification": "Diaporama généré depuis la synthèse",
+        "Norme CRIPP": "Norme 8.1 / Norme 11.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 36\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Synthèse exécutive\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Diaporama généré depuis la synthèse\n[Modele] : no, Diapositive, Message clé, Donnée, Décision demandée\n[Document etape sequentiel] = Synthèse exécutive\n[Norme cripp] = Norme 8.1 / Norme 11.2\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Synthèse exécutive, Synthèse au comité d'audit, Matrice de criticité, Calendrier du conseil, PV du comité d'audit"
+      },
+      {
+        "no": 37,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de diffusion",
+        "Étapes de mission": "Flash risques (newsletter)",
+        "Justification": "Focus sur les risques clés, généré",
+        "Norme CRIPP": "Norme 11.2",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 37\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Présentation au conseil et aux comités\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Focus sur les risques clés, généré\n[Modele] : Rubrique, Risque clé, Message, Action attendue\n[Document etape sequentiel] = Synthèse exécutive\n[Norme cripp] = Norme 11.2\n[Nb de lignes] = 8\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Synthèse exécutive, Matrice de criticité, Base des incidents, Plan de traitement, Plan de communication"
+      },
+      {
+        "no": 38,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de diffusion",
+        "Étapes de mission": "Tableau de bord trimestriel et reporting aux régulateurs",
+        "Justification": "Trames alimentées par les données de la cartographie",
+        "Norme CRIPP": "Norme 11.3 / Norme 12.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 38\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Flash risques (newsletter)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Trames alimentées par les données de la cartographie\n[Modele] : no, Indicateur, Valeur T-1, Valeur T, Seuil, Exigence réglementaire\n[Document etape sequentiel] = Tableau de bord des risques\n[Norme cripp] = Norme 11.3 / Norme 12.2\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Tableau de bord des risques, Cartographie des risques, Exigences du régulateur, Base des incidents, Plan de traitement"
+      },
+      {
+        "no": 39,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Guide utilisateur et glossaire du risque",
+        "Justification": "Contenus dérivés de la méthodologie et de la taxonomie",
+        "Norme CRIPP": "Norme 11.2",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 39\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Tableau de bord trimestriel et reporting aux régulateurs\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Contenus dérivés de la méthodologie et de la taxonomie\n[Modele] : Rubrique, Terme ou section, Explication, Exemple\n[Document etape sequentiel] = Méthodologie d'élaboration, Taxonomie des risques\n[Norme cripp] = Norme 11.2\n[Nb de lignes] = 25\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Méthodologie d'élaboration, Taxonomie des risques, Échelles de cotation, Cartographie des risques, Charte d'audit interne"
+      },
+      {
+        "no": 40,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Fiches pédagogiques et fiches de risques illustrées",
+        "Justification": "One-pager par risque clé",
+        "Norme CRIPP": "Norme 11.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 40\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Guide utilisateur et glossaire du risque\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = One-pager par risque clé\n[Modele] : Risque clé, Description, Exemple, Contrôle clé, Bonne pratique\n[Document etape sequentiel] = Fiches de risque, Matrice de criticité\n[Norme cripp] = Norme 11.2\n[Nb de lignes] = 20\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Fiches de risque, Matrice de criticité, Base des incidents, Référentiel de contrôle interne, Cartographie des risques"
+      },
+      {
+        "no": 41,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Supports de formation",
+        "Justification": "Modules générés depuis la cartographie",
+        "Norme CRIPP": "Norme 3.2 / Norme 11.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 41\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Fiches pédagogiques et fiches de risques illustrées\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Modules générés depuis la cartographie\n[Modele] : no, Module, Objectif pédagogique, Contenu, Durée, Public cible\n[Document etape sequentiel] = Guide utilisateur, Fiches pédagogiques\n[Norme cripp] = Norme 3.2 / Norme 11.2\n[Nb de lignes] = 15\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Guide utilisateur, Fiches pédagogiques, Cartographie des risques, Taxonomie des risques, Plan de formation"
+      },
+      {
+        "no": 42,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Quiz et tests de connaissances",
+        "Justification": "Questions générées, correction automatique",
+        "Norme CRIPP": "Norme 3.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 42\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Supports de formation\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Questions générées, correction automatique\n[Modele] : no, Question, Réponse correcte, Explication, Thème\n[Document etape sequentiel] = Supports de formation\n[Norme cripp] = Norme 3.2\n[Nb de lignes] = 20\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Supports de formation, Guide utilisateur, Glossaire du risque, Fiches pédagogiques, Cartographie des risques"
+      },
+      {
+        "no": 43,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Programme de sensibilisation",
+        "Justification": "Plan construit à partir des risques critiques",
+        "Norme CRIPP": "Norme 3.2 / Norme 11.1",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 43\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Quiz et tests de connaissances\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Plan construit à partir des risques critiques\n[Modele] : no, Action de sensibilisation, Public, Risque critique visé, Date, Responsable\n[Document etape sequentiel] = Matrice de criticité, Supports de formation\n[Norme cripp] = Norme 3.2 / Norme 11.1\n[Nb de lignes] = 15\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Matrice de criticité, Supports de formation, Plan de communication, Organigramme, Plan de formation"
+      },
+      {
+        "no": 44,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "FAQ et cas pratiques",
+        "Justification": "Cas dérivés des risques de l'entité",
+        "Norme CRIPP": "Norme 11.2",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 44\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Programme de sensibilisation\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Cas dérivés des risques de l'entité\n[Modele] : no, Question ou cas, Réponse, Risque associé\n[Document etape sequentiel] = Fiches pédagogiques, Base des incidents\n[Norme cripp] = Norme 11.2\n[Nb de lignes] = 20\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Fiches pédagogiques, Base des incidents, Cartographie des risques, Guide utilisateur, Rapports d'audit antérieurs"
+      },
+      {
+        "no": 45,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Enquête de culture du risque et évaluations de formation",
+        "Justification": "Questionnaires générés, résultats analysés",
+        "Norme CRIPP": "Norme 12.1 / Norme 3.2",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 45\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = FAQ et cas pratiques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Questionnaires générés, résultats analysés\n[Modele] : no, Question, Échelle de réponse, Thème, Public\n[Document etape sequentiel] = Programme de sensibilisation, Quiz\n[Norme cripp] = Norme 12.1 / Norme 3.2\n[Nb de lignes] = 20\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Programme de sensibilisation, Quiz et tests, Supports de formation, Résultats d'enquêtes N-1, Liste des participants"
+      },
+      {
+        "no": 46,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Matrice de compétences risques",
+        "Justification": "Écarts de compétences croisés avec les risques",
+        "Norme CRIPP": "Norme 3.1 / Norme 10.2",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 46\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Enquête de culture du risque et évaluations de formation\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Écarts de compétences croisés avec les risques\n[Modele] : no, Fonction, Risque lié, Compétence requise, Niveau actuel, Écart, Formation proposée\n[Document etape sequentiel] = Cartographie des risques, Enquête de culture du risque\n[Norme cripp] = Norme 3.1 / Norme 10.2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Cartographie des risques, Enquête de culture du risque, Fiches de poste, Plan de formation, Résultats des quiz"
+      },
+      {
+        "no": 47,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de compréhension",
+        "Étapes de mission": "Rapport de maturité du dispositif de gestion des risques",
+        "Justification": "Score calculé depuis la maîtrise, la culture du risque et la mise à jour",
+        "Norme CRIPP": "Norme 9.1 / Norme 12.2",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 47\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Matrice de compétences risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Score calculé depuis la maîtrise, la culture du risque et la mise à jour\n[Modele] : no, Dimension, Niveau actuel, Niveau cible, Écart, Action d'amélioration\n[Document etape sequentiel] = Évaluation du dispositif de maîtrise, Enquête de culture du risque\n[Norme cripp] = Norme 9.1 / Norme 12.2\n[Nb de lignes] = 15\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Évaluation du dispositif de maîtrise, Enquête de culture du risque, Registre des modifications, Indicateurs clés de risque, Matrice de compétences"
+      },
+      {
+        "no": 48,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Calendrier de revue et procédure de mise à jour",
+        "Justification": "Périodicité et déclencheurs standard",
+        "Norme CRIPP": "Norme 9.4 / Norme 12.1",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 48\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Rapport de maturité du dispositif de gestion des risques\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Périodicité et déclencheurs standard\n[Modele] : no, Revue, Périodicité, Déclencheur, Responsable, Prochaine échéance\n[Document etape sequentiel] = Méthodologie d'élaboration\n[Norme cripp] = Norme 9.4 / Norme 12.1\n[Nb de lignes] = 15\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Méthodologie d'élaboration, Plan de travail, Calendrier du comité d'audit, Politique de gestion des risques, Cartographie des risques"
+      },
+      {
+        "no": 49,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Registre des modifications, versions et journal des versions diffusées",
+        "Justification": "Traçabilité générée à chaque version",
+        "Norme CRIPP": "Norme 14.6",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 49\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Calendrier de revue et procédure de mise à jour\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Traçabilité générée à chaque version\n[Modele] : no, Version, Date, Modification, Auteur, Validateur, Diffusion\n[Document etape sequentiel] = Cartographie des risques, Calendrier de revue\n[Norme cripp] = Norme 14.6\n[Nb de lignes] = 20\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Cartographie des risques, Calendrier de revue, Fiches de validation, Plan de communication, Historique des versions N-1"
+      },
+      {
+        "no": 50,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Suivi des incidents, risques émergents et retour d'expérience",
+        "Justification": "Nouveaux risques détectés depuis les incidents importés",
+        "Norme CRIPP": "Norme 13.2 / Norme 9.1",
+        "Nb de colonnes": 6,
+        "Commandes pour mode normales": "[Commande no] = 50\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Registre des modifications, versions et journal des versions diffusées\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Nouveaux risques détectés depuis les incidents importés\n[Modele] : no, Incident ou signal, Date, Processus impacté, Risque nouveau, Impact sur la cartographie\n[Document etape sequentiel] = Cartographie des risques, Base des incidents\n[Norme cripp] = Norme 13.2 / Norme 9.1\n[Nb de lignes] = 25\n[Nb de colonnes] = 6\n[Documents [Contexte data]] = Base des incidents, Cartographie des risques, Rapports d'audit, Veille réglementaire, Alertes éthiques"
+      },
+      {
+        "no": 51,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Indicateurs clés de risque (KRI)",
+        "Justification": "Seuils et alertes calculés",
+        "Norme CRIPP": "Norme 12.2 / Norme 13.2",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 51\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Suivi des incidents, risques émergents et retour d'expérience\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Seuils et alertes calculés\n[Modele] : no, Risque, Indicateur, Seuil d'alerte, Seuil critique, Valeur constatée, Tendance\n[Document etape sequentiel] = Cartographie des risques, Matrice de criticité\n[Norme cripp] = Norme 12.2 / Norme 13.2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Cartographie des risques, Matrice de criticité, Base des incidents, Tableau de bord des risques, Données opérationnelles"
+      },
+      {
+        "no": 52,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Réévaluation selon surveillance permanente et tests de contrôles",
+        "Justification": "Recalcul du niveau de maîtrise depuis les résultats importés",
+        "Norme CRIPP": "Norme 13.2 / Norme 14.3",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 52\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Indicateurs clés de risque (KRI)\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Recalcul du niveau de maîtrise depuis les résultats importés\n[Modele] : no, Risque, Contrôle testé, Résultat du test, Niveau de maîtrise N-1, Niveau de maîtrise N, Criticité nette révisée\n[Document etape sequentiel] = Évaluation du dispositif de maîtrise, Indicateurs clés de risque\n[Norme cripp] = Norme 13.2 / Norme 14.3\n[Nb de lignes] = 30\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Évaluation du dispositif de maîtrise, Résultats de surveillance permanente, Résultats des tests de contrôle, Indicateurs clés de risque, Rapports d'audit"
+      },
+      {
+        "no": 53,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Suivi des plans d'action et recommandations d'audit",
+        "Justification": "Avancement et impact sur la cotation",
+        "Norme CRIPP": "Norme 15.2 / Norme 13.2",
+        "Nb de colonnes": 8,
+        "Commandes pour mode normales": "[Commande no] = 53\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Réévaluation selon surveillance permanente et tests de contrôles\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Avancement et impact sur la cotation\n[Modele] : no, Recommandation, Risque lié, Action, Responsable, Statut, % d'avancement, Impact sur la cotation\n[Document etape sequentiel] = Plan de traitement des risques\n[Norme cripp] = Norme 15.2 / Norme 13.2\n[Nb de lignes] = 30\n[Nb de colonnes] = 8\n[Documents [Contexte data]] = Plan de traitement des risques, Tableau de suivi des recommandations, Rapports d'audit, Cartographie des risques, PV du comité d'audit"
+      },
+      {
+        "no": 54,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Impact de la veille réglementaire, des changements et des nouveaux projets",
+        "Justification": "Analyse d'impact sur les risques existants",
+        "Norme CRIPP": "Norme 9.1 / Norme 13.2",
+        "Nb de colonnes": 7,
+        "Commandes pour mode normales": "[Commande no] = 54\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele simple]\n[Etape précédente] = Suivi des plans d'action et recommandations d'audit\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Analyse d'impact sur les risques existants\n[Modele] : no, Changement, Source, Processus impacté, Risque impacté, Impact, Action\n[Document etape sequentiel] = Cartographie des risques\n[Norme cripp] = Norme 9.1 / Norme 13.2\n[Nb de lignes] = 25\n[Nb de colonnes] = 7\n[Documents [Contexte data]] = Cartographie des risques, Veille réglementaire, Notes de réorganisation, Projets en cours, Circulaires du régulateur"
+      },
+      {
+        "no": 55,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Échelles de cotation révisées",
+        "Justification": "Proposition d'ajustement des seuils",
+        "Norme CRIPP": "Norme 13.4 / Norme 12.1",
+        "Nb de colonnes": 5,
+        "Commandes pour mode normales": "[Commande no] = 55\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Impact de la veille réglementaire, des changements et des nouveaux projets\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Proposition d'ajustement des seuils\n[Modele] : Critère, Niveau, Seuil N-1, Seuil proposé N, Justification\n[Document etape sequentiel] = Échelles de cotation, Réévaluation\n[Norme cripp] = Norme 13.4 / Norme 12.1\n[Nb de lignes] = 15\n[Nb de colonnes] = 5\n[Documents [Contexte data]] = Échelles de cotation, Réévaluation, Base des incidents, Seuils de matérialité, Appétence au risque"
+      },
+      {
+        "no": 56,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Fiche de revalidation par propriétaire de risque",
+        "Justification": "Fiche pré-remplie avec la cotation à confirmer",
+        "Norme CRIPP": "Norme 12.3",
+        "Nb de colonnes": 4,
+        "Commandes pour mode normales": "[Commande no] = 56\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modele document]\n[Etape précédente] = Échelles de cotation révisées\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Fiche pré-remplie avec la cotation à confirmer\n[Modele] : Rubrique, Cotation N-1, Cotation proposée N, Confirmation du propriétaire\n[Document etape sequentiel] = Réévaluation, Échelles de cotation révisées\n[Norme cripp] = Norme 12.3\n[Nb de lignes] = 14\n[Nb de colonnes] = 4\n[Documents [Contexte data]] = Réévaluation, Échelles de cotation révisées, Cartographie des risques, Propriétaires de risques, Plan de traitement"
+      },
+      {
+        "no": 57,
+        "Logiciel": "E-cartographie",
+        "Phases de mission": "Phase de mise à jour",
+        "Étapes de mission": "Cartographie révisée (version N+1)",
+        "Justification": "Régénération de la cartographie après réévaluation",
+        "Norme CRIPP": "Norme 13.2 / Norme 9.1",
+        "Nb de colonnes": 8,
+        "Commandes pour mode normales": "[Commande no] = 57\n[Logiciel] = M\n[Phase] = H\n[Etape de mission] = L\n[Nature de [Etape de mission]] = [Modélisation]\n[Style de [Etape de mission]] = [Modélisation désign]\n[Etape précédente] = Fiche de revalidation par propriétaire de risque\n[Mode] = Normal\n[Command] = Etape de mission\n[Processus] = Cartographie des risques de l'entité\n[Objectif] = Régénération de la cartographie après réévaluation\n[Modele] : no, Cycle, Processus, Risque, Probabilité, Impact, Criticité, Statut de la révision\n[Document etape sequentiel] = Réévaluation, Fiche de revalidation\n[Norme cripp] = Norme 13.2 / Norme 9.1\n[Nb de lignes] = 50\n[Nb de colonnes] = 8\n[Documents [Contexte data]] = Réévaluation, Fiches de revalidation, Échelles de cotation révisées, Suivi des incidents, Registre des modifications"
+      }
+    ]
+  }
+}

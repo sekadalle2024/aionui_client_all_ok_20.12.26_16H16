@@ -1,0 +1,68 @@
+{
+  "name": "Chatbot Rotation Gemini - 02 Code + Failover 429 (Léger)",
+  "nodes": [
+    {
+      "id": "97e4ebb5-6550-4db7-96d0-b44ac4c620b9",
+      "name": "Guide de configuration",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -660,
+        -240
+      ],
+      "parameters": {
+        "width": 460,
+        "height": 210,
+        "color": 6,
+        "content": "## Solution 2 — Ultra-léger (1 Trigger + 1 Code)\nC'est voulu qu'il n'y ait qu'un seul nœud **Code** après **When chat message received** : tout (rotation, historique léger et failover 429/500/503) est géré dans ce seul nœud.\n1. Configurez les variables d'env n8n : `GEMINI_KEY_D`, `GEMINI_KEY_E`, `GEMINI_KEY_G`, `GEMINI_KEY_H`.\n2. Si le Trigger n'apparaît pas après copier-coller, ajoutez **When chat message received** et reliez-le à gauche."
+      }
+    },
+    {
+      "id": "b83d1952-f7d1-4007-9ec4-8b69c35471b3",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -620,
+        40
+      ],
+      "webhookId": "3eb69fd4-1447-41d1-9d4e-36cc5b227f90",
+      "parameters": {
+        "options": {}
+      }
+    },
+    {
+      "id": "73be3cb9-35b6-46ea-beb3-b9fae20d9da6",
+      "name": "Gemini Rotation + Failover 429",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -340,
+        40
+      ],
+      "parameters": {
+        "jsCode": "// Chatbot simple avec rotation Round-Robin + Failover automatique (HTTP 429 / 500 / 503)\n// Variables d'environnement n8n à configurer (AUCUNE clé en dur dans le workflow) :\n//   GEMINI_KEY_D, GEMINI_KEY_E, GEMINI_KEY_G, GEMINI_KEY_H\nconst rawKeys = [\n  { label: \"PROJET D\", key: $env.GEMINI_KEY_D },\n  { label: \"PROJET E\", key: $env.GEMINI_KEY_E },\n  { label: \"PROJET G\", key: $env.GEMINI_KEY_G },\n  { label: \"PROJET H\", key: $env.GEMINI_KEY_H },\n];\n\n// Filtre les clés absentes et supprime automatiquement les doublons (ex: G === H)\nconst seen = new Set();\nconst keys = [];\nfor (const entry of rawKeys) {\n  const k = String(entry.key || \"\").trim();\n  if (k && !seen.has(k)) {\n    seen.add(k);\n    keys.push({ label: entry.label, key: k });\n  }\n}\n\nif (!keys.length) {\n  throw new Error(\"Aucune variable GEMINI_KEY_D/E/G/H définie dans n8n.\");\n}\n\nconst staticData = $getWorkflowStaticData(\"global\");\nconst execMode = String($execution?.mode || \"\").toLowerCase();\nconst isTestMode = execMode === \"manual\" || $workflow?.active === false;\nlet startIdx = 0;\nif (!isTestMode) {\n  startIdx = Number.isInteger(staticData.rrIndex) ? staticData.rrIndex % keys.length : 0;\n  staticData.rrIndex = (startIdx + 1) % keys.length;\n} else {\n  const rawId = String($execution?.id || \"\");\n  startIdx = /^\\d+$/.test(rawId) ? parseInt(rawId, 10) % keys.length : Math.floor(Math.random() * keys.length);\n}\n\nconst input = $input.first().json || {};\nconst userMessage = String(input.chatInput || input.message || \"\").trim();\nconst sessionId = String(input.sessionId || \"default\");\n\nif (!userMessage) {\n  return [{ json: { output: \"Veuillez saisir un message.\" } }];\n}\n\n// Mémoire légère bornée (max 50 sessions, max 10 échanges par session)\nif (!staticData.sessions || typeof staticData.sessions !== \"object\") {\n  staticData.sessions = {};\n}\nconst sessionIds = Object.keys(staticData.sessions);\nif (sessionIds.length > 50) {\n  for (const oldId of sessionIds.slice(0, sessionIds.length - 50)) {\n    delete staticData.sessions[oldId];\n  }\n}\nconst history = Array.isArray(staticData.sessions[sessionId]) ? staticData.sessions[sessionId] : [];\nconst contents = [\n  ...history,\n  { role: \"user\", parts: [{ text: userMessage }] },\n];\n\nconst endpoint = \"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent\";\nlet lastError = \"\";\n\nfor (let attempt = 0; attempt < keys.length; attempt++) {\n  const idx = (startIdx + attempt) % keys.length;\n  const candidate = keys[idx];\n  try {\n    const res = await this.helpers.httpRequest({\n      method: \"POST\",\n      url: endpoint + \"?key=\" + encodeURIComponent(candidate.key),\n      headers: { \"Content-Type\": \"application/json\" },\n      body: {\n        systemInstruction: {\n          parts: [{ text: \"Tu es un assistant IA utile, clair et concis. Réponds en français.\" }]\n        },\n        contents,\n        generationConfig: { temperature: 0.3 }\n      },\n      json: true,\n    });\n\n    const reply = res?.candidates?.[0]?.content?.parts?.[0]?.text || \"\";\n    const nextHistory = [\n      ...contents,\n      { role: \"model\", parts: [{ text: reply }] },\n    ].slice(-20);\n    staticData.sessions[sessionId] = nextHistory;\n\n    return [{\n      json: {\n        output: reply,\n        projetUtilise: candidate.label,\n        rotationMode: isTestMode ? \"execution_id_test_mode\" : \"staticData_round_robin\",\n        tentatives: attempt + 1,\n      }\n    }];\n  } catch (err) {\n    lastError = err?.message || String(err);\n    const status = err?.statusCode || err?.response?.status;\n    if (status === 429 || status === 500 || status === 503) {\n      continue; // Failover automatique sur la clé suivante\n    }\n    throw err;\n  }\n}\n\nthrow new Error(\"Toutes les clés Gemini ont échoué ou atteint leur rate limit : \" + lastError);"
+      }
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Gemini Rotation + Failover 429",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveExecutionProgress": false,
+    "saveManualExecutions": false,
+    "saveDataSuccessExecution": "none"
+  }
+}

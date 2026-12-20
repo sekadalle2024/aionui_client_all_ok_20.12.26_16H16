@@ -1,0 +1,2239 @@
+json
+[
+  {
+    "[Json schema]": "[Racine : [Etape mission - Cartographie] : [table 1 (objet) : [Etape de mission : texte] [Norme : texte] [Méthode : texte] [Reference : texte]] [table 2 (liste de 20 objets) : [no : entier 1 à 20] [Sous-processus : texte] [Tâche clé : texte] [Risque identifié : texte] [Cause racine : texte] [Impact : Faible, Moyen, Élevé ou Très Élevé] [Probabilité : Faible, Moyenne, Élevée ou Très Élevée] [Criticité brute : Faible, Moyenne, Majeure ou Critique] [Dispositif de maîtrise des risques : texte] [Criticité nette : Faible, Moyenne, Majeure ou Critique]] [Regles : [Type 1 : 2 tables] [Criticité nette au plus égale à Criticité brute] [couverture des sous-processus KYC, caisse, sécurité physique, LAB, rapprochement et reporting]]]",
+    "data": {
+      "Etape mission - Cartographie": [
+        {
+          "table 1": {
+            "Etape de mission": "Cartographie des risques",
+            "Norme": "Norme 13.2 Évaluation des risques dans le cadre de la mission",
+            "Méthode": "Méthode de la criticité nette par les tâches clés et sous-processus",
+            "Reference": "CART-KYC-001"
+          }
+        },
+        {
+          "table 2": [
+            {
+              "no": 1,
+              "Sous-processus": "Identification et Entrée en relation (KYC)",
+              "Tâche clé": "Collecte et vérification des pièces d'identité",
+              "Risque identifié": "Intégration de clients fictifs ou sous sanctions (420 comptes non conformes)",
+              "Cause racine": "Absence de procédure de vérification automatisée et recours à une matrice Excel manuelle",
+              "Impact": "Très Élevé (1,85 Md FCFA)",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Critique",
+              "Dispositif de maîtrise des risques": "Vérification manuelle par le chargé de compte (défaillant)",
+              "Criticité nette": "Critique"
+            },
+            {
+              "no": 2,
+              "Sous-processus": "Identification et Entrée en relation (KYC)",
+              "Tâche clé": "Mise à jour périodique des dossiers clients",
+              "Risque identifié": "Obsolescence des données KYC et non-détection de changement de profil de risque",
+              "Cause racine": "Manque de relance systématique et absence d'alertes dans le système Excel",
+              "Impact": "Élevé",
+              "Probabilité": "Très Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Revue annuelle manuelle (non réalisée)",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 3,
+              "Sous-processus": "Gestion des opérations de caisse",
+              "Tâche clé": "Réception et comptage des fonds au guichet",
+              "Risque identifié": "Détournement de fonds lors de l'encaissement (écarts de caisse)",
+              "Cause racine": "Absence de caméras de surveillance fonctionnelles et de comptage contradictoire",
+              "Impact": "Moyen",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Brouillard de caisse manuel",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 4,
+              "Sous-processus": "Gestion des opérations de caisse",
+              "Tâche clé": "Saisie des transactions dans le système",
+              "Risque identifié": "Non-exhaustivité des enregistrements (recettes non comptabilisées)",
+              "Cause racine": "Décalage temporel entre l'encaissement physique et la saisie informatique",
+              "Impact": "Élevé",
+              "Probabilité": "Moyenne",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Numérotation séquentielle des reçus",
+              "Criticité nette": "Moyenne"
+            },
+            {
+              "no": 5,
+              "Sous-processus": "Sécurité physique de la trésorerie",
+              "Tâche clé": "Gestion du coffre-fort et des accès",
+              "Risque identifié": "Accès non autorisé aux fonds et vol physique",
+              "Cause racine": "Partage des codes du coffre et absence de double clé effective",
+              "Impact": "Très Élevé",
+              "Probabilité": "Faible",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Registre d'accès au coffre",
+              "Criticité nette": "Moyenne"
+            },
+            {
+              "no": 6,
+              "Sous-processus": "Sécurité physique de la trésorerie",
+              "Tâche clé": "Respect du plafond d'encaisse autorisé",
+              "Risque identifié": "Exposition excessive au risque de braquage (dépassement de seuil)",
+              "Cause racine": "Absence de ramassage de fonds régulier par les convoyeurs",
+              "Impact": "Élevé",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Critique",
+              "Dispositif de maîtrise des risques": "Suivi du solde sur fichier Excel statique",
+              "Criticité nette": "Critique"
+            },
+            {
+              "no": 7,
+              "Sous-processus": "Conformité et Lutte contre le Blanchiment (LAB)",
+              "Tâche clé": "Déclaration des transactions suspectes",
+              "Risque identifié": "Sanctions réglementaires pour non-déclaration (comptes KYC non conformes)",
+              "Cause racine": "Critères de suspicion non paramétrés et surveillance manuelle inefficace",
+              "Impact": "Très Élevé",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Critique",
+              "Dispositif de maîtrise des risques": "Validation par le Responsable Conformité",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 8,
+              "Sous-processus": "Contrôle et Rapprochement",
+              "Tâche clé": "Inventaire physique de caisse (arrêté)",
+              "Risque identifié": "Dissimulation de déficits par des jeux d'écriture ou cavalerie",
+              "Cause racine": "Inventaires annoncés à l'avance et non inopinés",
+              "Impact": "Moyen",
+              "Probabilité": "Moyenne",
+              "Criticité brute": "Moyenne",
+              "Dispositif de maîtrise des risques": "PV d'inventaire contradictoire",
+              "Criticité nette": "Moyenne"
+            },
+            {
+              "no": 9,
+              "Sous-processus": "Contrôle et Rapprochement",
+              "Tâche clé": "Rapprochement entre solde physique et solde comptable",
+              "Risque identifié": "Écarts non justifiés impactant la fiabilité des états financiers",
+              "Cause racine": "Erreurs de formules dans la matrice Excel de rapprochement",
+              "Impact": "Élevé",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Vérification par le Chef Comptable",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 10,
+              "Sous-processus": "Gestion des données et Reporting",
+              "Tâche clé": "Extraction des données pour le reporting KYC",
+              "Risque identifié": "Reporting erroné à la Direction Générale ou au régulateur",
+              "Cause racine": "Manipulation manuelle des données (copier-coller) entre systèmes",
+              "Impact": "Élevé",
+              "Probabilité": "Très Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Auto-contrôle du préparateur",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 11,
+              "Sous-processus": "Identification et Entrée en relation (KYC)",
+              "Tâche clé": "Vérification de l'origine des fonds",
+              "Risque identifié": "Blanchiment de capitaux via des dépôts fractionnés",
+              "Cause racine": "Absence de seuils d'alerte automatiques sur les dépôts d'espèces",
+              "Impact": "Très Élevé",
+              "Probabilité": "Moyenne",
+              "Criticité brute": "Critique",
+              "Dispositif de maîtrise des risques": "Questionnaire de provenance des fonds (souvent incomplet)",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 12,
+              "Sous-processus": "Gestion des opérations de caisse",
+              "Tâche clé": "Annulation de transactions de caisse",
+              "Risque identifié": "Annulations frauduleuses pour détourner les fonds encaissés",
+              "Cause racine": "Possibilité pour le caissier d'annuler sans validation d'un superviseur",
+              "Impact": "Moyen",
+              "Probabilité": "Moyenne",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Revue hebdomadaire des annulations",
+              "Criticité nette": "Moyenne"
+            },
+            {
+              "no": 13,
+              "Sous-processus": "Sécurité physique de la trésorerie",
+              "Tâche clé": "Transfert de fonds entre agences ou vers la banque centrale",
+              "Risque identifié": "Braquage ou perte lors du transport",
+              "Cause racine": "Utilisation de véhicules non blindés pour des montants importants",
+              "Impact": "Très Élevé",
+              "Probabilité": "Faible",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Escorte policière",
+              "Criticité nette": "Moyenne"
+            },
+            {
+              "no": 14,
+              "Sous-processus": "Conformité et Lutte contre le Blanchiment (LAB)",
+              "Tâche clé": "Filtrage des Personnes Politiquement Exposées (PPE)",
+              "Risque identifié": "Non-identification de PPE parmi les 420 comptes non conformes",
+              "Cause racine": "Base de données PPE non intégrée à la matrice Excel",
+              "Impact": "Élevé",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Recherche manuelle sur Google",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 15,
+              "Sous-processus": "Contrôle et Rapprochement",
+              "Tâche clé": "Suivi des suspens de caisse",
+              "Risque identifié": "Accumulation de suspens anciens masquant des fraudes",
+              "Cause racine": "Absence de politique d'apurement des suspens",
+              "Impact": "Moyen",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Analyse mensuelle des suspens",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 16,
+              "Sous-processus": "Gestion des opérations de caisse",
+              "Tâche clé": "Paiement de chèques au guichet",
+              "Risque identifié": "Paiement de chèques falsifiés ou sans provision",
+              "Cause racine": "Vérification visuelle insuffisante des signatures",
+              "Impact": "Moyen",
+              "Probabilité": "Moyenne",
+              "Criticité brute": "Moyenne",
+              "Dispositif de maîtrise des risques": "Vérification du solde avant paiement",
+              "Criticité nette": "Faible"
+            },
+            {
+              "no": 17,
+              "Sous-processus": "Identification et Entrée en relation (KYC)",
+              "Tâche clé": "Archivage des dossiers KYC",
+              "Risque identifié": "Perte de documents probants en cas de contrôle régulateur",
+              "Cause racine": "Local d'archivage non sécurisé et absence de numérisation",
+              "Impact": "Élevé",
+              "Probabilité": "Moyenne",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Inventaire physique des dossiers",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 18,
+              "Sous-processus": "Gestion des données et Reporting",
+              "Tâche clé": "Maintenance de la matrice Excel de suivi",
+              "Risque identifié": "Corruption du fichier Excel entraînant une perte de données historiques",
+              "Cause racine": "Absence de sauvegarde automatique et de protection des cellules",
+              "Impact": "Élevé",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Sauvegarde manuelle sur clé USB",
+              "Criticité nette": "Majeure"
+            },
+            {
+              "no": 19,
+              "Sous-processus": "Sécurité physique de la trésorerie",
+              "Tâche clé": "Gestion des clés de secours",
+              "Risque identifié": "Utilisation frauduleuse des clés de secours par le personnel",
+              "Cause racine": "Clés de secours conservées dans un tiroir non verrouillé",
+              "Impact": "Très Élevé",
+              "Probabilité": "Faible",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Enveloppe scellée",
+              "Criticité nette": "Moyenne"
+            },
+            {
+              "no": 20,
+              "Sous-processus": "Conformité et Lutte contre le Blanchiment (LAB)",
+              "Tâche clé": "Formation du personnel de caisse au KYC/LAB",
+              "Risque identifié": "Incapacité du personnel à détecter les comportements suspects",
+              "Cause racine": "Budget de formation réduit et absence de recyclage annuel",
+              "Impact": "Moyen",
+              "Probabilité": "Élevée",
+              "Criticité brute": "Majeure",
+              "Dispositif de maîtrise des risques": "Briefing matinal par le Chef d'agence",
+              "Criticité nette": "Majeure"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Cartographie] : [table 1 (objet) : [Etape de mission : texte] [Norme : texte] [Méthode : texte] [Reference : texte]] [table 2 (liste de 50 objets) : [no : entier 1 à 50] [Réf Risque : texte R-KYC-01 à R-KYC-50] [Libellé : texte] [Criticité Brute : Faible, Modérée, Élevée, Très Élevée ou Critique] [Contrôles : texte] [Criticité Nette : Faible, Modérée ou Élevée] [Plan d'action : texte]] [Regles : [Type 1 : 2 tables] [50 risques LCB-FT / KYC conformes UMOA-BCEAO-CENTIF] [Criticité Nette évaluée après prise en compte des contrôles]]]",
+    "data": {
+      "Etape mission - Cartographie": [
+        {
+          "table 1": {
+            "Etape de mission": "Cartographie des risques",
+            "Norme": "13.2 Évaluation des risques dans le cadre de la mission",
+            "Méthode": "Méthode des risques par les contrôles et évaluation de la criticité nette",
+            "Reference": "CART-KYC-BANQUE-001"
+          }
+        },
+        {
+          "table 2": [
+            {
+              "no": 1,
+              "Réf Risque": "R-KYC-01",
+              "Libellé": "Défaut d'identification du Bénéficiaire Effectif (BE) lors de l'entrée en relation.",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Exigence de la déclaration du BE + vérification des statuts et registres du commerce.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Implémenter un outil de recherche automatique des structures capitalistiques complexes."
+            },
+            {
+              "no": 2,
+              "Réf Risque": "R-KYC-02",
+              "Libellé": "Absence de filtrage des clients par rapport aux listes de sanctions (OFAC, UE, ONU, BCEAO).",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Filtrage automatique via l'outil de conformité lors de la création du tiers.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Revue trimestrielle des paramètres de 'Fuzzy Matching' pour limiter les faux positifs."
+            },
+            {
+              "no": 3,
+              "Réf Risque": "R-KYC-03",
+              "Libellé": "Non-détection des Personnes Politiquement Exposées (PPE) nationales et étrangères.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Questionnaire KYC spécifique + screening sur base de données mondiale (World-Check).",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Renforcer la validation hiérarchique (DG/DCO) pour toute entrée en relation PPE."
+            },
+            {
+              "no": 4,
+              "Réf Risque": "R-KYC-04",
+              "Libellé": "Classification erronée du profil de risque client (Bas, Modéré, Élevé).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Algorithme de scoring intégré au Core Banking System basé sur la zone géo, produit et profession.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Audit annuel du moteur de scoring pour s'assurer de l'alignement avec la politique LCB-FT."
+            },
+            {
+              "no": 5,
+              "Réf Risque": "R-KYC-05",
+              "Libellé": "Obsolescence des documents d'identité dans les dossiers clients (KYC Review non réalisée).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Alertes automatiques du système 3 mois avant l'expiration des pièces d'identité.",
+              "Criticité Nette": "Élevée",
+              "Plan d'action": "Lancer une campagne de remédiation pour les comptes 'High Risk' dont le KYC a plus de 12 mois."
+            },
+            {
+              "no": 6,
+              "Réf Risque": "R-KYC-06",
+              "Libellé": "Absence de justificatif d'origine des fonds pour les versements d'espèces importants.",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Seuil de blocage système imposant la saisie de la source des fonds au-delà du plafond réglementaire.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Contrôle inopiné mensuel sur les bordereaux de versement en agence."
+            },
+            {
+              "no": 7,
+              "Réf Risque": "R-KYC-07",
+              "Libellé": "Défaut de surveillance des transactions atypiques (Smurfing/Fractionnement).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Scénarios de détection d'alertes sur les flux cumulés hebdomadaires.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Optimiser les seuils de détection pour les activités de transfert d'argent rapide."
+            },
+            {
+              "no": 8,
+              "Réf Risque": "R-KYC-08",
+              "Libellé": "Non-respect des obligations de déclaration de soupçon (DS) à la CENTIF.",
+              "Criticité Brute": "Critique",
+              "Contrôles": "Procédure de remontée d'alerte interne vers le Responsable de la Conformité.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Formation certifiante pour les analystes conformité sur la rédaction des DS."
+            },
+            {
+              "no": 9,
+              "Réf Risque": "R-KYC-09",
+              "Libellé": "Insuffisance de formation du personnel de front-office sur les indices de blanchiment.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Plan de formation annuel obligatoire avec test de validation des acquis.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Intégrer un module LCB-FT dans le parcours d'intégration de tout nouveau collaborateur."
+            },
+            {
+              "no": 10,
+              "Réf Risque": "R-KYC-10",
+              "Libellé": "Accès non autorisé aux données sensibles du KYC (Risque de fuite d'information).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Gestion des habilitations basée sur le profil métier (Need-to-know).",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Revue semestrielle des droits d'accès au module Conformité."
+            },
+            {
+              "no": 11,
+              "Réf Risque": "R-KYC-11",
+              "Libellé": "Défaut de documentation sur l'activité économique réelle des clients Corporate.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Visite sur site obligatoire pour les clients entreprises à risque élevé.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Standardiser le compte-rendu de visite client avec photos et preuves d'activité."
+            },
+            {
+              "no": 12,
+              "Réf Risque": "R-KYC-12",
+              "Libellé": "Incohérence entre le profil transactionnel et les revenus déclarés.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Analyse comparative automatique entre flux réels et revenus théoriques saisis au KYC.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Générer une alerte automatique si le flux dépasse 200% du revenu déclaré."
+            },
+            {
+              "no": 13,
+              "Réf Risque": "R-KYC-13",
+              "Libellé": "Utilisation de prête-noms pour l'ouverture de comptes de micro-entreprises.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Entretien physique obligatoire avec le mandataire social.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Vérification croisée des numéros de téléphone et adresses avec la base client existante."
+            },
+            {
+              "no": 14,
+              "Réf Risque": "R-KYC-14",
+              "Libellé": "Acceptation de clients issus de juridictions à haut risque (Liste Grise/Noire GAFI).",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Blocage système des codes pays non autorisés sans dérogation de la Conformité.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Mise à jour mensuelle de la liste des pays interdits/sous surveillance."
+            },
+            {
+              "no": 15,
+              "Réf Risque": "R-KYC-15",
+              "Libellé": "Défaut de conservation des documents KYC (Délai légal de 10 ans UMOA).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Archivage numérique centralisé avec sauvegarde redondante.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Numérisation systématique des dossiers physiques historiques."
+            },
+            {
+              "no": 16,
+              "Réf Risque": "R-KYC-16",
+              "Libellé": "Contournement des procédures KYC par des agents internes (Complicité).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Séparation des tâches entre l'initiateur (Front) et le valideur (Middle/Back).",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Mise en place d'un dispositif de lanceur d'alerte (Whistleblowing) anonyme."
+            },
+            {
+              "no": 17,
+              "Réf Risque": "R-KYC-17",
+              "Libellé": "Non-identification des structures juridiques de type Trust ou Fiducie.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Exigence de l'acte constitutif et identification de tous les constituants.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Formation spécifique sur les montages juridiques complexes pour l'équipe Corporate."
+            },
+            {
+              "no": 18,
+              "Réf Risque": "R-KYC-18",
+              "Libellé": "Défaut de filtrage des bénéficiaires de virements internationaux sortants.",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Filtrage systématique via SWIFT Sanctions Screening.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Automatiser le blocage des transactions vers les banques non coopératives."
+            },
+            {
+              "no": 19,
+              "Réf Risque": "R-KYC-19",
+              "Libellé": "Absence de mise à jour du KYC suite à un changement de mandataire social.",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Obligation contractuelle de signalement + revue annuelle des dossiers Corporate.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Rapprochement mensuel avec les publications du Journal Officiel/RCCM."
+            },
+            {
+              "no": 20,
+              "Réf Risque": "R-KYC-20",
+              "Libellé": "Risque de réputation lié à l'entrée en relation avec des secteurs sensibles (Armement, Casino).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Politique d'appétence au risque définissant les secteurs interdits.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Validation par le Comité des Risques pour toute exception sectorielle."
+            },
+            {
+              "no": 21,
+              "Réf Risque": "R-KYC-21",
+              "Libellé": "Inexactitude des données saisies dans le système (Erreurs de frappe sur les noms).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Double saisie ou lecture automatique des pièces d'identité (OCR).",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Déployer des scanners de documents d'identité avec intégration directe au CBS."
+            },
+            {
+              "no": 22,
+              "Réf Risque": "R-KYC-22",
+              "Libellé": "Défaut de vigilance sur les comptes dormants réactivés soudainement.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Blocage automatique des comptes sans mouvement depuis 6 mois.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Exiger une mise à jour complète du KYC avant toute réactivation de compte dormant."
+            },
+            {
+              "no": 23,
+              "Réf Risque": "R-KYC-23",
+              "Libellé": "Non-respect des procédures de 'Due Diligence' renforcée pour les clients non-résidents.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Check-list spécifique pour les non-résidents incluant la preuve de résidence fiscale.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Centraliser la gestion des comptes non-résidents dans une unité spécialisée."
+            },
+            {
+              "no": 24,
+              "Réf Risque": "R-KYC-24",
+              "Libellé": "Absence de screening des employés (Employee Due Diligence).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Vérification du casier judiciaire et des références à l'embauche.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Étendre le screening aux prestataires externes ayant accès aux systèmes."
+            },
+            {
+              "no": 25,
+              "Réf Risque": "R-KYC-25",
+              "Libellé": "Utilisation de faux documents d'identité (Usurpation).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Vérification des éléments de sécurité des pièces (UV, hologrammes).",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Interconnexion avec les bases de données nationales d'identité (si disponibles)."
+            },
+            {
+              "no": 26,
+              "Réf Risque": "R-KYC-26",
+              "Libellé": "Défaut de surveillance des flux liés au commerce international (Trade Based Money Laundering).",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Exigence systématique des factures, titres de transport et documents douaniers.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Former les gestionnaires Trade Finance aux techniques de sur/sous-facturation."
+            },
+            {
+              "no": 27,
+              "Réf Risque": "R-KYC-27",
+              "Libellé": "Non-identification des bénéficiaires effectifs finaux dans les holdings à étages.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Organigramme de groupe certifié par un expert-comptable ou commissaire aux comptes.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Refuser l'entrée en relation si le BE final ne peut être identifié avec certitude."
+            },
+            {
+              "no": 28,
+              "Réf Risque": "R-KYC-28",
+              "Libellé": "Défaut de reporting des transactions en espèces supérieures au seuil réglementaire (RTGE).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Extraction automatique quotidienne des mouvements cash > seuil.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Automatiser l'envoi des rapports RTGE vers le régulateur."
+            },
+            {
+              "no": 29,
+              "Réf Risque": "R-KYC-29",
+              "Libellé": "Absence de clause LCB-FT dans les contrats avec les apporteurs d'affaires.",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Modèle de contrat standard incluant les obligations de vigilance.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Réviser tous les contrats cadres avec les intermédiaires financiers."
+            },
+            {
+              "no": 30,
+              "Réf Risque": "R-KYC-30",
+              "Libellé": "Risque lié aux nouveaux produits (Mobile Banking, Crypto) sans évaluation LCB-FT préalable.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Processus de validation 'New Product Approval' incluant l'avis de la Conformité.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Réaliser une analyse d'impact LCB-FT pour chaque nouvelle fonctionnalité digitale."
+            },
+            {
+              "no": 31,
+              "Réf Risque": "R-KYC-31",
+              "Libellé": "Défaut de vigilance sur les virements reçus sans information complète sur l'ordonneur.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Règles de gestion des messages SWIFT incomplets (RFI - Request for Information).",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Rejeter systématiquement les fonds si l'identité de l'ordonneur n'est pas fournie sous 48h."
+            },
+            {
+              "no": 32,
+              "Réf Risque": "R-KYC-32",
+              "Libellé": "Non-respect du gel des avoirs pour un client listé après l'entrée en relation.",
+              "Criticité Brute": "Critique",
+              "Contrôles": "Screening quotidien de la base client totale (Batch screening).",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Procédure d'exécution immédiate du gel des avoirs testée annuellement."
+            },
+            {
+              "no": 33,
+              "Réf Risque": "R-KYC-33",
+              "Libellé": "Insuffisance des ressources humaines au département Conformité.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Budget annuel validé par le Conseil d'Administration.",
+              "Criticité Nette": "Élevée",
+              "Plan d'action": "Recrutement de deux analystes seniors pour résorber le backlog d'alertes."
+            },
+            {
+              "no": 34,
+              "Réf Risque": "R-KYC-34",
+              "Libellé": "Défaut de traçabilité des décisions de clôture d'alertes (Justifications pauvres).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Champ de commentaire obligatoire et revue par le superviseur conformité.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Mise en place d'une grille de standardisation des justifications de clôture."
+            },
+            {
+              "no": 35,
+              "Réf Risque": "R-KYC-35",
+              "Libellé": "Risque de 'Tipping Off' (Informer le client qu'il fait l'objet d'un soupçon).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Confidentialité stricte des dossiers de conformité (accès restreints).",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Rappel annuel des sanctions pénales liées au Tipping Off lors des formations."
+            },
+            {
+              "no": 36,
+              "Réf Risque": "R-KYC-36",
+              "Libellé": "Inadéquation de l'outil de surveillance des transactions (Trop de faux positifs).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Paramétrage des seuils par segment de clientèle.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Projet de 'Tuning' des scénarios avec un cabinet expert."
+            },
+            {
+              "no": 37,
+              "Réf Risque": "R-KYC-37",
+              "Libellé": "Absence de revue indépendante du dispositif LCB-FT (Audit Interne).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Plan d'audit annuel incluant une mission spécifique Conformité.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "S'assurer que l'équipe d'audit dispose d'un certifié CAMS ou équivalent."
+            },
+            {
+              "no": 38,
+              "Réf Risque": "R-KYC-38",
+              "Libellé": "Non-identification des bénéficiaires de contrats d'assurance-vie (si distribués).",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Collecte des pièces d'identité des bénéficiaires au moment du dénouement.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Intégrer le contrôle des bénéficiaires dans le workflow de rachat."
+            },
+            {
+              "no": 39,
+              "Réf Risque": "R-KYC-39",
+              "Libellé": "Vigilance insuffisante sur les opérations de transfert de fonds (Remittances).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Limites de montant par jour/mois par expéditeur.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Rapprochement des données de l'agrégateur avec le compte de règlement interne."
+            },
+            {
+              "no": 40,
+              "Réf Risque": "R-KYC-40",
+              "Libellé": "Défaut de collecte du Numéro d'Identification Fiscale (NIF).",
+              "Criticité Brute": "Faible",
+              "Contrôles": "Champ obligatoire dans le système pour l'ouverture de compte Corporate.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Mise à jour des dossiers existants lors de la prochaine revue périodique."
+            },
+            {
+              "no": 41,
+              "Réf Risque": "R-KYC-41",
+              "Libellé": "Risque lié aux relations de banque correspondante (Correspondent Banking).",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Questionnaire Wolfsberg + évaluation du dispositif LCB-FT de la banque contrepartie.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Revue annuelle de toutes les banques correspondantes (Veto Conformité)."
+            },
+            {
+              "no": 42,
+              "Réf Risque": "R-KYC-42",
+              "Libellé": "Absence de déclaration des flux transfrontaliers d'espèces.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Vérification des déclarations douanières pour les dépôts de fonds issus de l'étranger.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Sensibiliser les clients Import/Export sur les obligations de déclaration physique."
+            },
+            {
+              "no": 43,
+              "Réf Risque": "R-KYC-43",
+              "Libellé": "Non-détection de l'usage de sociétés écrans (Shell Companies).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Analyse de la substance économique (locaux, employés, site web).",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Interdire les relations avec des banques 'Shell' ou des clients sans activité réelle."
+            },
+            {
+              "no": 44,
+              "Réf Risque": "R-KYC-44",
+              "Libellé": "Défaut de mise à jour de la cartographie des risques LCB-FT institutionnelle.",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Révision annuelle obligatoire par le Responsable Conformité.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Présenter la cartographie mise à jour au Comité d'Audit avant fin Q1."
+            },
+            {
+              "no": 45,
+              "Réf Risque": "R-KYC-45",
+              "Libellé": "Risque de sanctions réglementaires pour non-conformité aux directives UMOA.",
+              "Criticité Brute": "Très Élevée",
+              "Contrôles": "Veille réglementaire active et transposition immédiate dans les procédures.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Réaliser un gap analysis par rapport à la nouvelle circulaire de la Commission Bancaire."
+            },
+            {
+              "no": 46,
+              "Réf Risque": "R-KYC-46",
+              "Libellé": "Inaccessibilité des dossiers KYC lors des contrôles sur place du régulateur.",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Indexation précise des dossiers physiques et numériques.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Test de rapidité d'extraction d'un échantillon de dossiers chaque semestre."
+            },
+            {
+              "no": 47,
+              "Réf Risque": "R-KYC-47",
+              "Libellé": "Défaut de surveillance des comptes de passage (Internal Accounts).",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Apurement quotidien et interdiction d'utiliser les comptes internes pour des tiers.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Rapport automatique sur les suspens de plus de 48h sur les comptes de liaison."
+            },
+            {
+              "no": 48,
+              "Réf Risque": "R-KYC-48",
+              "Libellé": "Non-identification des bénéficiaires de chèques de banque de gros montants.",
+              "Criticité Brute": "Modérée",
+              "Contrôles": "Identification systématique du bénéficiaire lors de l'émission.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Limiter l'émission de chèques de banque au profit de tiers non clients."
+            },
+            {
+              "no": 49,
+              "Réf Risque": "R-KYC-49",
+              "Libellé": "Risque lié au financement du terrorisme via des ONG/Associations.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Collecte des statuts, liste des dirigeants et origine des subventions.",
+              "Criticité Nette": "Modérée",
+              "Plan d'action": "Surveillance renforcée des flux vers les zones de conflit ou frontalières."
+            },
+            {
+              "no": 50,
+              "Réf Risque": "R-KYC-50",
+              "Libellé": "Défaut d'indépendance du Responsable de la Conformité.",
+              "Criticité Brute": "Élevée",
+              "Contrôles": "Rattachement hiérarchique à la DG et fonctionnel au Conseil d'Administration.",
+              "Criticité Nette": "Faible",
+              "Plan d'action": "Garantir un accès direct du DCO au Président du Comité d'Audit."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Programme] : [table 1 (objet) : [Etape de mission : Programme de travail] [Norme : 13.6 Programme de travail] [Méthode : Méthode des contrôles clés par les risques] [Reference : texte]] [table 2 (liste de 5 objets) : [no : entier 1 à 5] [tâches clés : texte] [Point de controle : texte] [Risque : texte] [contrôle audit : étapes numérotées] [Document : texte]] [Regles : [Type 1 : 2 tables sans modélisation design] [contrôles ciblés sur la gestion de caisse]]]",
+    "data": {
+      "Etape mission - Programme": [
+        {
+          "table 1": {
+            "Etape de mission": "Programme de travail",
+            "Norme": " 13.6 Programme de travail",
+            "Méthode": "Méthode des contrôles clés par les risques",
+            "Reference": "Programme-001"
+          }
+        },
+        {
+          "table 2": [
+            {
+              "no": 1,
+              "tâches clés": "Effectuer l'arrêté de caisse quotidien",
+              "Point de controle": "Conformité du solde physique avec le solde théorique du brouillard de caisse. Existence d'un comptage contradictoire.",
+              "Risque": "Détournement d'espèces, erreur de comptage non détectée, dissimulation d'écarts.",
+              "contrôle audit": "1. Sélectionner un échantillon d'arrêtés de caisse sur la période. 2. Vérifier la présence d'une double signature (caissier et superviseur). 3. Recalculer l'arrêté et le rapprocher du brouillard de caisse et des pièces justificatives.",
+              "Document": "Procès-verbal d'arrêté de caisse, Brouillard de caisse."
+            },
+            {
+              "no": 2,
+              "tâches clés": "Surveiller le niveau de l'encaisse",
+              "Point de controle": "Respect du plafond d'encaisse autorisé en fin de journée.",
+              "Risque": "Vol ou perte aggravée en cas de sinistre. Coût d'opportunité (fonds oisifs).",
+              "contrôle audit": "1. Obtenir la procédure de trésorerie fixant le plafond. 2. Analyser les soldes de caisse de fin de journée sur un mois. 3. Identifier les dépassements et vérifier s'ils ont été justifiés et suivis d'une remise en banque rapide.",
+              "Document": "Procédure de trésorerie, Journal de caisse."
+            },
+            {
+              "no": 3,
+              "tâches clés": "Effectuer les remises en banque",
+              "Point de controle": "Respect du délai de remise en banque des espèces et chèques (ex: J+1). Conformité des bordereaux.",
+              "Risque": "Perte ou vol des moyens de paiement, retard dans la disponibilité des fonds, risque d'impayé accru sur les chèques.",
+              "contrôle audit": "1. Suivre un échantillon de recettes (chèques, espèces) de leur réception à leur remise en banque. 2. Calculer le délai de remise. 3. Rapprocher les bordereaux de remise avec les souches et les relevés bancaires.",
+              "Document": "Bordereaux de remise en banque, Relevés bancaires."
+            },
+            {
+              "no": 4,
+              "tâches clés": "Justifier les dépenses de caisse",
+              "Point de controle": "Existence d'une pièce justificative originale, conforme et approuvée pour chaque sortie de caisse.",
+              "Risque": "Dépenses non autorisées, non professionnelles ou fictives. Risque fiscal (rejet de charges).",
+              "contrôle audit": "1. Sélectionner un échantillon de dépenses de caisse. 2. Pour chaque dépense, vérifier la présence d'une pièce justificative valide. 3. S'assurer que la pièce a été approuvée par un responsable autorisé avant le paiement.",
+              "Document": "Pièces justificatives (factures, reçus), Brouillard de caisse."
+            },
+            {
+              "no": 5,
+              "tâches clés": "Assurer la sécurité physique des fonds",
+              "Point de controle": "Fonds conservés dans un coffre-fort fermé. Accès restreint aux seules personnes habilitées.",
+              "Risque": "Vol interne ou externe très élevé.",
+              "contrôle audit": "1. Inspection physique des installations (coffre-fort, serrures). 2. Entretien sur les pratiques de gestion de la clé/code. 3. Vérifier la liste des personnes habilitées et sa mise à jour.",
+              "Document": "Procédure de gestion de caisse, Liste des personnes habilitées."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Feuille couverture] : [table 0 - Signature worksheet (liste de 1 objet) : [Client : texte] [Exercice : AAAA] [Preparer : texte] [Reviewer : texte]] [table 1 (liste de 1 objet) : [Etape de mission : Programme de contrôle des comptes] [Test : AA200] [Reference : AA200-Caisse] [Nature de test : Rapprochement]] [table 2 (liste de 1 objet) : [OBJECTIFS : texte]] [table 3 (liste de 5 objets) : [no : texte 1 à 5] [travaux a effectuer : texte]] [table 4 (liste de 1 objet) : [Résultats des tests : texte consolidé avec cumul et cause racine]] [table 5 (liste de 5 objets) : [N° : texte 1 à 5] [Date inventaire : JJ/MM/AAAA] [Réf. PV : texte] [Caissier : texte] [Solde Théorique (FCFA) : nombre formaté] [Solde Physique (FCFA) : nombre formaté] [Ecart : Solde Physique - Solde Théorique] [Justification écart : texte] [Sig. conformes : Oui ou Non] [Assertion : vide si aucune anomalie, sinon Validité, Exhaustivité ou Évaluation] [CTR 1 à CTR 3 : +, - ou x / N/A] [X-Ref : texte] [Description : texte] [Conclusion : Satisfaisant ou Non-satisfaisant]] [table 6 - Cross references documentaire (liste de 3 objets) : [no : texte] [Cross references : texte] [Document : texte] [Client : texte] [Exercice : AAAA]] [table 7 - Legendes (liste de 3 objets) : [Légende : texte] [Symboles : +, - ou x / N/A]] [table 8 - Revue manager (liste de 3 objets) : [no : texte] [Superviseur : texte] [Preparer : texte]] [Regles : [Type 2 : tables 0 à 8] [montants de table 4 cohérents avec les écarts de table 5] [X-Ref présents dans table 6]]]",
+    "data": {
+      "Etape mission - Feuille couverture": [
+        {
+          "table 0 - Signature worksheet": [
+            {
+              "Client": "FILTRACI SA",
+              "Exercice": "2023",
+              "Preparer": "Marcel N'GUESSAN (Auditeur Senior)",
+              "Reviewer": "M. ASSI Christian (Directeur de l'Audit Interne)"
+            }
+          ]
+        },
+        {
+          "table 1": [
+            {
+              "Etape de mission": "Programme de contrôle des comptes",
+              "Test": "AA200",
+              "Reference": "AA200-Caisse",
+              "Nature de test": "Rapprochement"
+            }
+          ]
+        },
+        {
+          "table 2": [
+            {
+              "OBJECTIFS": "S'assurer de la réalité physique des fonds en caisse et de la conformité du solde comptable par le rapprochement entre les existants physiques inventoriés et le solde théorique du brouillard de caisse."
+            }
+          ]
+        },
+        {
+          "table 3": [
+            {
+              "no": "1",
+              "travaux a effectuer": "Sélectionner un échantillon représentatif de PV d'inventaire de caisse sur la période auditée."
+            },
+            {
+              "no": "2",
+              "travaux a effectuer": "Rapprocher le montant du 'Solde Physique' avec le 'Solde Théorique' issu du logiciel de caisse."
+            },
+            {
+              "no": "3",
+              "travaux a effectuer": "Recalculer l'écart (Physique − Théorique) et vérifier les justifications."
+            },
+            {
+              "no": "4",
+              "travaux a effectuer": "Vérifier la présence des signatures conjointes sur le PV d'inventaire."
+            },
+            {
+              "no": "5",
+              "travaux a effectuer": "S'assurer du caractère inopiné des inventaires."
+            }
+          ]
+        },
+        {
+          "table 4": [
+            {
+              "Résultats des tests": "Sur un échantillon de 5 procès-verbaux d'inventaire inopiné de caisse sélectionnés sur l'exercice 2023 représentant un solde théorique cumulé de 5 652 500 FCFA : (i) Deux caisses sont parfaitement conformes sans écart (Siège Plateau et Usine Vridi), (ii) Un écart défavorable de 50 000 FCFA non justifié a été relevé à l'agence de Treichville avec absence de signature conjointe du superviseur (risque de détournement et manquement au principe de séparation des fonctions), (iii) Un excédent de caisse non comptabilisé de 2 000 FCFA a été identifié à Bouaké, et (iv) Un écart mineur de 500 FCFA à San-Pédro a été justifié et compensé. Le contrôle interne présente des faiblesses sur les caisses décentralisées nécessitant l'émission d'une FRAP et des écritures de régularisation."
+            }
+          ]
+        },
+        {
+          "table 5": [
+            {
+              "N°": "1",
+              "Date inventaire": "15/01/2023",
+              "Réf. PV": "PV-INV-2023-001",
+              "Caissier": "Jean KOUASSI (Caisse Siège Plateau)",
+              "Solde Théorique (FCFA)": "500 000",
+              "Solde Physique (FCFA)": "500 000",
+              "Ecart": "0",
+              "Justification écart": "Néant - Solde physique conforme au solde théorique du brouillard",
+              "Sig. conformes": "Oui",
+              "Assertion": "",
+              "CTR 1": "+",
+              "CTR 2": "+",
+              "CTR 3": "+",
+              "X-Ref": "[A02-01]",
+              "Description": "Concordance exacte entre le comptage physique des billets/pièces et le solde informatique. Signatures conjointes caissier et contrôleur présentes.",
+              "Conclusion": "Satisfaisant"
+            },
+            {
+              "N°": "2",
+              "Date inventaire": "28/03/2023",
+              "Réf. PV": "PV-INV-2023-014",
+              "Caissier": "Aminata DIALLO (Caisse Agence San-Pédro)",
+              "Solde Théorique (FCFA)": "1 250 500",
+              "Solde Physique (FCFA)": "1 250 000",
+              "Ecart": "-500",
+              "Justification écart": "Erreur minime de rendu de monnaie sur menues dépenses, régularisée immédiatement par le caissier",
+              "Sig. conformes": "Oui",
+              "Assertion": "Évaluation",
+              "CTR 1": "+",
+              "CTR 2": "-",
+              "CTR 3": "+",
+              "X-Ref": "[A02-02]",
+              "Description": "Écart négatif mineur documenté sur la fiche d'inventaire et comblé sur-le-champ par le caissier conformément à la procédure.",
+              "Conclusion": "Satisfaisant"
+            },
+            {
+              "N°": "3",
+              "Date inventaire": "10/06/2023",
+              "Réf. PV": "PV-INV-2023-028",
+              "Caissier": "Moussa DIOP (Caisse Agence Bouaké)",
+              "Solde Théorique (FCFA)": "750 000",
+              "Solde Physique (FCFA)": "752 000",
+              "Ecart": "+2 000",
+              "Justification écart": "Excédent physique d'espèces non justifié lors des encaissements clients du matin",
+              "Sig. conformes": "Oui",
+              "Assertion": "Exhaustivité",
+              "CTR 1": "+",
+              "CTR 2": "-",
+              "CTR 3": "-",
+              "X-Ref": "[A02-03]",
+              "Description": "Présence d'un excédent de 2 000 FCFA non enregistré au compte de produits SYSCOHADA 7581, révélant un défaut d'enregistrement immédiat des recettes.",
+              "Conclusion": "Non-satisfaisant"
+            },
+            {
+              "N°": "4",
+              "Date inventaire": "05/09/2023",
+              "Réf. PV": "PV-INV-2023-042",
+              "Caissier": "Sophie NGUEMA (Caisse Agence Treichville)",
+              "Solde Théorique (FCFA)": "3 000 000",
+              "Solde Physique (FCFA)": "2 950 000",
+              "Ecart": "-50 000",
+              "Justification écart": "Déficit injustifié - Absence de pièces justificatives valides pour 50 000 FCFA de sorties",
+              "Sig. conformes": "Non",
+              "Assertion": "Validité",
+              "CTR 1": "+",
+              "CTR 2": "-",
+              "CTR 3": "-",
+              "X-Ref": "[A02-04]",
+              "Description": "Déficit de caisse de 50 000 FCFA sans bon de caisse provisoire autorisé. Absence de visa du chef d'agence sur le PV. Risque de manquant récurrent.",
+              "Conclusion": "Non-satisfaisant"
+            },
+            {
+              "N°": "5",
+              "Date inventaire": "30/12/2023",
+              "Réf. PV": "PV-INV-2023-059",
+              "Caissier": "Ibrahim TRAORÉ (Caisse Menues Dépenses Vridi)",
+              "Solde Théorique (FCFA)": "152 000",
+              "Solde Physique (FCFA)": "152 000",
+              "Ecart": "0",
+              "Justification écart": "Néant - Billetterie physique et solde théorique rigoureusement identiques",
+              "Sig. conformes": "Oui",
+              "Assertion": "",
+              "CTR 1": "+",
+              "CTR 2": "+",
+              "CTR 3": "+",
+              "X-Ref": "[A02-05]",
+              "Description": "Inventaire physique inopiné de clôture d'exercice régulier. Rapprochement intégralement validé et contresigné par l'auditeur interne et le caissier.",
+              "Conclusion": "Satisfaisant"
+            }
+          ]
+        },
+        {
+          "table 6 - Cross references documentaire": [
+            {
+              "no": "1",
+              "Cross references": "[A01]",
+              "Document": "Lead Sheet Trésorerie — Compte 571 (Grand-Livre)",
+              "Client": "FILTRACI",
+              "Exercice": "2023"
+            },
+            {
+              "no": "2",
+              "Cross references": "[A02]",
+              "Document": "Procès-verbaux d'inventaire de caisse (dossier physique)",
+              "Client": "FILTRACI",
+              "Exercice": "2023"
+            },
+            {
+              "no": "3",
+              "Cross references": "[A03]",
+              "Document": "Balance Générale au 31/12/2023 — Compte 571",
+              "Client": "FILTRACI",
+              "Exercice": "2023"
+            }
+          ]
+        },
+        {
+          "table 7 - Legendes": [
+            {
+              "Légende": "Contrôle positif (sans anomalie)",
+              "Symboles": "+"
+            },
+            {
+              "Légende": "Contrôle négatif (anomalie relevée)",
+              "Symboles": "-"
+            },
+            {
+              "Légende": "Non applicable",
+              "Symboles": "x / N/A"
+            }
+          ]
+        },
+        {
+          "table 8 - Revue manager": [
+            {
+              "no": "1",
+              "Superviseur": "S'assurer que le manquant de 50 000 FCFA sur l'agence de Treichville (PV-INV-2023-042) a fait l'objet d'un ordre de recette pour mise en débet du caissier conformément à la procédure interne.",
+              "Preparer": "Constat documenté en FRAP n°CAI-01. Une notification formelle a été transmise au DAF et à la DRH pour retenue sur salaire sur la paie de janvier 2024."
+            },
+            {
+              "no": "2",
+              "Superviseur": "Vérifier la comptabilisation effective de l'excédent de caisse de 2 000 FCFA de l'agence de Bouaké au crédit du compte SYSCOHADA 7581 'Produits exceptionnels de gestion courante'.",
+              "Preparer": "Proposition d'écriture d'ajustement formulée dans la note de synthèse d'audit (Réf. AJ-CAISSE-01) pour régularisation avant clôture définitive des comptes."
+            },
+            {
+              "no": "3",
+              "Superviseur": "Confirmer que les inventaires physiques inopinés sont planifiés au minimum une fois par mois sur l'ensemble des caisses secondaires en 2024.",
+              "Preparer": "Recommandation intégrée au rapport de contrôle interne prévoyant l'envoi systématique au siège d'une copie scannée des PV d'inventaire contresignés sous 24 heures."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Frap] : [table 1 (objet) : [Etape de mission : Frap] [Norme : 14.3 Évaluation des constats] [Méthode : Méthode des constats d’audit par les risques critiques] [Reference : Frap-001]] [table 2 (objet) : [Intitule : texte court]] [table 3 (objet) : [Observation : règle procédurale puis étendue des travaux et assertions ciblées]] [table 4 (objet) : [Constat : faits chiffrés avec montants en FCFA et assertion violée]] [table 5 (objet) : [Risque : liste à puces des risques et impacts]] [table 6 (objet) : [Recommendation : contrôles clés de niveau 1 et 2 et actions correctives]] [Regles : [Type 3 : 6 tables] [constats factuels, chiffrés et reliés aux assertions de Validité et de Formalisation]]]",
+    "data": {
+      "Etape mission - Frap": [
+        {
+          "table 1": {
+            "Etape de mission": "Frap",
+            "Norme": "14.3 Évaluation des constats",
+            "Méthode": "Méthode des constats d’audit par les risques critiques",
+            "Reference": "Frap-001"
+          }
+        },
+        {
+          "table 2": {
+            "Intitule": "Perte de liasses de facturation due à l'absence de rapprochement et de traçabilité"
+          }
+        },
+        {
+          "table 3": {
+            "Observation": "La procédure de gestion des ventes et de la facturation exige que toutes les factures émises soient numérotées séquentiellement et fassent l'objet d'un rapprochement hebdomadaire avec les bons de commande et les enregistrements du journal des ventes, afin d'assurer l'exhaustivité des revenus.\n\nNos travaux ont consisté à tester l'application de cette procédure de rapprochement et à vérifier la continuité de la séquence numérique des factures sur une période de trois mois, en nous concentrant sur les assertions de Validité et de Formalisation."
+          }
+        },
+        {
+          "table 4": {
+            "Constat": "- L'inexistence d'un rapprochement formalisé et documenté entre les factures émises et le journal des ventes a été confirmée par entretien et examen des dossiers.\n- Nous avons relevé des ruptures dans la séquence numérique des factures, correspondant à la perte physique de liasses de facturation.\n- Le montant cumulé des factures manquantes s'élève à 8 880 000 FCFA, sans qu'aucune justification ou piste d'audit ne permette de déterminer si ces montants ont été facturés, encaissés ou s'ils représentent une perte pure.\n- L'assertion de *Formalisation* est violée, car la traçabilité des documents sources est inexistante."
+          }
+        },
+        {
+          "table 5": {
+            "Risque": "- Risque de perte financière directe pour l'entreprise (créances non recouvrées ou non enregistrées).\n- Risque de non-exhaustivité des produits enregistrés (impact sur l'Assertion d'Exhaustivité).\n- Risque d'information financière non fiable concernant le chiffre d'affaires et les créances clients.\n- Risque de fraude ou de détournement d'actifs facilité par l'absence de contrôle sur la séquence des documents.\n- Risque de non-conformité fiscale en cas de contrôle (impossibilité de justifier le chiffre d'affaires)."
+          }
+        },
+        {
+          "table 6": {
+            "Recommendation": "Afin de garantir la validité des transactions de vente et la formalisation des documents, nous recommandons la mise en œuvre des contrôles clés suivants :\n- Rendre obligatoire le rapprochement hebdomadaire des factures émises avec les bons de livraison et le journal des ventes, avec formalisation du contrôle par une fiche de suivi signée par le Chef Comptable.\n- Mettre en place un contrôle de second niveau par le Responsable Administratif et Financier (RAF) pour vérifier la continuité de la séquence numérique des factures au moins une fois par mois.\n- Sécuriser l'archivage physique des liasses de facturation dans un lieu à accès restreint et renforcer la sauvegarde électronique des documents.\n- Lancer immédiatement une investigation interne pour identifier l'origine de la perte des factures et déterminer l'impact réel sur le recouvrement."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Recos revision des comptes] : [table 1 (objet) : [Etape de mission : Recommendations comptables] [Norme : Norme ISA] [Méthode : Méthode de la regulaeisations des comptes par les assertions] [Reference : Recos revision-001]] [table 2 (objet) : [Intitule : texte court]] [table 3 (objet) : [Description : procédure de rapprochement, référence feuille de travail et objectifs SYSCOHADA]] [table 4 (objet) : [Observation : écart constaté en FCFA et comptes concernés]] [table 5 (objet) : [Ajustement/Reclassement : nature de l'ajustement et critère de validité SYSCOHADA Révisé]] [table 6 (objet) : [Regularisation comptable : écriture SYSCOHADA débit/crédit HT/TVA/TTC au 31.12.N]] [Regles : [Type 3 : 6 tables] [montants cohérents entre Observation, Ajustement et Regularisation comptable]]]",
+    "data": {
+      "Etape mission - Recos revision des comptes": [
+        {
+          "table 1": {
+            "Etape de mission": "Recommendations comptables",
+            "Norme": "Norme ISA",
+            "Méthode": "Méthode de la regulaeisations des comptes par les assertions",
+            "Reference": "Recos revision-001"
+          }
+        },
+        {
+          "table 2": {
+            "Intitule": "Dépenses de caisse non appuyées par des pièces justificatives probantes"
+          }
+        },
+        {
+          "table 3": {
+            "Description": "Nous avons mis en œuvre une procédure de rapprochement des pièces justificatives de caisse (référence feuille de travail : AA040), consistant à rapprocher exhaustivement chaque écriture enregistrée au journal de caisse avec sa pièce justificative correspondante (facture fournisseur, reçu signé, bon de caisse visé par un responsable habilité) pour l'ensemble des décaissements comptabilisés en charges fournisseurs au cours de l'exercice clos le 31.12.N.\n\nCette procédure vise à s'assurer que chaque décaissement enregistré au crédit du compte 571 000 — Caisse est adossé à une pièce justificative probante, permettant d'établir la réalité, la nature et le bien-fondé de la charge correspondante, conformément aux exigences du SYSCOHADA Révisé et aux principes de régularité et de sincérité des états financiers."
+          }
+        },
+        {
+          "table 4": {
+            "Observation": "Le rapprochement effectué entre les décaissements enregistrés au crédit du compte 571 000 — Caisse et les pièces justificatives collectées auprès de l'entité fait ressortir un écart de 600 000 FCFA au 31.12.N.\nEn effet, des décaissements d'un montant cumulé de 600 000 FCFA, comptabilisés en charges fournisseurs au débit des comptes 601 XXX, ne sont appuyés d'aucune pièce justificative probante."
+          }
+        },
+        {
+          "table 5": {
+            "Ajustement/Reclassement": "- Nous proposons un ajustement pour sur-évaluation de charges d'un montant de 600 000 FCFA, correspondant à l'extourne des décaissements enregistrés en charges fournisseurs sans pièces justificatives probantes.\nConformément au SYSCOHADA Révisé, une charge ne peut être reconnue dans les états financiers que si elle satisfait simultanément aux critères suivants. En l'absence de pièces justificatives, les charges concernées ne satisfont pas au critère de validité et ne peuvent être maintenues dans les états financiers."
+          }
+        },
+        {
+          "table 6": {
+            "Regularisation comptable": "Nous proposons le débit du compte 571 000 — Caisse pour un montant de 600 000 FCFA TTC, par le crédit du compte 601 XXX — Charges fournisseurs pour le montant HT correspondant, et le crédit du compte 445 660 — TVA récupérable pour le montant de TVA afférent, au 31.12.N."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Programme] : [table 1 (objet) : [Etape de mission : Programme de travail] [Norme : Norme 13.6 Programme de travail] [Méthode : Méthode des contrôles clés par les risques] [Cycle : Trésorerie] [Processus audité : Sécurité de la trésorerie caisse] [Reference : Programme-001] [Modélisation design : architecture à 3 niveaux max (4 blocs)] [Echelle de criticite : Probabilité (1 à 3) x Impact (1 à 4)]] [table 2 (liste de 10 objets) : [no : entier 1 à 10] [Sous-processus : texte] [Tâche clé : texte] [Risque : texte] [Assertion : Exhaustivité, Validité, Évaluation, Présentation, Comptabilisation ou Séparation des exercices] [Criticité brute : niveau et score] [Objectif de contrôle : texte] [Point de contrôle : texte] [Contrôle audit : étapes numérotées] [Nature du test : texte] [Échantillon : texte] [Document : texte] [X-Ref : texte] [Propriétaire du contrôle : texte] [Périodicité : texte] [Priorité : Critique (P1), Élevée (P2) ou Modérée (P3)] [Conclusion : À conclure]] [[Modélisation design] : [Design 1 - Cadrage : [Niveau 1] [Niveau 2] [Colonnes couvertes]] [Design 2 - Logique de contrôle : [Niveau 1] [Niveau 2] [Niveau 3] [Colonnes couvertes]] [Design 3 - Exécution du test : [Niveau 1] [Niveau 2] [Niveau 3] [Colonnes couvertes]] [Design 4 - Planification et responsabilité : [Niveau 1] [Niveau 2] [Niveau 3] [Colonnes couvertes]]] [Regles : [Type 4 : table 1 + table 2 + Modélisation design] [toutes les colonnes de table 2 couvertes par Colonnes couvertes]]]",
+    "data": {
+      "Etape mission - Programme": [
+        {
+          "table 1": {
+            "Etape de mission": "Programme de travail",
+            "Norme": "Norme 13.6 Programme de travail",
+            "Méthode": "Méthode des contrôles clés par les risques",
+            "Cycle": "Trésorerie",
+            "Processus audité": "Sécurité de la trésorerie caisse",
+            "Reference": "Programme-001",
+            "Modélisation design": "[Mode auto] [Mode librairie] - Architecture à 3 niveaux max (4 blocs) : 1. Cadrage (2 niveaux) ; 2. Logique de contrôle (Risque et assertion ; Contrôle clé) ; 3. Exécution du test (Procédure ; Preuves) ; 4. Planification et responsabilité (Responsabilité ; Planification)",
+            "Echelle de criticite": "Probabilité (1: Faible, 2: Moyenne, 3: Forte) x Impact (1: Mineur, 2: Modéré, 3: Majeur, 4: Critique) | Critique : 12 | Élevée : 8 à 9 | Modérée : 3 à 6 | Faible : 1 à 2"
+          }
+        },
+        {
+          "table 2": [
+            {
+              "no": 1,
+              "Sous-processus": "Alimentation et remises en banque",
+              "Tâche clé": "Gérer l'alimentation de la caisse",
+              "Risque": "Rupture de l'exhaustivité des recettes et perte de la piste d'audit par ponction directe sur les encaissements.",
+              "Assertion": "Exhaustivité",
+              "Criticité brute": "Modérée (6)",
+              "Objectif de contrôle": "S'assurer que tout approvisionnement de caisse transite par un moyen bancaire tracé (compte 581) sans compensation sur recettes.",
+              "Point de contrôle": "Alimentation exclusive par chèque ou virement bancaire et interdiction absolue de prélèvement sur les recettes en espèces.",
+              "Contrôle audit": "1. Analyser les mouvements d'alimentation sur l'exercice. 2. Rapprocher chaque entrée avec un chèque ou virement bancaire via le compte 581. 3. Vérifier l'absence de ponction sur les recettes.",
+              "Nature du test": "Rapprochement",
+              "Échantillon": "100% des alimentations (N)",
+              "Document": "Demande d'alimentation, Journal de caisse, Relevé bancaire",
+              "X-Ref": "[PT-CAIS-01]",
+              "Propriétaire du contrôle": "Trésorier / Caissier principal",
+              "Périodicité": "À chaque approvisionnement",
+              "Priorité": "Modérée (P3)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 2,
+              "Sous-processus": "Alimentation et remises en banque",
+              "Tâche clé": "Effectuer les remises en banque",
+              "Risque": "Perte ou agression lors du convoyage de fonds, retard de disponibilité et rejet de chèques impayés hors délais.",
+              "Assertion": "Exhaustivité",
+              "Criticité brute": "Critique (12)",
+              "Objectif de contrôle": "Garantir la remise rapide et intégrale en banque (J+1) des espèces excédentaires et des chèques reçus.",
+              "Point de contrôle": "Respect du délai de remise en banque (J+1), endossement restrictif des chèques et conformité des bordereaux visés.",
+              "Contrôle audit": "1. Suivre les recettes sélectionnées de leur encaissement à leur crédit bancaire. 2. Calculer les délais de remise. 3. Rapprocher les bordereaux de remise avec les souches et relevés bancaires.",
+              "Nature du test": "Rapprochement et recalcul",
+              "Échantillon": "25 bordereaux de remise",
+              "Document": "Bordereaux de remise en banque, Relevés bancaires",
+              "X-Ref": "[PT-CAIS-02]",
+              "Propriétaire du contrôle": "Caissier / Trésorier",
+              "Périodicité": "Quotidienne (J+1)",
+              "Priorité": "Critique (P1)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 3,
+              "Sous-processus": "Justification et régularité des décaissements",
+              "Tâche clé": "Justifier les dépenses de caisse",
+              "Risque": "Paiement de dépenses non autorisées, fictives ou sans pièce probante et risque de redressement fiscal (rejet de charges).",
+              "Assertion": "Validité",
+              "Criticité brute": "Élevée (9)",
+              "Objectif de contrôle": "S'assurer que chaque décaissement correspond à une charge réelle, autorisée, plafonnée et appuyée d'une pièce originale conforme.",
+              "Point de contrôle": "Présence d'une pièce justificative originale (facture normalisée/reçu), d'un bon de caisse visé avant paiement et du cachet 'PAYÉ'.",
+              "Contrôle audit": "1. Examiner la conformité fiscale des pièces sélectionnées. 2. Vérifier le respect du plafond unitaire de paiement en espèces. 3. Contrôler l'autorisation préalable d'un responsable habilité.",
+              "Nature du test": "Examen documentaire",
+              "Échantillon": "40 décaissements (N)",
+              "Document": "Pièces justificatives, Bons de caisse, Brouillard de caisse",
+              "X-Ref": "[PT-CAIS-03]",
+              "Propriétaire du contrôle": "Ordonnateur / Caissier principal",
+              "Périodicité": "À chaque décaissement",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 4,
+              "Sous-processus": "Justification et régularité des décaissements",
+              "Tâche clé": "Apurer les bons de caisse provisoires et avances",
+              "Risque": "Maintien d'avances fictives déguisées en encaisse et dissimulation de manquants de caisse via des bons non régularisés.",
+              "Assertion": "Évaluation",
+              "Criticité brute": "Élevée (9)",
+              "Objectif de contrôle": "Garantir que les bons provisoires sont autorisés, suivis par antériorité et apurés dans le délai maximal fixé (48h).",
+              "Point de contrôle": "Suivi hebdomadaire des bons provisoires en suspens, plafonnement des montants et régularisation obligatoire sous 48 heures.",
+              "Contrôle audit": "1. Recenser les bons provisoires ouverts en cours d'année et à la clôture. 2. Calculer leur ancienneté. 3. Vérifier les justificatifs d'apurement ou l'imputation en retenue.",
+              "Nature du test": "Analyse d'antériorité",
+              "Échantillon": "100% des bons provisoires",
+              "Document": "Registre des bons provisoires, Factures d'apurement",
+              "X-Ref": "[PT-CAIS-04]",
+              "Propriétaire du contrôle": "Chef Comptable / Caissier",
+              "Périodicité": "Hebdomadaire",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 5,
+              "Sous-processus": "Arrêté quotidien et surveillance de l'encaisse",
+              "Tâche clé": "Effectuer l'arrêté de caisse quotidien",
+              "Risque": "Détournement d'espèces, erreur de comptage non détectée et dissimulation d'écarts par cavalerie.",
+              "Assertion": "Évaluation",
+              "Criticité brute": "Élevée (9)",
+              "Objectif de contrôle": "S'assurer de la concordance journalière entre la billetterie physique comptée et le solde théorique du brouillard de caisse.",
+              "Point de contrôle": "Comptage contradictoire quotidien en fin de journée, formalisation du PV de billetterie et double signature caissier/superviseur.",
+              "Contrôle audit": "1. Vérifier la double signature contradictoire sur les PV sélectionnés. 2. Recalculer la billetterie par coupure. 3. Rapprocher l'arrêté du brouillard et du compte 571.",
+              "Nature du test": "Recalcul et rapprochement",
+              "Échantillon": "30 PV d'arrêtés quotidiens",
+              "Document": "PV d'arrêté quotidien, Billetterie, Brouillard de caisse",
+              "X-Ref": "[PT-CAIS-05]",
+              "Propriétaire du contrôle": "Caissier / Superviseur de caisse",
+              "Périodicité": "Quotidienne",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 6,
+              "Sous-processus": "Arrêté quotidien et surveillance de l'encaisse",
+              "Tâche clé": "Surveiller le niveau de l'encaisse",
+              "Risque": "Vol ou perte aggravée en cas de sinistre physique et coût d'opportunité lié aux fonds oisifs non placés.",
+              "Assertion": "Présentation",
+              "Criticité brute": "Élevée (8)",
+              "Objectif de contrôle": "Garantir le respect strict du plafond maximal d'encaisse autorisé par site et la couverture assurantielle des liquidités.",
+              "Point de contrôle": "Respect du plafond d'encaisse en fin de journée et déclenchement immédiat d'une remise en banque en cas de dépassement.",
+              "Contrôle audit": "1. Obtenir la note fixant les plafonds et la police d'assurance. 2. Analyser les soldes de clôture journaliers sur la période cible. 3. Vérifier la justification et l'évacuation rapide des dépassements.",
+              "Nature du test": "Analyse de données",
+              "Échantillon": "Soldes quotidiens sur 2 mois",
+              "Document": "Procédure de trésorerie, Journal de caisse, Police d'assurance",
+              "X-Ref": "[PT-CAIS-06]",
+              "Propriétaire du contrôle": "Trésorier / RAF",
+              "Périodicité": "Quotidienne",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 7,
+              "Sous-processus": "Sécurité physique et contrôle des accès",
+              "Tâche clé": "Assurer la sécurité physique des fonds",
+              "Risque": "Vol interne par absence de séparation des accès ou intrusion externe facilitée par un défaut de sécurisation du coffre.",
+              "Assertion": "Validité",
+              "Criticité brute": "Élevée (8)",
+              "Objectif de contrôle": "S'assurer de la robustesse des dispositifs physiques de conservation des fonds et de la restriction des accès au coffre-fort.",
+              "Point de contrôle": "Conservation des fonds dans un coffre blindé scellé à double accès disjonctif (clé + code) et vidéosurveillance active du local.",
+              "Contrôle audit": "1. Effectuer une inspection physique des guichets, coffres et caméras. 2. Vérifier la séparation entre détenteur de la clé et détenteur du code. 3. Contrôler la mise à jour de la liste des habilités.",
+              "Nature du test": "Observation physique",
+              "Échantillon": "100% des coffres et guichets",
+              "Document": "Procédure de sécurité, Registre d'accès, Liste des habilités",
+              "X-Ref": "[PT-CAIS-07]",
+              "Propriétaire du contrôle": "Responsable Sécurité / Chef de caisse",
+              "Périodicité": "Permanente",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 8,
+              "Sous-processus": "Sécurité physique et contrôle des accès",
+              "Tâche clé": "Gérer les accès et la séparation des tâches",
+              "Risque": "Manipulation ou falsification des écritures comptables par le caissier pour dissimuler un détournement d'espèces.",
+              "Assertion": "Comptabilisation",
+              "Criticité brute": "Élevée (8)",
+              "Objectif de contrôle": "Garantir une séparation stricte entre la détention physique des liquidités, l'autorisation de dépense et la comptabilisation au Grand-Livre.",
+              "Point de contrôle": "Incompatibilité paramétrée dans le progiciel interdisant au caissier de valider ou modifier les écritures comptables générales.",
+              "Contrôle audit": "1. Extraire la matrice des droits utilisateurs de l'ERP. 2. Vérifier l'absence de cumul entre profil Caissier et profil Comptable. 3. Tester l'impossibilité d'enregistrer un solde de caisse créditeur.",
+              "Nature du test": "Revue des habilitations SI",
+              "Échantillon": "100% des profils ERP caisse",
+              "Document": "Matrice des habilitations ERP, Fiches de poste",
+              "X-Ref": "[PT-CAIS-08]",
+              "Propriétaire du contrôle": "Chef Comptable / Responsable SI",
+              "Périodicité": "Semestrielle",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 9,
+              "Sous-processus": "Supervision, contrôles inopinés et comptabilisation",
+              "Tâche clé": "Réaliser des contrôles inopinés",
+              "Risque": "Dissimulation durable de fraudes ou d'écarts de caisse sur plusieurs mois par défaut de contrôle dissuasif indépendant.",
+              "Assertion": "Exhaustivité",
+              "Criticité brute": "Élevée (9)",
+              "Objectif de contrôle": "Vérifier l'effectivité, la fréquence et l'indépendance des inventaires physiques inopinés ainsi que le suivi des écarts constatés.",
+              "Point de contrôle": "Existence de procès-verbaux d'inventaires inopinés trimestriels réalisés par un contrôleur indépendant et visés par le DAF.",
+              "Contrôle audit": "1. Collecter les PV d'inventaires inopinés de la période. 2. Vérifier le caractère inopiné et la périodicité par site. 3. Recalculer les écarts relevés et vérifier leur régularisation effective.",
+              "Nature du test": "Examen documentaire",
+              "Échantillon": "100% des PV inopinés (12 mois)",
+              "Document": "PV d'inventaire de caisse inopiné, Note de suivi des écarts",
+              "X-Ref": "[PT-CAIS-09]",
+              "Propriétaire du contrôle": "Contrôleur Interne / DAF",
+              "Périodicité": "Trimestrielle (inopinée)",
+              "Priorité": "Élevée (P2)",
+              "Conclusion": "À conclure"
+            },
+            {
+              "no": 10,
+              "Sous-processus": "Supervision, contrôles inopinés et comptabilisation",
+              "Tâche clé": "Comptabiliser et archiver les opérations de caisse (compte 571)",
+              "Risque": "Anomalie de rattachement à l'exercice, solde de caisse comptable erroné à la clôture et perte de la piste d'audit documentaire.",
+              "Assertion": "Séparation des exercices",
+              "Criticité brute": "Modérée (6)",
+              "Objectif de contrôle": "Assurer la comptabilisation exacte et dans la bonne période de tous les mouvements et écarts de caisse au compte SYSCOHADA 571.",
+              "Point de contrôle": "Rapprochement mensuel entre le solde de la Balance Générale (compte 571) et le PV d'inventaire physique de clôture avec archivage indexé.",
+              "Contrôle audit": "1. Rapprocher le solde du compte 571 au 31/12/N avec le PV d'inventaire de clôture. 2. Vérifier le cut-off des dernières opérations de N et premières de N+1. 3. Contrôler l'archivage séquentiel des liasses.",
+              "Nature du test": "Rapprochement et cut-off",
+              "Échantillon": "Clôture 31/12/N + 15 jours N/N+1",
+              "Document": "Balance Générale (571), Grand-Livre, PV d'inventaire au 31/12/N",
+              "X-Ref": "[PT-CAIS-10]",
+              "Propriétaire du contrôle": "Chef Comptable",
+              "Périodicité": "Mensuelle et clôture annuelle",
+              "Priorité": "Modérée (P3)",
+              "Conclusion": "À conclure"
+            }
+          ]
+        },
+        {
+          "[Modélisation design]": {
+            "Design 1 - Cadrage": {
+              "[Niveau 1]": "Cadrage",
+              "[Niveau 2]": [
+                "Sous-processus",
+                "Tâche clé"
+              ],
+              "Colonnes couvertes": [
+                "Sous-processus",
+                "Tâche clé"
+              ]
+            },
+            "Design 2 - Logique de contrôle": {
+              "[Niveau 1]": "Logique de contrôle",
+              "[Niveau 2]": [
+                "Risque et assertion",
+                "Contrôle clé"
+              ],
+              "[Niveau 3]": {
+                "Risque et assertion": [
+                  "Risque",
+                  "Assertion",
+                  "Criticité brute"
+                ],
+                "Contrôle clé": [
+                  "Objectif de contrôle",
+                  "Point de contrôle"
+                ]
+              },
+              "Colonnes couvertes": [
+                "Risque",
+                "Assertion",
+                "Criticité brute",
+                "Objectif de contrôle",
+                "Point de contrôle"
+              ]
+            },
+            "Design 3 - Exécution du test": {
+              "[Niveau 1]": "Exécution du test",
+              "[Niveau 2]": [
+                "Procédure",
+                "Preuves"
+              ],
+              "[Niveau 3]": {
+                "Procédure": [
+                  "Contrôle audit",
+                  "Nature du test",
+                  "Échantillon"
+                ],
+                "Preuves": [
+                  "Document",
+                  "X-Ref"
+                ]
+              },
+              "Colonnes couvertes": [
+                "Contrôle audit",
+                "Nature du test",
+                "Échantillon",
+                "Document",
+                "X-Ref"
+              ]
+            },
+            "Design 4 - Planification et responsabilité": {
+              "[Niveau 1]": "Planification et responsabilité",
+              "[Niveau 2]": [
+                "Responsabilité",
+                "Planification"
+              ],
+              "[Niveau 3]": {
+                "Responsabilité": [
+                  "Propriétaire du contrôle",
+                  "Périodicité"
+                ],
+                "Planification": [
+                  "Priorité",
+                  "Conclusion"
+                ]
+              },
+              "Colonnes couvertes": [
+                "Propriétaire du contrôle",
+                "Périodicité",
+                "Priorité",
+                "Conclusion"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Lettre de mission] : [Page 1 : [[Page] : entier = 1] [metadonnees_document : [institution : texte] [direction_emettrice : texte] [reference : texte] [lieu_et_date : texte] [secteur_activite : texte] [cadre_normatif : liste de textes] [nature_document : texte]] [[Table entete] : liste de 1 objet : [Destinataire : Touré Salif, Directeur des Engagements] [Copie : Directeur Général ; Zadi Henri, Président du Comité d'Audit] [Objet : Audit du cycle Crédit PME et apparentés]] [formule_appel : texte] [corps_lettre : [paragraphe_1_evenement_declencheur_et_mandat : texte] [paragraphe_2_periode_et_objectifs : texte] [paragraphe_3_perimetre_et_aspects_evalues : texte] [paragraphe_4_equipe_audit_et_supervision : texte] [paragraphe_5_role_direction_auditee_et_partenariat : texte] [paragraphe_6_livrables_et_destinataires : texte] [paragraphe_7_reunion_ouverture_et_formule_politique : texte]] [signataire : [nom : texte] [titre : Directeur de l'Audit Interne] [institution : texte] [mentions_ordre : texte]] [directives_style_mises_en_oeuvre : [format_page : A4 Portrait] [police : Calibri 11 pt justifié] [style_en_tete : texte] [absence_numerotation : texte] [couleur_principale : #7B1E3A]]] [Regles : [Type 5 : document 1 page maximum] [ton formel conforme IFACI 81-82] [aucun programme de travail détaillé]]]",
+    "data": {
+      "Etape mission - Lettre de mission": {
+        "Page 1": {
+          "[Page]": 1,
+          "metadonnees_document": {
+            "institution": "AFRICA FINANCIAL BANK (AFB)",
+            "direction_emettrice": "Direction de l'Audit Interne",
+            "reference": "AFB/DAI/LM-2026/042",
+            "lieu_et_date": "Abidjan, le 15 Septembre 2026",
+            "secteur_activite": "Secteur Bancaire - UMOA / Côte d'Ivoire",
+            "cadre_normatif": [
+              "Norme IIA / CRIPP 13.1 - Communication relative à la mission",
+              "Norme IIA / CRIPP 13.3 - Objectifs et périmètre de la mission",
+              "Norme IIA / CRIPP 13.5 - Ressources de la mission",
+              "Norme IIA / CRIPP 15.1 - Communication des résultats définitifs de la mission",
+              "Référentiel IFACI - Fiche Document n° 81-82 : Ordre et Lettre de mission",
+              "Circulaire n° 005-2017/CB/C de la Commission Bancaire de l'UMOA (Articles 25, 40 et 47)",
+              "Dispositif prudentiel de l'UMOA relatif aux grands risques et concours aux apparentés"
+            ],
+            "nature_document": "Lettre de mission (Ordre de mission d'audit interne)"
+          },
+          "[Table entete]": [
+            {
+              "Destinataire": "Monsieur Touré Salif, Directeur des Engagements",
+              "Copie": "Monsieur le Directeur Général ; Monsieur Zadi Henri, Président du Comité d'Audit",
+              "Objet": "Mission d'audit du cycle Crédit : Octroi, garantie et suivi des crédits PME et des concours aux apparentés"
+            }
+          ],
+          "formule_appel": "Monsieur le Directeur,",
+          "corps_lettre": {
+            "paragraphe_1_evenement_declencheur_et_mandat": "Conformément au Plan Annuel d'Audit Interne pour l'exercice 2026 dûment approuvé par le Directeur Général et validé par le Comité d'Audit lors de sa séance du 18 décembre 2025, et en application des dispositions de l'Article 25 de la Circulaire n° 005-2017/CB/C relative au dispositif de contrôle interne des établissements de crédit, la Direction de l'Audit Interne engage ce jour une mission d'audit thématique portant sur le cycle Crédit de notre institution. Cette mission répond au besoin d'évaluation périodique indépendante de la robustesse du dispositif de maîtrise des risques sur le portefeuille PME et s'inscrit dans le cadre du mandat permanent d'assurance conféré à notre direction par la Charte d'audit interne de l'Africa Financial Bank.",
+            "paragraphe_2_periode_et_objectifs": "Les travaux se dérouleront sur une durée prévisionnelle de dix (10) semaines, s'étendant du lundi 12 octobre 2026 au vendredi 18 décembre 2026, incluant les phases de préparation, d'investigations sur pièces et sur place, ainsi que la phase de restitution contradictoire. La mission a pour objectif général de donner au management et aux organes de gouvernance une assurance raisonnable quant à la régularité, l'efficacité opérationnelle et la conformité prudentielle de la chaîne de traitement des concours. De façon spécifique, il s'agira : (i) d'évaluer la qualité de l'instruction et de l'analyse financière des dossiers de crédit PME, (ii) de contrôler la conformité des délégations et des mécanismes d'approbation collégiale, (iii) de s'assurer de la validité juridique, du caractère opposable et de l'exhaustivité des garanties inscrites, et (iv) de vérifier l'adéquation de la classification des créances et du calcul des dépréciations d'actifs selon les normes comptables et prudentielles en vigueur.",
+            "paragraphe_3_perimetre_et_aspects_evalues": "Le périmètre de la mission couvre l'ensemble des crédits décaissés au profit des Petites et Moyennes Entreprises (PME) ainsi que la totalité des concours octroyés aux personnes physiques et morales apparentées au cours des exercices 2025 et 2026. Une attention particulière sera portée aux dossiers présentant un engagement unitaire ou consolidé supérieur à cent millions (100 000 000) FCFA. Nos investigations porteront sur le strict respect des limites prudentielles de l'UMOA, notamment le plafonnement des grands risques à 20 % des fonds propres effectifs par signature ou groupe lié, et la limite impérative de 5 % pour les engagements directs et indirects consentis aux personnes apparentées. Nous examinerons rigoureusement la mise en œuvre des Articles 25, 40 et 47 de la Circulaire n° 005-2017/CB/C, en veillant tout particulièrement à la stricte séparation des fonctions commerciales et d'analyse des risques, à l'existence de l'autorisation préalable obligatoire du Conseil d'Administration pour les concours aux apparentés, ainsi qu'au suivi de l'effectivité des inscriptions d'hypothèques, gages et nantissements avant tout déblocage de fonds. Il est précisé que le programme de travail détaillé sera décliné de la présente lettre à l'issue de l'évaluation préliminaire des risques.",
+            "paragraphe_4_equipe_audit_et_supervision": "L'équipe d'audit dédiée à cette mission est composée de Monsieur Yao Kouassi, Chef de mission audit des risques de crédit bancaire, assisté de Madame Aminata Cissé, Auditeur Senior Engagements, et de Monsieur Mamadou Bakayoko, Auditeur Opérationnel. Les intervenants désignés possèdent l'expertise technique requise et n'ont fait l'objet d'aucune affectation opérationnelle antérieure au sein de votre direction au cours des trois dernières années, garantissant ainsi une parfaite indépendance et objectivité de jugement selon la Norme CRIPP 1100. La conduite globale et la supervision technique continue de la mission relèvent de la responsabilité directe de Monsieur N'Guessan Aristide, Directeur de l'Audit Interne.",
+            "paragraphe_5_role_direction_auditee_et_partenariat": "L'audit interne fonde sa démarche sur les principes de transparence, de professionnalisme et de partenariat constructif avec les équipes opérationnelles. À cet effet, l'accès permanent aux dossiers physiques et électroniques de crédit, aux procès-verbaux des comités de crédit (siège et agences), aux registres de conservation des garanties ainsi qu'aux profils de consultation du Core Banking sera sollicité auprès de vos collaborateurs. Les constats identifiés feront l'objet d'un échange contradictoire systématique et immédiat par le biais de Fiches de Révélation et d'Analyse de Problème (FRAP). Cette démarche collaborative permettra d'en valider les causes profondes et d'élaborer conjointement des recommandations réalistes, pertinentes et génératrices de valeur pour la sécurisation de nos encours.",
+            "paragraphe_6_livrables_et_destinataires": "À l'issue des investigations, un projet de rapport d'audit détaillé, assorti des FRAP documentées et du projet de plan d'actions correctives, vous sera formellement transmis pour recueil de vos réponses managériales et désignation des responsables de mise en œuvre. Après intégration de vos observations lors de la réunion de clôture, le rapport définitif sera diffusé à la Direction des Engagements. Une synthèse exécutive mettant en exergue le niveau de maîtrise des risques de crédit et les constats à caractère critique sera simultanément communiquée à Monsieur le Directeur Général ainsi qu'à Monsieur le Président du Comité d'Audit, conformément à la Norme CRIPP 15.1.",
+            "paragraphe_7_reunion_ouverture_et_formule_politique": "Afin de fixer les modalités pratiques d'intervention, d'arrêter le calendrier des entretiens et de convenir des points focaux de votre direction, je vous propose de tenir notre réunion d'ouverture le lundi 12 octobre 2026 à 09h30 dans la salle de conférence de la Direction des Engagements.\n\nComptant sur votre franche collaboration et celle de l'ensemble de vos équipes pour le bon accomplissement de cette mission stratégique pour notre établissement,\n\nJe vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée."
+          },
+          "signataire": {
+            "nom": "N'Guessan Aristide",
+            "titre": "Directeur de l'Audit Interne",
+            "institution": "Africa Financial Bank",
+            "mentions_ordre": "Expert-Comptable Diplômé | Certifié CIA - IFACI"
+          },
+          "directives_style_mises_en_oeuvre": {
+            "format_page": "A4 Portrait (1 page maximum)",
+            "police": "Calibri 11 pt, texte justifié, interligne simple aéré",
+            "style_en_tete": "Bloc Destinataire / Copie / Objet avec libellés soulignés et filet bordeaux #7B1E3A",
+            "absence_numerotation": "Aucune numérotation de chapitres ni de sections conformément au format lettre administrative",
+            "couleur_principale": "#7B1E3A"
+          }
+        }
+      }
+    }
+  },
+  {
+    "[Json schema]": "[Racine : [Etape mission - Modele Excel] : [Onglet 1 : [[Onglet] : entier = 1] [[Nom de l'onglet] : Couverture] [[Table Couverture] : [charte_couleur : [couleur_principale] [couleur_secondaire] [couleur_accentuation] [couleur_fond] [couleur_texte] [couleur_confidentialite] [couleurs_niveau_risque]] [metadonnees_dossier : [institution : texte] [siege_social : texte] [registre_commerce : texte] [cycle_audit : texte] [processus : texte] [nature_document : texte] [progiciel_comptable : texte] [referentiel_audit : texte] [exercice_audite : AAAA] [statut_revue : texte]]]] [Onglet 2 : [[Onglet] : entier = 2] [[Nom de l'onglet] : Cadrage et Seance] [[Table entete] : liste de 1 objet] [[Table presentation] : liste de 4 objets] [[Table objectifs] : liste de 1 objet] [[Table seance] : liste de 3 objets] [[Table Travaux à effectuer] : liste de 5 objets]] [Onglet 3 : [[Onglet] : entier = 3] [[Nom de l'onglet] : Feuille revision 1 - Caisses] [[Feuille revision] : structure Type 2 tables 0 à 8 avec 10 lignes en table 5 et CTR 1 à CTR 5]] [Onglet 4 : [[Onglet] : entier = 4] [[Nom de l'onglet] : Feuille revision 2 - Banques] [[Feuille revision] : structure Type 2 tables 0 à 8 avec 8 lignes en table 5 et CTR 1 à CTR 5]] [Onglet 5 : [[Onglet] : entier = 5] [[Nom de l'onglet] : FRAP - Constats] [[Frap] : structure Type 3 tables 1 à 6]] [Regles : [Type 6 : classeur multi-onglets] [charte couleur #17365D / #4472C4 / #C5A253] [cohérence des montants et écritures SYSCOHADA entre Onglet 3, Onglet 4 et Onglet 5]]]",
+    "data": {
+      "Etape mission - Modele Excel": {
+        "Onglet 1": {
+          "[Onglet]": 1,
+          "[Nom de l'onglet]": "Couverture",
+          "[Table Couverture]": {
+            "charte_couleur": {
+              "couleur_principale": {
+                "nom": "Bleu institutionnel",
+                "code_hex": "#17365D",
+                "utilisation": "Titres principaux, onglets majeurs et identité visuelle"
+              },
+              "couleur_secondaire": {
+                "nom": "Bleu professionnel",
+                "code_hex": "#4472C4",
+                "utilisation": "Sous-titres, rubriques et en-têtes des tableaux de test"
+              },
+              "couleur_accentuation": {
+                "nom": "Or",
+                "code_hex": "#C5A253",
+                "utilisation": "Séparateurs de niveaux, totaux et éléments de mise en évidence"
+              },
+              "couleur_fond": {
+                "nom": "Blanc",
+                "code_hex": "#FFFFFF",
+                "utilisation": "Fond des classeurs et zones de saisie des données"
+              },
+              "couleur_texte": {
+                "nom": "Noir",
+                "code_hex": "#222222",
+                "utilisation": "Données numériques et libellés courants"
+              },
+              "couleur_confidentialite": {
+                "nom": "Rouge foncé",
+                "code_hex": "#C00000",
+                "utilisation": "Mentions réglementaires et alertes d'audit"
+              },
+              "couleurs_niveau_risque": {
+                "critique": "#C00000",
+                "majeur": "#ED7D31",
+                "modere": "#FFC000",
+                "faible": "#70AD47"
+              }
+            },
+            "metadonnees_dossier": {
+              "institution": "AFRIKA TRADING & DISTRIBUTION SA (ATD SA)",
+              "siege_social": "Boulevard Valéry Giscard d'Estaing, Abidjan, Côte d'Ivoire",
+              "registre_commerce": "CI-ABJ-1996-B-142857 | N° CC: 9608412 A",
+              "cycle_audit": "Trésorerie et Opérations Financières",
+              "processus": "Sécurité de la trésorerie caisse et des flux bancaires",
+              "nature_document": "Dossier de Travail Numérique — Feuilles de Test et FRAP",
+              "progiciel_comptable": "Sage 100 Trésorerie / Sage 100 Comptabilité Cloud",
+              "referentiel_audit": "CRIPP (Normes IIA 2024), SYSCOHADA Révisé, Instructions BCEAO",
+              "exercice_audite": "2026",
+              "statut_revue": "Dossier finalisé et visé par le Chef de Mission"
+            }
+          }
+        },
+        "Onglet 2": {
+          "[Onglet]": 2,
+          "[Nom de l'onglet]": "Cadrage et Seance",
+          "[Table entete]": [
+            {
+              "Client": "AFRIKA TRADING & DISTRIBUTION SA",
+              "Exercice": "2026",
+              "Preparer": "Marcel N'GUESSAN / Auditeur Senior Trésorerie",
+              "Reviewer": "Dr. Christian ASSI, Expert-Comptable Diplômé / Directeur de l'Audit Interne"
+            }
+          ],
+          "[Table presentation]": [
+            {
+              "no": "1",
+              "Rubrique": "Étape de mission",
+              "description": "Phase de Réalisation — Exécution des tests d'audit sur la sécurité des caisses et des comptes financiers"
+            },
+            {
+              "no": "2",
+              "Rubrique": "Processus audité",
+              "description": "Sécurité de la trésorerie caisse, habilitations, plafonds d'encaisse et réconciliations bancaires"
+            },
+            {
+              "no": "3",
+              "Rubrique": "Référence du dossier",
+              "description": "WP-TRESO-2026-T01 (Classeur permanent des contrôles de trésorerie)"
+            },
+            {
+              "no": "4",
+              "Rubrique": "Normes de référence",
+              "description": "CRIPP Normes 13.2, 13.6, 14.2, 14.3 ; Règlement Droit Comptable SYSCOHADA (Art. 17, 19, 54) ; Circulaire N°04-2017/CB/C BCEAO"
+            }
+          ],
+          "[Table objectifs]": [
+            {
+              "OBJECTIFS": "S'assurer de l'existence physique et de l'intégrité des fonds en caisse, de la stricte étanchéité de la séparation des fonctions (ordonnateur/payeur/comptable), de la régularité des réapprovisionnements (compte 581) et de la justification exhaustive des états de rapprochement bancaire conformément aux règles de contrôle interne et à la doctrine comptable SYSCOHADA."
+            }
+          ],
+          "[Table seance]": [
+            {
+              "no": "1",
+              "Date": "14/10/2026",
+              "participant": "M. Doua PAUL",
+              "Fonction": "Directeur Administratif et Financier (DAF)",
+              "Duree": "1 H 45",
+              "Ordre du jour": "Revue du dispositif de contrôle interne des caisses, des délégations bancaires et des règles d'apurement des suspens"
+            },
+            {
+              "no": "2",
+              "Date": "14/10/2026",
+              "participant": "Dr. Christian ASSI",
+              "Fonction": "Directeur de l'Audit Interne (DAI)",
+              "Duree": "1 H 45",
+              "Ordre du jour": "Validation du programme de travail, cadrage des échantillons de test et définition des seuils de matérialité"
+            },
+            {
+              "no": "3",
+              "Date": "14/10/2026",
+              "participant": "Mme Clarisse BROU",
+              "Fonction": "Trésorière Principale Siège",
+              "Duree": "1 H 00",
+              "Ordre du jour": "Examen de la gestion des clés des coffres-forts, de la billetterie quotidienne et des remises en banque"
+            }
+          ],
+          "[Table Travaux à effectuer]": [
+            {
+              "no": "1",
+              "travaux a effectuer": "Sélectionner un échantillon représentatif de 10 procès-verbaux d'inventaire de caisse inopinés et périodiques sur le réseau de distribution."
+            },
+            {
+              "no": "2",
+              "travaux a effectuer": "Rapprocher les montants de la billetterie physique avec les soldes théoriques issus du progiciel Sage Trésorerie et du grand-livre 571."
+            },
+            {
+              "no": "3",
+              "travaux a effectuer": "Contrôler le respect des plafonds d'encaisse autorisés (2 000 000 FCFA au siège, 500 000 FCFA en agence) et le seuil fiscal de 100 000 FCFA."
+            },
+            {
+              "no": "4",
+              "travaux a effectuer": "Vérifier l'exhaustivité et la pertinence des états de rapprochement bancaire bimensuels et l'apurement des suspens de plus de 30 jours."
+            },
+            {
+              "no": "5",
+              "travaux a effectuer": "Documenter les écarts d'audit, identifier les assertions violées et formuler les écritures d'ajustement ou FRAP correspondantes."
+            }
+          ]
+        },
+        "Onglet 3": {
+          "[Onglet]": 3,
+          "[Nom de l'onglet]": "Feuille revision 1 - Caisses",
+          "[Feuille revision]": [
+            {
+              "table 0 - Signature worksheet": [
+                {
+                  "Client": "AFRIKA TRADING & DISTRIBUTION SA",
+                  "Exercice": "2026",
+                  "Preparer": "Marcel N'GUESSAN (Auditeur Senior)",
+                  "Reviewer": "Dr. Christian ASSI (Directeur Audit Interne)"
+                }
+              ]
+            },
+            {
+              "table 1": [
+                {
+                  "Etape de mission": "Programme de contrôle des comptes et du contrôle interne",
+                  "Test": "AA200",
+                  "Reference": "FC-TRESO-AA200 — Audit des existants physiques et inventaires de caisse",
+                  "Nature de test": "Rapprochement et Validation physique"
+                }
+              ]
+            },
+            {
+              "table 2": [
+                {
+                  "OBJECTIFS": "S'assurer de la réalité physique des fonds en caisse, de la régularité formelle des procès-verbaux de comptage contradictoire, de l'absence de compensation d'écarts et du respect rigoureux des plafonds d'encaisse et de paiement en espèces selon le SYSCOHADA Révisé."
+                }
+              ]
+            },
+            {
+              "table 3": [
+                {
+                  "no": "1",
+                  "travaux a effectuer": "Sélectionner 10 procès-verbaux d'inventaire de caisse inopinés et de clôture sur l'ensemble des sites (Siège, Usines, Dépôts régionaux)."
+                },
+                {
+                  "no": "2",
+                  "travaux a effectuer": "Pointer le solde physique de la feuille de comptage avec le solde théorique du brouillard informatique de caisse."
+                },
+                {
+                  "no": "3",
+                  "travaux a effectuer": "Recalculer l'écart arithmétique (Solde Physique − Solde Théorique) et contrôler la validité des pièces justificatives fournies."
+                },
+                {
+                  "no": "4",
+                  "travaux a effectuer": "Vérifier la double signature conjointe et obligatoire sur le PV (Caissier titulaire et Superviseur hiérarchique indépendant)."
+                },
+                {
+                  "no": "5",
+                  "travaux a effectuer": "Vérifier le respect du plafond réglementaire d'encaisse fixé à 2 000 000 FCFA pour le siège et 500 000 FCFA pour les agences."
+                }
+              ]
+            },
+            {
+              "table 4": [
+                {
+                  "Résultats des tests": "Sur un échantillon de 10 procès-verbaux d'inventaire de caisse représentant un solde théorique cumulé de 12 850 000 FCFA : \n\n(i) Huit (8) caisses sont parfaitement régulières et justifiées sans divergence documentaire. \n\n(ii) Validité : Ajustement pour sur-évaluation sur les transactions relatives au compte 571100-Caisse Siège pour un montant de 350 000 FCFA au 31.12.N ; un déficit physique injustifié sans bon provisoire a été dissimulé par cavalerie interne de reçus de caisse. \n\n(iii) Exhaustivité : Ajustement pour sous-évaluation sur les transactions relatives au compte 571203-Caisse Agence Bouaké pour un montant de 75 000 FCFA au 31.12.N ; une recette client perçue en espèces le matin n'avait fait l'objet d'aucune saisie au brouillard de caisse au moment du comptage inopiné. \n\n(iv) Formalisation : Non-conformité sur 2 caisses décentralisées (San-Pédro et Abengourou) où les inventaires physiques n'étaient signés que par le caissier seul, sans visa du chef d'agence. Une FRAP critique (FRAP-TRESO-001) a été émise."
+                }
+              ]
+            },
+            {
+              "table 5": [
+                {
+                  "N°": "1",
+                  "Date inventaire": "15/01/2026",
+                  "Réf. PV": "PV-INV-2026-001",
+                  "Caissier": "Kouamé ADOU (Caisse Centrale Siège)",
+                  "Solde Théorique (FCFA)": "1 850 000",
+                  "Solde Physique (FCFA)": "1 500 000",
+                  "Ecart": "-350 000",
+                  "Justification écart": "Manquant injustifié — Déficit de billetterie masqué par des bons provisoires périmés non autorisés",
+                  "Sig. conformes": "Non",
+                  "Assertion": "Validité",
+                  "CTR 1": "+",
+                  "CTR 2": "-",
+                  "CTR 3": "-",
+                  "CTR 4": "-",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-01]",
+                  "Description": "Déficit physique net de 350 000 FCFA sur le compte 571100. Présence d'avances sur salaire informelles dissimulées dans le coffre sans visa du DAF. Mise en débet immédiate.",
+                  "Conclusion": "Non-satisfaisant"
+                },
+                {
+                  "N°": "2",
+                  "Date inventaire": "28/02/2026",
+                  "Réf. PV": "PV-INV-2026-012",
+                  "Caissier": "Aminata DIALLO (Caisse Usine Vridi)",
+                  "Solde Théorique (FCFA)": "1 200 000",
+                  "Solde Physique (FCFA)": "1 200 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Concordance arithmétique et physique rigoureuse entre billets et système",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-02]",
+                  "Description": "Inventaire inopiné satisfaisant. La billetterie concorde au franc près avec le brouillard Sage Trésorerie. Double signature caissier et chef magasinier apposée.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "3",
+                  "Date inventaire": "14/03/2026",
+                  "Réf. PV": "PV-INV-2026-025",
+                  "Caissier": "Moussa OUATTARA (Caisse Dépôt Bouaké)",
+                  "Solde Théorique (FCFA)": "450 000",
+                  "Solde Physique (FCFA)": "525 000",
+                  "Ecart": "+75 000",
+                  "Justification écart": "Excédent physique — Encaissement client d'espèces non enregistré au brouillard de caisse",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "Exhaustivité",
+                  "CTR 1": "+",
+                  "CTR 2": "-",
+                  "CTR 3": "-",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-03]",
+                  "Description": "Excédent de 75 000 FCFA correspondant à un règlement du client ETS BAMBA omis de comptabilisation. Risque d'omission de recettes et de minoration du chiffre d'affaires.",
+                  "Conclusion": "Non-satisfaisant"
+                },
+                {
+                  "N°": "4",
+                  "Date inventaire": "10/04/2026",
+                  "Réf. PV": "PV-INV-2026-038",
+                  "Caissier": "Sophie TANO (Caisse Agence San-Pédro)",
+                  "Solde Théorique (FCFA)": "480 000",
+                  "Solde Physique (FCFA)": "480 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Comptage physique conforme au solde comptable théorique",
+                  "Sig. conformes": "Non",
+                  "Assertion": "Formalisation",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "-",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-04]",
+                  "Description": "Solde arithmétique exact mais manquement formel de contrôle interne : absence de signature du chef d'agence sur le PV. Contrôle unilatéral sans superviseur.",
+                  "Conclusion": "Non-satisfaisant"
+                },
+                {
+                  "N°": "5",
+                  "Date inventaire": "22/05/2026",
+                  "Réf. PV": "PV-INV-2026-047",
+                  "Caissier": "Yao KONAN (Caisse Dépôt Yamoussoukro)",
+                  "Solde Théorique (FCFA)": "350 000",
+                  "Solde Physique (FCFA)": "350 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Billetterie conforme au journal de caisse",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-05]",
+                  "Description": "Arrêté inopiné conforme. Séparation des fonctions respectée, plafond d'encaisse respecté et pièces justificatives classées avec cachet d'annulation.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "6",
+                  "Date inventaire": "18/06/2026",
+                  "Réf. PV": "PV-INV-2026-059",
+                  "Caissier": "Ibrahim BAMBA (Caisse Usine San-Pédro)",
+                  "Solde Théorique (FCFA)": "1 950 000",
+                  "Solde Physique (FCFA)": "1 950 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Concordance intégrale",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-06]",
+                  "Description": "Contrôle satisfaisant. Le solde d'espèces est sous le plafond autorisé de 2 000 000 FCFA. Remise en banque des chèques opérée quotidiennement à J+1.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "7",
+                  "Date inventaire": "05/07/2026",
+                  "Réf. PV": "PV-INV-2026-068",
+                  "Caissier": "Fatou COULIBALY (Caisse Dépôt Korhogo)",
+                  "Solde Théorique (FCFA)": "420 000",
+                  "Solde Physique (FCFA)": "420 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Billetterie exacte",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-07]",
+                  "Description": "Régularité des comptages et traçabilité des pièces de menues dépenses conformes aux limites de 100 000 FCFA du Code Général des Impôts.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "8",
+                  "Date inventaire": "29/08/2026",
+                  "Réf. PV": "PV-INV-2026-081",
+                  "Caissier": "Jean-Luc KASSI (Caisse Agence Abengourou)",
+                  "Solde Théorique (FCFA)": "490 000",
+                  "Solde Physique (FCFA)": "490 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Rapprochement physique conforme",
+                  "Sig. conformes": "Non",
+                  "Assertion": "Formalisation",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "-",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-08]",
+                  "Description": "Défaut de contresignature du superviseur d'agence. Les fiches d'inventaire sont conservées sans visa hiérarchique, créant un risque de manipulation unilatérale.",
+                  "Conclusion": "Non-satisfaisant"
+                },
+                {
+                  "N°": "9",
+                  "Date inventaire": "15/09/2026",
+                  "Réf. PV": "PV-INV-2026-094",
+                  "Caissier": "Mariam DIABATÉ (Caisse Menues Dépenses Siège)",
+                  "Solde Théorique (FCFA)": "610 000",
+                  "Solde Physique (FCFA)": "610 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Billetterie exacte et conforme",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "X-Ref": "[A01-09]",
+                  "Description": "Opérations de menues dépenses vérifiées. Factures originales visées par le Contrôleur Budgétaire avec quittance et reçu de décharge signés.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "10",
+                  "Date inventaire": "30/09/2026",
+                  "Réf. PV": "PV-INV-2026-105",
+                  "Caissier": "Kouamé ADOU (Caisse Centrale Siège)",
+                  "Solde Théorique (FCFA)": "5 500 000",
+                  "Solde Physique (FCFA)": "5 500 000",
+                  "Ecart": "0",
+                  "Justification écart": "Néant — Dépassement temporaire du plafond d'encaisse justifié par un encaissement tardif sécurisé",
+                  "Sig. conformes": "Oui",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "-",
+                  "X-Ref": "[A01-10]",
+                  "Description": "Solde physique exact. Toutefois, le solde en fin de journée (5 500 000 FCFA) excède largement le plafond d'encaisse autorisé de 2 000 000 FCFA sans ramassage blindé Brink's.",
+                  "Conclusion": "Satisfaisant"
+                }
+              ]
+            },
+            {
+              "table 6 - Cross references documentaire": [
+                {
+                  "no": "1",
+                  "Cross references": "[A01]",
+                  "Document": "Registre officiel des procès-verbaux d'inventaire de caisse inopinés",
+                  "Client": "ATD SA",
+                  "Exercice": "2026"
+                },
+                {
+                  "no": "2",
+                  "Cross references": "[A02]",
+                  "Document": "Grand-Livre et Balance Générale Sage — Comptes 571100 à 571205",
+                  "Client": "ATD SA",
+                  "Exercice": "2026"
+                },
+                {
+                  "no": "3",
+                  "Cross references": "[A03]",
+                  "Document": "Manuel des procédures administratives, comptables et financières — Procédure TRESO-04",
+                  "Client": "ATD SA",
+                  "Exercice": "2026"
+                }
+              ]
+            },
+            {
+              "table 7 - Legendes": [
+                {
+                  "Légende": "Contrôle satisfaisant / Sans anomalie constatée",
+                  "Symboles": "+"
+                },
+                {
+                  "Légende": "Contrôle non-satisfaisant / Anomalie ou écart identifié",
+                  "Symboles": "-"
+                },
+                {
+                  "Légende": "Non applicable / Diligence hors champ d'analyse",
+                  "Symboles": "x / N/A"
+                }
+              ]
+            },
+            {
+              "table 8 - Revue manager": [
+                {
+                  "no": "1",
+                  "Superviseur": "Faire notifier immédiatement au Caissier Central la mise en débet pour le manquant injustifié de 350 000 FCFA relevé au Siège (PV-INV-2026-001) et proposer l'écriture d'imputation au débit du compte 422 (Personnel - Débiteurs divers).",
+                  "Preparer": "Recommandation exécutée. Constat documenté en FRAP n°FRAP-TRESO-001. Une écriture d'ajustement proposée a été formalisée : Débit 422000 pour 350 000 FCFA par le Crédit 571100 Caisse Siège."
+                },
+                {
+                  "no": "2",
+                  "Superviseur": "Vérifier la régularisation de l'excédent de caisse de 75 000 FCFA à Bouaké et s'assurer que le client concerné (ETS BAMBA) a reçu son reçu informatique officiel avec lettrage au compte 411100.",
+                  "Preparer": "Écriture de régularisation passée au 15/03/2026 : Débit 571203 par Crédit 411100 (Client ETS BAMBA). Rappel formel notifié au chef d'agence quant à l'interdiction de détenir des espèces non saisies."
+                },
+                {
+                  "no": "3",
+                  "Superviseur": "Exiger l'envoi systématique par scanner au DAF et au DAI des PV d'inventaire signés conjointement sous 24h pour toutes les caisses secondaires (San-Pédro, Abengourou, Korhogo).",
+                  "Preparer": "Note de service rédigée par le DAF avec accusé de réception obligatoire pour l'ensemble des régisseurs et chefs d'agences régionales."
+                }
+              ]
+            }
+          ]
+        },
+        "Onglet 4": {
+          "[Onglet]": 4,
+          "[Nom de l'onglet]": "Feuille revision 2 - Banques",
+          "[Feuille revision]": [
+            {
+              "table 0 - Signature worksheet": [
+                {
+                  "Client": "AFRIKA TRADING & DISTRIBUTION SA",
+                  "Exercice": "2026",
+                  "Preparer": "Marcel N'GUESSAN (Auditeur Senior)",
+                  "Reviewer": "Dr. Christian ASSI (Directeur Audit Interne)"
+                }
+              ]
+            },
+            {
+              "table 1": [
+                {
+                  "Etape de mission": "Programme de contrôle des comptes financiers",
+                  "Test": "BB040",
+                  "Reference": "FC-TRESO-BB040 — Audit des états de rapprochement bancaire et apurement des suspens",
+                  "Nature de test": "Rapprochement et Séparation des exercices"
+                }
+              ]
+            },
+            {
+              "table 2": [
+                {
+                  "OBJECTIFS": "S'assurer de l'exhaustivité et de la régularité des états de rapprochement bancaire établis pour tous les comptes ouverts, de la justification documentaire des suspens anciens (> 30 jours), de la comptabilisation intégrale des agios et frais financiers, et de l'absence de dissimulation de déficits ou de manipulations de trésorerie (Cut-off et compte 581)."
+                }
+              ]
+            },
+            {
+              "table 3": [
+                {
+                  "no": "1",
+                  "travaux a effectuer": "Obtenir l'intégralité des 8 états de rapprochement bancaires arrêtés au 30/09/2026 avec les relevés bancaires originaux certifiés."
+                },
+                {
+                  "no": "2",
+                  "travaux a effectuer": "Vérifier la stricte concordance entre le solde comptable de l'état de rapprochement et le solde du grand-livre (comptes 521XXX) à la date de clôture."
+                },
+                {
+                  "no": "3",
+                  "travaux a effectuer": "Contrôler la stricte concordance entre le solde bancaire de l'état de rapprochement et l'extrait officiel de la banque partenaire."
+                },
+                {
+                  "no": "4",
+                  "travaux a effectuer": "Analyser l'antériorité des suspens bancaires et comptables, et vérifier l'apurement des opérations en suspens de plus de 30 jours."
+                },
+                {
+                  "no": "5",
+                  "travaux a effectuer": "Vérifier la signature conjointe de l'état de rapprochement (Comptable préparateur et DAF superviseur)."
+                }
+              ]
+            },
+            {
+              "table 4": [
+                {
+                  "Résultats des tests": "Sur l'ensemble des 8 comptes bancaires audités représentant un solde comptable cumulé de 1 425 800 000 FCFA : \n\n(i) Six (6) comptes bancaires sont parfaitement réconciliés avec des suspens normaux d'encaissement et de compensation sous 48h. \n\n(ii) Validité / Séparation des exercices : Ajustement pour sur-évaluation sur les transactions relatives au compte 521100-SGCI Siège pour un montant de 45 000 000 FCFA au 30.09.2026 ; un virement interne émis vers le compte 521200-Ecobank a été comptabilisé au débit de la SGCI par le crédit de la caisse mais non débité par la banque émettrice avant le 04.10.2026. \n\n(iii) Exhaustivité : Ajustement pour sous-évaluation de charges financières sur le compte 521300-NSIA Banque pour un montant de 4 850 000 FCFA au 30.09.2026 ; des agios, commissions de découvert et TVA financière figurant sur les relevés de juillet à septembre 2026 n'avaient jamais été comptabilisés au débit du compte 631100. \n\n(iv) Formalisation : Deux comptes bancaires secondaires ne comportent aucune contresignature de supervision du DAF depuis trois mois."
+                }
+              ]
+            },
+            {
+              "table 5": [
+                {
+                  "N°": "1",
+                  "Compte Banque": "521100",
+                  "Établissement": "SGCI Plateau — Compte Principal Opérations",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "485 200 000",
+                  "Solde Relevé (FCFA)": "530 200 000",
+                  "Suspens Banque (FCFA)": "45 000 000",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "Séparation des exercices",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "-",
+                  "CTR 5": "+",
+                  "Description": "Chèque de virement interne n°784102 de 45 000 000 FCFA vers Ecobank débité en comptabilité le 28/09 mais débité par la SGCI le 04/10. Cut-off non respecté créant une sur-évaluation temporaire de liquidités.",
+                  "Conclusion": "Non-satisfaisant"
+                },
+                {
+                  "N°": "2",
+                  "Compte Banque": "521200",
+                  "Établissement": "Ecobank CI — Compte Import / Campagne Achat",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "310 500 000",
+                  "Solde Relevé (FCFA)": "265 500 000",
+                  "Suspens Banque (FCFA)": "45 000 000",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "Validité",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "Description": "Réception du virement de 45 000 000 FCFA de la SGCI enregistrée en contrepartie du compte 581. Suspens de compensation normal à cheval sur la fin de mois, apuré au 04/10/2026.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "3",
+                  "Compte Banque": "521300",
+                  "Établissement": "NSIA Banque — Compte Recouvrement Grossistes",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "142 300 000",
+                  "Solde Relevé (FCFA)": "137 450 000",
+                  "Suspens Banque (FCFA)": "0",
+                  "Suspens GL (FCFA)": "-4 850 000",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "Exhaustivité",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "-",
+                  "CTR 5": "-",
+                  "Description": "Agios et commissions de tenue de compte pour 4 850 000 FCFA figurant au débit des relevés de juillet à septembre 2026 non comptabilisés. Minoration indue des charges financières.",
+                  "Conclusion": "Non-satisfaisant"
+                },
+                {
+                  "N°": "4",
+                  "Compte Banque": "521400",
+                  "Établissement": "BOA CI — Compte Usine San-Pédro",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "95 800 000",
+                  "Solde Relevé (FCFA)": "98 200 000",
+                  "Suspens Banque (FCFA)": "-2 400 000",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "Description": "Deux chèques émis à des transporteurs locaux (n°11452 et n°11453) pour 2 400 000 FCFA non encore présentés à l'encaissement par les bénéficiaires. Rapprochement régulier.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "5",
+                  "Compte Banque": "521500",
+                  "Établissement": "BICICI — Compte Salaires et Charges Sociales",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "18 400 000",
+                  "Solde Relevé (FCFA)": "18 400 000",
+                  "Suspens Banque (FCFA)": "0",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "Description": "Concordance exacte entre le grand-livre et le relevé bancaire. Les ordres de virement de salaires de septembre ont été entièrement exécutés sans aucun rejet.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "6",
+                  "Compte Banque": "521600",
+                  "Établissement": "SIB (Société Ivoirienne de Banque) — Compte Bouaké",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "64 200 000",
+                  "Solde Relevé (FCFA)": "66 700 000",
+                  "Suspens Banque (FCFA)": "-2 500 000",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "Description": "Remise de chèques clients de l'agence de Bouaké effectuée le 29/09 créditée par la SIB le 02/10. Délai de compensation interbancaire UEMOA conforme.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "7",
+                  "Compte Banque": "521700",
+                  "Établissement": "Banque Atlantique CI — Compte Dépôt Korhogo",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "42 100 000",
+                  "Solde Relevé (FCFA)": "42 100 000",
+                  "Suspens Banque (FCFA)": "0",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "Description": "État de rapprochement mensuel régulier et visé par le Chef Comptable. Tous les versements d'espèces de l'agence correspondent aux bordereaux scellés.",
+                  "Conclusion": "Satisfaisant"
+                },
+                {
+                  "N°": "8",
+                  "Compte Banque": "521800",
+                  "Établissement": "Coris Bank International CI — Ligne de Financement Spot",
+                  "Date état": "30/09/2026",
+                  "Solde GL (FCFA)": "267 300 000",
+                  "Solde Relevé (FCFA)": "267 300 000",
+                  "Suspens Banque (FCFA)": "0",
+                  "Suspens GL (FCFA)": "0",
+                  "Écart inexpliqué": "0",
+                  "Assertion": "",
+                  "CTR 1": "+",
+                  "CTR 2": "+",
+                  "CTR 3": "+",
+                  "CTR 4": "+",
+                  "CTR 5": "+",
+                  "Description": "Confirmation directe bancaire reçue. Intérêts courus et commissions d'engagement trimestrielles correctement provisionnés au débit du compte 661100.",
+                  "Conclusion": "Satisfaisant"
+                }
+              ]
+            },
+            {
+              "table 6 - Cross references documentaire": [
+                {
+                  "no": "1",
+                  "Cross references": "[B01]",
+                  "Document": "États de rapprochement bancaires mensuels visés au 30/09/2026 (Classeur Trésorerie)",
+                  "Client": "ATD SA",
+                  "Exercice": "2026"
+                },
+                {
+                  "no": "2",
+                  "Cross references": "[B02]",
+                  "Document": "Extraits originaux certifiés des 8 banques commerciales au 30/09/2026",
+                  "Client": "ATD SA",
+                  "Exercice": "2026"
+                },
+                {
+                  "no": "3",
+                  "Cross references": "[B03]",
+                  "Document": "Grand-Livre général des comptes 521 et compte de nivellement 581",
+                  "Client": "ATD SA",
+                  "Exercice": "2026"
+                }
+              ]
+            },
+            {
+              "table 7 - Legendes": [
+                {
+                  "Légende": "Contrôle satisfaisant / Sans suspens anormal",
+                  "Symboles": "+"
+                },
+                {
+                  "Légende": "Contrôle négatif / Suspens ancien non apuré ou charge omise",
+                  "Symboles": "-"
+                },
+                {
+                  "Légende": "Non applicable / Pas d'opération sur la période",
+                  "Symboles": "x / N/A"
+                }
+              ]
+            },
+            {
+              "table 8 - Revue manager": [
+                {
+                  "no": "1",
+                  "Superviseur": "Passer l'écriture d'ajustement pour comptabiliser immédiatement les 4 850 000 FCFA d'agios et de commissions bancaires omis sur NSIA Banque (compte 521300).",
+                  "Preparer": "Proposition d'écriture d'ajustement formulée : Débit 631100 'Frais bancaires' pour 4 110 169 FCFA, Débit 445400 'TVA récupérable sur services' pour 739 831 FCFA par le Crédit 521300 pour 4 850 000 FCFA."
+                },
+                {
+                  "no": "2",
+                  "Superviseur": "Formaliser la procédure de suivi des virements de fonds interbancaires (compte 581) afin qu'aucun mouvement ne reste en suspens au-delà de 48 heures de jour ouvré.",
+                  "Preparer": "Recommandation inscrite au rapport définitif prévoyant l'édition hebdomadaire automatique d'une balance âgée du compte 581 avec notification directe au DAF."
+                }
+              ]
+            }
+          ]
+        },
+        "Onglet 5": {
+          "[Onglet]": 5,
+          "[Nom de l'onglet]": "FRAP - Constats",
+          "[Frap]": [
+            {
+              "table 1": {
+                "Etape de mission": "Fiche de Révélation et d'Analyse de Problème (FRAP)",
+                "Norme": "CRIPP Norme 14.3 (Évaluation des constats) et Norme 14.5 (Conclusions de la mission)",
+                "Méthode": "Méthode des constats d'audit par analyse causale et risques critiques",
+                "Reference": "FRAP-TRESO-2026-001"
+              }
+            },
+            {
+              "table 2": {
+                "Intitule": "Déficit physique de caisse masqué par des bons provisoires et défaillance du contrôle permanent des régies décentralisées"
+              }
+            },
+            {
+              "table 3": {
+                "Observation": "Le manuel des procédures de gestion de la trésorerie (procédure TRESO-04) ainsi que les règles fondamentales du SYSCOHADA Révisé stipulent que les encaisses doivent faire l'objet d'inventaires physiques inopinés au moins une fois par mois, contresignés obligatoirement par un responsable hiérarchique indépendant de la tenue des espèces.\n\nDe plus, tout décaissement en espèces doit être préalablement autorisé par un bon de caisse visé par le DAF et apuré sous 48 heures par une pièce justificative originale conforme aux dispositions fiscales du Code Général des Impôts (Art. 100 et suivants).\n\nNos travaux d'audit ont consisté à réaliser des comptages physiques inopinés et à vérifier exhaustivement les liasses documentaires de 10 caisses sur les sites d'Abidjan, Bouaké, San-Pédro et Abengourou, en ciblant les assertions de Validité, d'Exhaustivité et de Formalisation."
+              }
+            },
+            {
+              "table 4": {
+                "Constat": "1. Un déficit physique de 350 000 FCFA a été identifié lors du comptage inopiné de la caisse centrale du Siège (PV-INV-2026-001). Ce manquant a été occulté par le caissier au moyen de bons provisoires d'avances sur salaire manuscrits datant de plus de trois mois, sans visa de la Direction Financière ni de la DRH.\n\n2. Un excédent d'espèces de 75 000 FCFA a été découvert à la caisse de Bouaké (PV-INV-2026-025), résultant de l'encaissement d'un règlement client en espèces qui n'avait fait l'objet d'aucune délivrance de reçu officiel ni d'enregistrement au brouillard de caisse au moment de l'audit.\n\n3. Les procès-verbaux d'inventaire de caisse de deux agences régionales (San-Pédro et Abengourou) ne comportent aucune signature de superviseur hiérarchique, les caissiers procédant à des auto-contrôles non contradictoires sans surveillance de second niveau.\n\n4. Le compte 571100 a présenté à plusieurs reprises en cours d'exercice des soldes en fin de journée supérieurs à 5 000 000 FCFA, violant le plafond prudentiel d'assurance fixé à 2 000 000 FCFA sans sécurisation par convoyage de fonds."
+              }
+            },
+            {
+              "table 5": {
+                "Risque": "1. Risque avéré de détournement de fonds, de cavalerie financière et d'utilisation frauduleuse de la trésorerie de l'entreprise à des fins personnelles.\n\n2. Risque de perte financière sèche et d'altération de la sincérité des états financiers (sous-évaluation des charges et sur-évaluation de l'actif liquide disponible).\n\n3. Risque fiscal de rejet de charges et d'amendes pour paiements en espèces non justifiés au-delà des plafonds légaux du CGI (seuil de 100 000 FCFA TTC).\n\n4. Risque de sinistre majeur non couvert par la police d'assurance vol et transport de fonds en raison du non-respect avéré des plafonds d'encaisse contractuels en agence et au siège."
+              }
+            },
+            {
+              "table 6": {
+                "Recommendation": "1. Mettre immédiatement en débet le caissier central du Siège pour le montant du déficit de 350 000 FCFA avec retenue sur salaire validée par la Direction Générale et régulariser l'écriture comptable au débit du compte SYSCOHADA 422000.\n\n2. Proscrire formellement l'octroi d'avances sur salaire ou de prêts au personnel par le biais des fonds de caisse ; rappeler que les acomptes doivent transiter exclusivement par le virement bancaire de la paie.\n\n3. Rendre obligatoire la double signature contradictoire et instantanée de tout procès-verbal d'inventaire physique de caisse (Caissier et Chef d'Agence/Contrôleur) sous peine de sanctions disciplinaires, avec transmission électronique quotidienne du PV scanné à la Direction de l'Audit Interne.\n\n4. Paramétrer dans le logiciel Sage Trésorerie une alerte bloquante dès dépassement du plafond d'encaisse de 2 000 000 FCFA au siège et de 500 000 FCFA en agence, imposant le déclenchement immédiat d'un ordre de ramassage par société de transport de fonds agréée."
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

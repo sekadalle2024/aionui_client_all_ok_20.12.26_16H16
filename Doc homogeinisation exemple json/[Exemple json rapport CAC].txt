@@ -1,0 +1,1065 @@
+- [Exemple json rapport CAC]
+    - Description
+        - Un exemple standard d’un rapport CAC
+    - Contenu
+        - 
+        - 
+            
+            [
+            {
+            "[Json schema]": "[Racine : [Etape mission - Rapport CAC] : [table 1 (objet) : [Etape de mission : Rapport CAC] [Norme : texte] [Méthode : texte] [Reference : texte] [Statut : texte] [Date d’émission : JJ/MM/AAAA]] [table 2 - Page de couverture (objet) : [Cabinet émetteur : texte] [Activité du cabinet : texte] [Entité auditée : texte] [Exercice : texte] [Titre : texte] [Sous-titre : texte] [Adresse : texte] [Contact : texte]] [table 3 - Rapport de l’auditeur indépendant (objet) : [Destinataire : texte] [Introduction : [Texte : texte] [Agrégats : [Total bilan : texte avec FCFA] [Produits : texte avec FCFA] [Résultat net : texte avec FCFA] [Ressources et emplois : texte avec FCFA]]] [Responsabilité de la direction : [Texte : texte] [Composantes : liste]] [Responsabilité de l’auditeur : liste de paragraphes] [Opinion : [Nature : Sans réserve | Avec réserve | Défavorable | Impossibilité] [Référentiel : texte] [Texte : texte]] [Signature : [Lieu : texte] [Date : JJ/MM/AAAA] [Cabinet : texte] [Signataire : texte] [Qualité : texte] [Adresse : texte]]] [table 4 - États financiers annuels (liste de 3 objets) : [Etat : Bilan | Compte de résultat | Tableau des ressources et emplois] [Exercice : texte] [Contenu : texte]] [table 5 - Notes aux états financiers (liste de N objets) : [no : texte] [Titre : texte] [Contenu : texte] [Sous-notes : liste de [no : texte] [Titre : texte] [Contenu : texte]] [Constats rattachés : liste de Reference]] [table 6 - Synthèse (liste de N objets) : [no : entier] [Constat : [Reference] [Intitule]] [Évaluation du constat : [Nature : Recos | Frap] [Note rattachée : texte] [Compte concerné : texte] [Contrôle ou norme : texte] [Assertions : liste] [Impact chiffré : texte]] [Plan d’action : [Nombre d’actions : entier] [Responsable : texte] [Échéance : texte]]] [table 7 - Recos détaillées (liste de N objets) : [section_entete : [Etape de mission : Recos] [Reference : Recos revision-00n] [Nature : texte] [Norme : texte] [Méthode : texte] [Note rattachée : texte]] [section_intitule : texte] [section_description : texte] [section_observation : texte] [section_ajustement_reclassement : texte] [section_regularisation_comptable : liste de [Libellé : texte] [Compte débité : texte] [Montant débit : texte avec FCFA] [Compte crédité : texte] [Montant crédit : texte avec FCFA] [Date : texte]]] [table 8 - FRAP détaillées (liste de N objets) : [section_entete : [Etape de mission : Frap] [Reference : FRAP-CIC-00n] [Norme : texte] [Méthode : texte] [Note rattachée : texte] [Assertions : liste]] [section_intitule : texte] [section_observation_analyse : liste] [section_constat : liste] [section_risques : liste] [section_recommandations : [Introduction : texte] [Recommandations : liste de [no : entier] [action : texte] [Responsable : texte] [Échéance : texte]]]] [table 9 - Visas et signature (objet) : [Cabinet : texte] [Signataire : texte] [Qualité : texte] [Lieu et date : texte]]] [Regles : [Type : rapport CAC] [constats factuels, chiffrés en FCFA et reliés aux assertions] [information absente de la source = Non renseigné] [texte repris à l’identique de la source]] [Regles_modelisation_rendu : [Page 1 = table 2 - Page de couverture, puis saut de page] [Page 2 = table 1 (Reference, Statut, Date d’émission) + table 3 - Rapport de l’auditeur indépendant (Destinataire, Introduction, Responsabilité de la direction, Responsabilité de l’auditeur, Opinion, Signature)] [Page 3 = Titre de section 'États financiers annuels' + table 4] [Pages suivantes = Titre de section 'Notes aux états financiers annuels' + table 5, chaque note suivie de ses constats rattachés dans l’ordre de la source (Recos : table 7 ; Frap : table 8)] [Table 6 - Synthèse rendu en tableau structuré, interdiction de résumer] [Recos et FRAP rendus EXCLUSIVEMENT en titres, sous-sections, paragraphes et puces hors tableau englobant ; seule la régularisation comptable peut être rendue en tableau autonome Débit | Crédit] [Dernière page = table 9 - Visas et signature] [Interdiction formelle de générer une page blanche]]",
+            "data": {
+            "Etape mission - Rapport CAC": [
+            {
+            "table 1": {
+            "Etape de mission": "Rapport CAC",
+            "Norme": "Normes Internationales d’Audit (ISA)",
+            "Méthode": "Audit des états financiers annuels, avec régularisations comptables par les assertions (Recos) et communication des déficiences du contrôle interne (Frap)",
+            "Reference": "Non renseigné",
+            "Statut": "Rapport signé le 24 avril 2026",
+            "Date d’émission": "24/04/2026"
+            }
+            },
+            {
+            "table 2 - Page de couverture": {
+            "Cabinet émetteur": "KALAO Audit & Conseil",
+            "Activité du cabinet": "Commissaires aux comptes · Audit · Conseil",
+            "Entité auditée": "Ivoire Choco S.A.",
+            "Exercice": "Exercice clos le 31 décembre 2025",
+            "Titre": "RAPPORT DE L’AUDITEUR INDEPENDANT",
+            "Sous-titre": "SUR LES ETATS FINANCIERS",
+            "Adresse": "Cocody Deux-Plateaux, rue des Jardins, Immeuble Les Flamboyants, 4ᵉ étage, 06 BP 2145 Abidjan 06 · Abidjan, Côte d’Ivoire",
+            "Contact": "+225 27 22 00 00 00 · contact@kalao-audit.example"
+            }
+            },
+            {
+            "table 3 - Rapport de l’auditeur indépendant": {
+            "Destinataire": "A l’attention des membres du Conseil d’Administration",
+            "Introduction": {
+            "Texte": "Nous avons effectué l’audit des états financiers ci-joints de Ivoire Choco S.A. comprenant le bilan au 31 décembre 2025 ainsi que le compte de résultat et le tableau des ressources et emplois pour l’exercice clos à cette date, et des notes contenant un résumé des principales méthodes comptables et d’autres notes explicatives. Les états financiers ont été arrêtés par le Conseil d’Administration et font apparaître un total bilan de 18 742 366 450 FCFA, des produits de 21 436 580 200 FCFA, un résultat net de 612 470 380 FCFA, des ressources et emplois de 214 580 320 FCFA.",
+            "Agrégats": {
+            "Total bilan": "18 742 366 450 FCFA",
+            "Produits": "21 436 580 200 FCFA",
+            "Résultat net": "612 470 380 FCFA",
+            "Ressources et emplois": "214 580 320 FCFA"
+            }
+            },
+            "Responsabilité de la direction": {
+            "Texte": "La direction est responsable de l’établissement et de la présentation sincère de ces états financiers, conformément au SYSCOHADA révisé. Cette responsabilité comprend : la conception, la mise en place et le suivi d’un contrôle interne relatif à l’établissement et la présentation sincère d’états financiers ne comportant pas d’anomalies significatives, que celles-ci résultent de fraudes ou d’erreurs ; le choix et l’application de méthodes comptables appropriées, ainsi que la détermination d’estimations comptables raisonnables au regard des circonstances.",
+            "Composantes": [
+            "La conception, la mise en place et le suivi d’un contrôle interne relatif à l’établissement et la présentation sincère d’états financiers ne comportant pas d’anomalies significatives, que celles-ci résultent de fraudes ou d’erreurs.",
+            "Le choix et l’application de méthodes comptables appropriées, ainsi que la détermination d’estimations comptables raisonnables au regard des circonstances."
+            ]
+            },
+            "Responsabilité de l’auditeur": [
+            "Notre responsabilité est d’exprimer une opinion sur ces états financiers sur la base de notre audit. Nous avons effectué notre audit selon les Normes Internationales d’Audit. Ces normes requièrent de notre part de nous conformer aux règles d’éthique et de planifier et de réaliser l’audit pour obtenir une assurance raisonnable que les états financiers ne comportent pas d’anomalies significatives.",
+            "Un audit implique la mise en œuvre de procédures en vue de recueillir des éléments probants concernant les montants et les informations fournis dans les états financiers. Le choix des procédures relève du jugement de l’auditeur, de même que l’évaluation du risque que les états financiers contiennent des anomalies significatives, que celles-ci résultent de fraudes ou d’erreurs. En procédant à ces évaluations du risque, l’auditeur prend en compte le contrôle interne en vigueur dans l’entité relatif à l’établissement et la présentation sincère des états financiers afin de définir des procédures d’audit appropriées en la circonstance, et non dans le but d’exprimer une opinion sur l’efficacité de celui-ci. Un audit comporte également l’appréciation du caractère approprié des méthodes comptables retenues et le caractère raisonnable des estimations comptables faites par la direction, de même que l’appréciation de la présentation d’ensemble des états financiers.",
+            "Nous estimons que les éléments probants recueillis sont suffisants et appropriés pour fonder notre opinion."
+            ],
+            "Opinion": {
+            "Nature": "Sans réserve",
+            "Référentiel": "SYSCOHADA révisé",
+            "Texte": "A notre avis, les états financiers ci-joints présentent sincèrement dans tous leurs aspects significatifs, la situation financière de Ivoire Choco S.A. au 31 décembre 2025, ainsi que du résultat de ses opérations et des variations de trésorerie à la fin de cet exercice, en conformité avec le SYSCOHADA révisé."
+            },
+            "Signature": {
+            "Lieu": "Abidjan",
+            "Date": "24/04/2026",
+            "Cabinet": "KALAO Audit & Conseil",
+            "Signataire": "Aminata YAPO-KALAO",
+            "Qualité": "Commissaire aux comptes associée",
+            "Adresse": "Cocody Deux-Plateaux, rue des Jardins, Immeuble Les Flamboyants, 4ᵉ étage, 06 BP 2145 Abidjan 06, Abidjan, Côte d’Ivoire"
+            }
+            }
+            },
+            {
+            "table 4 - États financiers annuels": [
+            {
+            "Etat": "Bilan",
+            "Exercice": "Exercice clos le 31 décembre 2025",
+            "Contenu": "[Bilan au 31 décembre 2025 à insérer]"
+            },
+            {
+            "Etat": "Compte de résultat",
+            "Exercice": "Exercice clos le 31 décembre 2025",
+            "Contenu": "[Compte de résultat de l’exercice à insérer]"
+            },
+            {
+            "Etat": "Tableau des ressources et emplois",
+            "Exercice": "Exercice clos le 31 décembre 2025",
+            "Contenu": "[Tableau des ressources et emplois à insérer]"
+            }
+            ]
+            },
+            {
+            "table 5 - Notes aux états financiers": [
+            {
+            "no": "1",
+            "Titre": "Présentation",
+            "Contenu": "Ivoire Choco S.A. est une société anonyme de droit ivoirien dont l’activité principale est la transformation de fèves de cacao et la fabrication de produits chocolatés. Son siège est situé à Abidjan, en Côte d’Ivoire. [Présentation à compléter : capital, actionnariat, organes, faits marquants de l’exercice]",
+            "Sous-notes": [],
+            "Constats rattachés": []
+            },
+            {
+            "no": "2",
+            "Titre": "Résumé des principes comptables significatifs",
+            "Contenu": "Les comptes annuels, tenus en francs CFA (FCFA), ont été préparés sur la base du principe du coût historique, en application du SYSCOHADA révisé. Les principales méthodes comptables appliquées pour l’établissement des états financiers au 31 décembre 2025 sont les suivantes :",
+            "Sous-notes": [
+            {
+            "no": "2.1",
+            "Titre": "Fiscalité",
+            "Contenu": "[À rédiger]"
+            },
+            {
+            "no": "2.2",
+            "Titre": "Conversion des soldes en devises",
+            "Contenu": "[À rédiger]"
+            },
+            {
+            "no": "2.3",
+            "Titre": "Charges immobilisées",
+            "Contenu": "[À rédiger]"
+            },
+            {
+            "no": "2.4",
+            "Titre": "Immobilisations corporelles et taux d’amortissement",
+            "Contenu": "[À rédiger]"
+            },
+            {
+            "no": "2.5",
+            "Titre": "Fonds de retraite",
+            "Contenu": "[À rédiger]"
+            },
+            {
+            "no": "2.6",
+            "Titre": "Cotisations sociales à la CNPS",
+            "Contenu": "[À rédiger]"
+            }
+            ],
+            "Constats rattachés": []
+            },
+            {
+            "no": "3",
+            "Titre": "Charges immobilisées et immobilisations incorporelles",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": []
+            },
+            {
+            "no": "4",
+            "Titre": "Immobilisations financières",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-003"
+            ]
+            },
+            {
+            "no": "5",
+            "Titre": "Immobilisations corporelles",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-001",
+            "FRAP-CIC-001"
+            ]
+            },
+            {
+            "no": "6",
+            "Titre": "Autres créances",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-004"
+            ]
+            },
+            {
+            "no": "7",
+            "Titre": "Trésorerie",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-002",
+            "FRAP-CIC-002"
+            ]
+            },
+            {
+            "no": "8",
+            "Titre": "Capital",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": []
+            },
+            {
+            "no": "9",
+            "Titre": "Réserves",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-005"
+            ]
+            },
+            {
+            "no": "10",
+            "Titre": "Dettes à long terme",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "FRAP-CIC-005"
+            ]
+            },
+            {
+            "no": "11",
+            "Titre": "Autres dettes",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-006",
+            "FRAP-CIC-003"
+            ]
+            },
+            {
+            "no": "12",
+            "Titre": "Autres produits",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "Recos revision-007"
+            ]
+            },
+            {
+            "no": "13",
+            "Titre": "Charges administratives",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": []
+            },
+            {
+            "no": "14",
+            "Titre": "Charges du personnel",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": [
+            "FRAP-CIC-004"
+            ]
+            },
+            {
+            "no": "15",
+            "Titre": "Réduction d’investissement",
+            "Contenu": "Ce poste se décompose comme suit au 31 décembre 2025 : [tableau à insérer]",
+            "Sous-notes": [],
+            "Constats rattachés": []
+            }
+            ]
+            },
+            {
+            "table 6 - Synthèse": [
+            {
+            "no": 1,
+            "Constat": {
+            "Reference": "Recos revision-003",
+            "Intitule": "Dépréciation non constatée des titres de participation de la filiale Choco Distribution SARL (compte 261)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "4. Immobilisations financières",
+            "Compte concerné": "261 — Titres de participation",
+            "Contrôle ou norme": "CTR 6 – Évaluation (négatif) – Norme ISA",
+            "Assertions": [
+            "Évaluation"
+            ],
+            "Impact chiffré": "88 000 000 FCFA"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 1,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.2025"
+            }
+            },
+            {
+            "no": 2,
+            "Constat": {
+            "Reference": "Recos revision-001",
+            "Intitule": "Acquisitions de matériel informatique non enregistrées en comptabilité générale (compte 245)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "5. Immobilisations corporelles",
+            "Compte concerné": "245 — Matériel de bureau et matériel informatique",
+            "Contrôle ou norme": "CTR 4 – Exhaustivité (négatif) – Norme ISA",
+            "Assertions": [
+            "Exhaustivité"
+            ],
+            "Impact chiffré": "4 600 000 FCFA (+ 383 332 FCFA de dotation complémentaire aux amortissements)"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 2,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.N"
+            }
+            },
+            {
+            "no": 3,
+            "Constat": {
+            "Reference": "FRAP-CIC-001",
+            "Intitule": "Absence d'inventaire physique des immobilisations et de rapprochement périodique entre le fichier des immobilisations et la comptabilité générale"
+            },
+            "Évaluation du constat": {
+            "Nature": "Frap",
+            "Note rattachée": "5. Immobilisations corporelles",
+            "Compte concerné": "Non renseigné",
+            "Contrôle ou norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Assertions": [
+            "Exhaustivité",
+            "Existence",
+            "Exactitude"
+            ],
+            "Impact chiffré": "Non chiffré (3 équipements non localisés, valeur d'acquisition cumulée : 9 400 000 FCFA)"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 5,
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            },
+            {
+            "no": 4,
+            "Constat": {
+            "Reference": "Recos revision-004",
+            "Intitule": "Avances versées à un fournisseur de fèves non imputées sur les livraisons facturées (compte 409)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "6. Autres créances",
+            "Compte concerné": "409 — Fournisseurs débiteurs",
+            "Contrôle ou norme": "CTR 2 – Réalité (négatif) – Norme ISA",
+            "Assertions": [
+            "Réalité"
+            ],
+            "Impact chiffré": "31 250 000 FCFA"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 1,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.2025"
+            }
+            },
+            {
+            "no": 5,
+            "Constat": {
+            "Reference": "Recos revision-002",
+            "Intitule": "Virement client reçu en banque le 29.12.2025 et non enregistré en comptabilité (compte 521)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "7. Trésorerie",
+            "Compte concerné": "521 — Banques locales",
+            "Contrôle ou norme": "CTR 4 – Exhaustivité (négatif) – Norme ISA",
+            "Assertions": [
+            "Exhaustivité"
+            ],
+            "Impact chiffré": "14 200 500 FCFA"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 1,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.2025"
+            }
+            },
+            {
+            "no": 6,
+            "Constat": {
+            "Reference": "FRAP-CIC-002",
+            "Intitule": "Rapprochements bancaires non formalisés, réalisés avec retard et non revus par la hiérarchie"
+            },
+            "Évaluation du constat": {
+            "Nature": "Frap",
+            "Note rattachée": "7. Trésorerie",
+            "Compte concerné": "Non renseigné",
+            "Contrôle ou norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Assertions": [
+            "Exhaustivité",
+            "Réalité",
+            "Séparation des exercices"
+            ],
+            "Impact chiffré": "Non chiffré (éléments en suspens de plus de 90 jours : 9 830 500 FCFA ; virement non enregistré : 14 200 500 FCFA)"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 5,
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            },
+            {
+            "no": 7,
+            "Constat": {
+            "Reference": "Recos revision-005",
+            "Intitule": "Dotation à la réserve légale insuffisante lors de l'affectation du résultat de l'exercice 2024 (compte 111)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "9. Réserves",
+            "Compte concerné": "111 — Réserve légale",
+            "Contrôle ou norme": "CTR 3 – Exactitude (négatif) – Norme ISA",
+            "Assertions": [
+            "Exactitude"
+            ],
+            "Impact chiffré": "14 000 000 FCFA"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 1,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.2025"
+            }
+            },
+            {
+            "no": 8,
+            "Constat": {
+            "Reference": "FRAP-CIC-005",
+            "Intitule": "Tableaux d'amortissement des emprunts non rapprochés de la comptabilité et absence de suivi des engagements bancaires"
+            },
+            "Évaluation du constat": {
+            "Nature": "Frap",
+            "Note rattachée": "10. Dettes à long terme",
+            "Compte concerné": "Non renseigné",
+            "Contrôle ou norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Assertions": [
+            "Exhaustivité",
+            "Évaluation"
+            ],
+            "Impact chiffré": "Non chiffré"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 5,
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            },
+            {
+            "no": 9,
+            "Constat": {
+            "Reference": "Recos revision-006",
+            "Intitule": "Factures de transport de janvier 2026 relatives à des prestations de décembre 2025 non rattachées à l'exercice (compte 408)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "11. Autres dettes",
+            "Compte concerné": "408 — Fournisseurs, factures non parvenues",
+            "Contrôle ou norme": "CTR 5 – Séparation des exercices (négatif) – Norme ISA",
+            "Assertions": [
+            "Séparation des exercices"
+            ],
+            "Impact chiffré": "12 840 000 FCFA hors taxes"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 1,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.2025"
+            }
+            },
+            {
+            "no": 10,
+            "Constat": {
+            "Reference": "FRAP-CIC-003",
+            "Intitule": "Absence de rapprochement à trois points (commande, réception, facture) et de contrôle de rattachement avant la comptabilisation des factures fournisseurs"
+            },
+            "Évaluation du constat": {
+            "Nature": "Frap",
+            "Note rattachée": "11. Autres dettes",
+            "Compte concerné": "Non renseigné",
+            "Contrôle ou norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Assertions": [
+            "Exhaustivité",
+            "Exactitude",
+            "Séparation des exercices"
+            ],
+            "Impact chiffré": "Non chiffré (cf. Recos revision-006 : 12 840 000 FCFA hors taxes)"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 6,
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            },
+            {
+            "no": 11,
+            "Constat": {
+            "Reference": "Recos revision-007",
+            "Intitule": "Vente de produits résiduels (coques de cacao) comptabilisée en 2025 pour un enlèvement intervenu en 2026 (compte 704)"
+            },
+            "Évaluation du constat": {
+            "Nature": "Recos",
+            "Note rattachée": "12. Autres produits",
+            "Compte concerné": "704 — Ventes de produits résiduels",
+            "Contrôle ou norme": "CTR 2 – Réalité (négatif) – Norme ISA",
+            "Assertions": [
+            "Réalité"
+            ],
+            "Impact chiffré": "8 750 000 FCFA hors taxes"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 1,
+            "Responsable": "Non renseigné",
+            "Échéance": "31.12.2025"
+            }
+            },
+            {
+            "no": 12,
+            "Constat": {
+            "Reference": "FRAP-CIC-004",
+            "Intitule": "Défaut de séparation des tâches dans le processus de paie et absence de rapprochement entre la paie et la comptabilité"
+            },
+            "Évaluation du constat": {
+            "Nature": "Frap",
+            "Note rattachée": "14. Charges du personnel",
+            "Compte concerné": "Non renseigné",
+            "Contrôle ou norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Assertions": [
+            "Réalité",
+            "Exactitude"
+            ],
+            "Impact chiffré": "Non chiffré (3 modifications de coordonnées bancaires sur 12 sans demande écrite)"
+            },
+            "Plan d’action": {
+            "Nombre d’actions": 5,
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            }
+            ]
+            },
+            {
+            "table 7 - Recos détaillées": [
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-003",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "4. Immobilisations financières"
+            },
+            "section_intitule": "Dépréciation non constatée des titres de participation de la filiale Choco Distribution SARL (compte 261)",
+            "section_description": "Nous avons mis en œuvre une procédure d'évaluation des titres de participation (référence feuille de travail : B300), consistant à comparer la valeur comptable de chaque titre inscrit au compte 261 — Titres de participation avec sa valeur d'utilité, appréciée à partir de la quote-part de situation nette de la filiale au 31.12.2025 d'après ses états financiers arrêtés. Cette procédure vise à s'assurer de l'évaluation des immobilisations financières, conformément au principe de prudence du SYSCOHADA Révisé.",
+            "section_observation": "La participation détenue à 100 % dans Choco Distribution SARL est inscrite pour 150 000 000 FCFA. La situation nette de la filiale au 31.12.2025, ressortant de ses états financiers arrêtés, s'établit à 62 000 000 FCFA, soit une valeur d'utilité inférieure de 88 000 000 FCFA à la valeur comptable. Aucune dépréciation n'a été constatée au 31.12.2025 et aucun élément prévisionnel documenté ne justifie le maintien de la valeur d'inscription. Le contrôle de l'évaluation (CTR 6) est de ce fait négatif pour ce compte. Cette anomalie entraîne une surévaluation des immobilisations financières et du résultat de l'exercice.",
+            "section_ajustement_reclassement": "Nous proposons un ajustement pour surévaluation des immobilisations financières d'un montant de 88 000 000 FCFA, correspondant à la dépréciation de la participation dans Choco Distribution SARL à hauteur de l'écart entre sa valeur comptable et sa valeur d'utilité. Conformément au SYSCOHADA Révisé, lorsque la valeur d'inventaire d'un titre est inférieure à sa valeur d'entrée, une dépréciation doit être constatée.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 697 — Dotations aux provisions et dépréciations financières pour un montant de 88 000 000 FCFA, par le crédit du compte 296 — Dépréciations des titres de participation pour 88 000 000 FCFA, au 31.12.2025.",
+            "Compte débité": "697 — Dotations aux provisions et dépréciations financières",
+            "Montant débit": "88 000 000 FCFA",
+            "Compte crédité": "296 — Dépréciations des titres de participation",
+            "Montant crédit": "88 000 000 FCFA",
+            "Date": "31.12.2025"
+            }
+            ]
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-001",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "5. Immobilisations corporelles"
+            },
+            "section_intitule": "Acquisitions de matériel informatique non enregistrées en comptabilité générale (compte 245)",
+            "section_description": "Nous avons mis en œuvre une procédure de cadrage des mouvements des immobilisations corporelles (référence feuille de travail : C100), consistant à reporter les soldes d'ouverture au 01/01/N, à y ajouter les acquisitions et à en retrancher les cessions issues du fichier centralisé des immobilisations, puis à rapprocher le solde final théorique ainsi obtenu avec le solde de la balance générale de clôture au 31.12.N, pour l'ensemble des comptes de la classe 2 relatifs aux immobilisations corporelles. Cette procédure vise à s'assurer que toutes les acquisitions de l'exercice, appuyées par des factures et des bons de réception, sont enregistrées à l'actif du bilan, notamment au compte 245 — Matériel de bureau et matériel informatique, sous-compte 2453 — Ordinateurs individuels et stations de travail. Elle permet d'établir l'exhaustivité des immobilisations comptabilisées, conformément aux exigences du SYSCOHADA Révisé et aux principes de régularité et de sincérité des états financiers.",
+            "section_observation": "Le rapprochement effectué entre le solde final théorique du compte 245 — Matériel de bureau et matériel informatique (66 100 000 FCFA) et le solde de la balance générale de clôture (61 500 000 FCFA) fait ressortir un écart de 4 600 000 FCFA au 31.12.N. En effet, l'acquisition de 4 ordinateurs, d'un montant de 4 600 000 FCFA (facture INF-2025-102), est recensée dans le fichier centralisé des immobilisations mais n'a fait l'objet d'aucune écriture en comptabilité générale. Le contrôle de l'exhaustivité (CTR 4) est de ce fait négatif pour ce compte. Cette anomalie entraîne une sous-évaluation des immobilisations corporelles, des dettes fournisseurs d'investissements et des amortissements de l'exercice.",
+            "section_ajustement_reclassement": "Nous proposons un ajustement pour sous-évaluation des immobilisations corporelles d'un montant de 4 600 000 FCFA, correspondant à l'enregistrement de l'acquisition des 4 ordinateurs omise en comptabilité, ainsi qu'un ajustement complémentaire pour sous-évaluation de la dotation aux amortissements de l'exercice d'un montant de 383 332 FCFA. Conformément au SYSCOHADA Révisé, un bien est inscrit à l'actif lorsqu'il est identifiable, contrôlé par l'entité et générateur d'avantages économiques futurs, et que son coût peut être évalué de façon fiable. Ces critères étant remplis pour les 4 ordinateurs acquis en N, leur omission au bilan ne permet pas de satisfaire au critère d'exhaustivité. Le bien acquis doit en outre être amorti sur sa durée d'utilité à compter de sa date de mise en service.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 245 300 — Ordinateurs individuels et stations de travail pour un montant de 4 600 000 FCFA, par le crédit du compte 481 200 — Fournisseurs d'investissements, immobilisations corporelles pour 4 600 000 FCFA, au 31.12.N.",
+            "Compte débité": "245 300 — Ordinateurs individuels et stations de travail",
+            "Montant débit": "4 600 000 FCFA",
+            "Compte crédité": "481 200 — Fournisseurs d'investissements, immobilisations corporelles",
+            "Montant crédit": "4 600 000 FCFA",
+            "Date": "31.12.N"
+            },
+            {
+            "Libellé": "Nous proposons également le débit du compte 681 200 — Dotations aux amortissements des immobilisations corporelles pour un montant de 383 332 FCFA, par le crédit du compte 284 500 — Amortissements du matériel de bureau et informatique pour 383 332 FCFA, au 31.12.N.",
+            "Compte débité": "681 200 — Dotations aux amortissements des immobilisations corporelles",
+            "Montant débit": "383 332 FCFA",
+            "Compte crédité": "284 500 — Amortissements du matériel de bureau et informatique",
+            "Montant crédit": "383 332 FCFA",
+            "Date": "31.12.N"
+            }
+            ]
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-004",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "6. Autres créances"
+            },
+            "section_intitule": "Avances versées à un fournisseur de fèves non imputées sur les livraisons facturées (compte 409)",
+            "section_description": "Nous avons mis en œuvre une procédure d'analyse de l'ancienneté et de la justification des soldes des comptes de tiers débiteurs (référence feuille de travail : E150), consistant à rapprocher chaque avance ou acompte versé à un fournisseur avec les factures et les bons de réception correspondants, afin de s'assurer que les avances sont imputées dès la livraison. Cette procédure vise à établir la réalité et la bonne présentation des créances inscrites au compte 409 — Fournisseurs débiteurs, conformément aux exigences du SYSCOHADA Révisé.",
+            "section_observation": "Le solde du compte 409 — Fournisseurs débiteurs s'élève à 86 400 000 FCFA au 31.12.2025. Il comprend une avance de 31 250 000 FCFA versée le 12.03.2025 à un fournisseur de fèves de cacao (coopérative de la région de Daloa). Les livraisons correspondantes ont été réceptionnées et facturées le 30.06.2025 (facture FA-2025-0412 de 31 250 000 FCFA), la facture étant comptabilisée au crédit du compte 401 — Fournisseurs sans que l'avance n'ait été imputée. Le contrôle de la réalité (CTR 2) est de ce fait négatif pour cette avance. Cette anomalie entraîne une surévaluation des autres créances et des dettes fournisseurs d'un même montant, et un risque de double règlement.",
+            "section_ajustement_reclassement": "Nous proposons un reclassement pour surévaluation des autres créances et des dettes fournisseurs d'un montant de 31 250 000 FCFA, correspondant à l'imputation de l'avance sur la facture livrée. Ce reclassement est sans incidence sur le résultat de l'exercice.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 401 100 — Fournisseurs (coopérative de fèves) pour un montant de 31 250 000 FCFA, par le crédit du compte 409 100 — Fournisseurs, avances et acomptes versés pour 31 250 000 FCFA, au 31.12.2025.",
+            "Compte débité": "401 100 — Fournisseurs (coopérative de fèves)",
+            "Montant débit": "31 250 000 FCFA",
+            "Compte crédité": "409 100 — Fournisseurs, avances et acomptes versés",
+            "Montant crédit": "31 250 000 FCFA",
+            "Date": "31.12.2025"
+            }
+            ]
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-002",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "7. Trésorerie"
+            },
+            "section_intitule": "Virement client reçu en banque le 29.12.2025 et non enregistré en comptabilité (compte 521)",
+            "section_description": "Nous avons mis en œuvre une procédure de rapprochement bancaire (référence feuille de travail : D200), consistant à rapprocher, pour chacun des comptes bancaires de la société, le solde de la balance générale de clôture au 31.12.2025 avec le solde du relevé bancaire à cette date, après prise en compte des chèques émis non encore débités et des remises non encore créditées, puis à justifier chaque écart par une pièce probante. Cette procédure vise à s'assurer de l'exhaustivité et de la réalité des soldes de trésorerie, conformément aux exigences du SYSCOHADA Révisé.",
+            "section_observation": "Le rapprochement du compte 521 — Banques locales (compte principal) fait ressortir un solde du relevé bancaire de 298 120 300 FCFA au 31.12.2025 qui, après prise en compte des remises en cours de crédit (6 500 000 FCFA) et des chèques émis non encore débités (9 830 500 FCFA), s'établit à 294 789 800 FCFA. Le solde de la balance générale ressort à 280 589 300 FCFA, soit un écart de 14 200 500 FCFA. Cet écart correspond à un virement reçu le 29.12.2025 du client Distributeur Savane SARL (avis de crédit VIR-2025-1187), crédité en banque mais non enregistré en comptabilité générale. Le contrôle de l'exhaustivité (CTR 4) est de ce fait négatif pour ce compte. Cette anomalie entraîne une sous-évaluation de la trésorerie et une surévaluation des créances clients du même montant.",
+            "section_ajustement_reclassement": "Nous proposons un ajustement pour sous-évaluation de la trésorerie-actif d'un montant de 14 200 500 FCFA, correspondant à l'enregistrement du virement reçu, avec pour contrepartie la diminution de la créance du client concerné. Cet ajustement est sans incidence sur le résultat de l'exercice.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 521 100 — Banques locales (compte principal) pour un montant de 14 200 500 FCFA, par le crédit du compte 411 100 — Clients (Distributeur Savane SARL) pour 14 200 500 FCFA, au 31.12.2025.",
+            "Compte débité": "521 100 — Banques locales (compte principal)",
+            "Montant débit": "14 200 500 FCFA",
+            "Compte crédité": "411 100 — Clients (Distributeur Savane SARL)",
+            "Montant crédit": "14 200 500 FCFA",
+            "Date": "31.12.2025"
+            }
+            ]
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-005",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "9. Réserves"
+            },
+            "section_intitule": "Dotation à la réserve légale insuffisante lors de l'affectation du résultat de l'exercice 2024 (compte 111)",
+            "section_description": "Nous avons mis en œuvre une procédure de vérification de l'affectation du résultat de l'exercice précédent (référence feuille de travail : H100), consistant à rapprocher la résolution de l'Assemblée Générale approuvant les comptes 2024 avec les écritures d'affectation passées dans les comptes de capitaux propres, et à contrôler le respect du prélèvement obligatoire au profit de la réserve légale. Cette procédure vise à s'assurer de l'exactitude des capitaux propres, conformément à l'Acte uniforme OHADA relatif au droit des sociétés commerciales et du GIE (article 346).",
+            "section_observation": "Le résultat bénéficiaire de l'exercice 2024 s'établit à 340 000 000 FCFA. Le capital social est de 1 000 000 000 FCFA et la réserve légale avant affectation s'élève à 120 000 000 FCFA, soit un montant inférieur au cinquième du capital (200 000 000 FCFA). Le prélèvement obligatoire d'un dixième du bénéfice représentait 34 000 000 FCFA, alors que la dotation comptabilisée n'est que de 20 000 000 FCFA, soit une insuffisance de 14 000 000 FCFA, imputée à tort au report à nouveau. Le contrôle de l'exactitude (CTR 3) est de ce fait négatif pour ce compte. Cette anomalie entraîne une sous-évaluation de la réserve légale et une surévaluation du report à nouveau.",
+            "section_ajustement_reclassement": "Nous proposons un reclassement au sein des capitaux propres d'un montant de 14 000 000 FCFA, correspondant à la dotation complémentaire à la réserve légale. Conformément à l'Acte uniforme OHADA, ce prélèvement cesse d'être obligatoire lorsque la réserve légale atteint le cinquième du capital, seuil qui n'est pas atteint après cette dotation (154 000 000 FCFA). Ce reclassement est sans incidence sur le résultat de l'exercice ni sur le total des capitaux propres.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 121 100 — Report à nouveau créditeur pour un montant de 14 000 000 FCFA, par le crédit du compte 111 100 — Réserve légale pour 14 000 000 FCFA, au 31.12.2025.",
+            "Compte débité": "121 100 — Report à nouveau créditeur",
+            "Montant débit": "14 000 000 FCFA",
+            "Compte crédité": "111 100 — Réserve légale",
+            "Montant crédit": "14 000 000 FCFA",
+            "Date": "31.12.2025"
+            }
+            ]
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-006",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "11. Autres dettes"
+            },
+            "section_intitule": "Factures de transport de janvier 2026 relatives à des prestations de décembre 2025 non rattachées à l'exercice (compte 408)",
+            "section_description": "Nous avons mis en œuvre une procédure de séparation des exercices (référence feuille de travail : G200), consistant à examiner les factures de charges parvenues et les règlements intervenus entre le 01.01.2026 et le 31.03.2026, afin de vérifier que les prestations rendues avant la clôture sont rattachées à l'exercice 2025. Cette procédure vise à s'assurer de l'exhaustivité des dettes et des charges de l'exercice, conformément au principe de rattachement des charges à l'exercice du SYSCOHADA Révisé.",
+            "section_observation": "L'examen des factures parvenues en janvier 2026 fait ressortir deux factures du transporteur de produits finis (TR-2026-0011 et TR-2026-0019), d'un montant cumulé de 12 840 000 FCFA hors taxes, relatives à des acheminements réalisés entre le 15.12.2025 et le 31.12.2025 (bons de transport joints). Ces prestations n'ont fait l'objet d'aucune charge à payer au 31.12.2025. Le contrôle de la séparation des exercices (CTR 5) est de ce fait négatif pour ce compte. Cette anomalie entraîne une sous-évaluation des charges de l'exercice et des dettes fournisseurs.",
+            "section_ajustement_reclassement": "Nous proposons un ajustement pour sous-évaluation des charges de transport et des dettes fournisseurs d'un montant de 12 840 000 FCFA hors taxes, correspondant à la comptabilisation de la charge à payer relative aux prestations de décembre 2025. Conformément au SYSCOHADA Révisé, les charges sont rattachées à l'exercice au cours duquel la prestation a été rendue.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 612 100 — Transports sur ventes pour un montant de 12 840 000 FCFA, par le crédit du compte 408 100 — Fournisseurs, factures non parvenues pour 12 840 000 FCFA, au 31.12.2025.",
+            "Compte débité": "612 100 — Transports sur ventes",
+            "Montant débit": "12 840 000 FCFA",
+            "Compte crédité": "408 100 — Fournisseurs, factures non parvenues",
+            "Montant crédit": "12 840 000 FCFA",
+            "Date": "31.12.2025"
+            }
+            ]
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Recos",
+            "Reference": "Recos revision-007",
+            "Nature": "Recommandations comptables",
+            "Norme": "ISA",
+            "Méthode": "Méthode de la régularisation des comptes par les assertions",
+            "Note rattachée": "12. Autres produits"
+            },
+            "section_intitule": "Vente de produits résiduels (coques de cacao) comptabilisée en 2025 pour un enlèvement intervenu en 2026 (compte 704)",
+            "section_description": "Nous avons mis en œuvre une procédure de séparation des exercices sur les ventes (référence feuille de travail : F300), consistant à rapprocher les factures émises entre le 15.12.2025 et le 31.12.2025 avec les bons de livraison et les bons d'enlèvement signés, afin de vérifier que le transfert des risques et avantages au client est intervenu avant la clôture. Cette procédure vise à s'assurer de la réalité des produits de l'exercice, conformément aux exigences du SYSCOHADA Révisé.",
+            "section_observation": "La facture VR-2025-0098 du 29.12.2025, d'un montant de 8 750 000 FCFA hors taxes, relative à la vente de coques de cacao, est comptabilisée au compte 704 — Ventes de produits résiduels de l'exercice 2025. Le bon d'enlèvement signé par le client (BL-2026-0003) est daté du 06.01.2026, date à laquelle les risques et avantages ont été transférés. Le contrôle de la réalité (CTR 2) est de ce fait négatif pour cette vente. Cette anomalie entraîne une surévaluation des autres produits et du résultat de l'exercice.",
+            "section_ajustement_reclassement": "Nous proposons un ajustement pour surévaluation des produits de l'exercice d'un montant de 8 750 000 FCFA hors taxes, correspondant au report de la vente sur l'exercice 2026. Conformément au SYSCOHADA Révisé, les produits sont rattachés à l'exercice au cours duquel les risques et avantages sont transférés. L'incidence éventuelle sur la TVA collectée est à examiner avec la direction financière.",
+            "section_regularisation_comptable": [
+            {
+            "Libellé": "Nous proposons le débit du compte 704 100 — Ventes de produits résiduels pour un montant de 8 750 000 FCFA, par le crédit du compte 477 100 — Produits constatés d'avance pour 8 750 000 FCFA, au 31.12.2025.",
+            "Compte débité": "704 100 — Ventes de produits résiduels",
+            "Montant débit": "8 750 000 FCFA",
+            "Compte crédité": "477 100 — Produits constatés d'avance",
+            "Montant crédit": "8 750 000 FCFA",
+            "Date": "31.12.2025"
+            }
+            ]
+            }
+            ]
+            },
+            {
+            "table 8 - FRAP détaillées": [
+            {
+            "section_entete": {
+            "Etape de mission": "Frap",
+            "Reference": "FRAP-CIC-001",
+            "Norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Méthode": "Méthode des recommandations par les constats d’audit",
+            "Note rattachée": "5. Immobilisations corporelles",
+            "Assertions": [
+            "Exhaustivité",
+            "Existence",
+            "Exactitude"
+            ]
+            },
+            "section_intitule": "Absence d'inventaire physique des immobilisations et de rapprochement périodique entre le fichier des immobilisations et la comptabilité générale",
+            "section_observation_analyse": [
+            "Les normes ISA 315 (révisée) et ISA 265 imposent à l'auditeur de communiquer à la direction les déficiences du contrôle interne identifiées. Le manuel de procédures de la société prévoit l'enregistrement de toute acquisition, mise au rebut ou cession dans le fichier des immobilisations et en comptabilité dans le mois de l'opération, ainsi qu'un inventaire physique annuel.",
+            "Dans le cadre de notre examen du processus de gestion des immobilisations, nos travaux ont consisté à rapprocher le fichier centralisé des immobilisations avec la balance générale (feuille de travail C100) et à tester l'existence d'un échantillon de vingt-cinq biens, en vérifiant spécifiquement les assertions d'exhaustivité, d'existence et d'exactitude."
+            ],
+            "section_constat": [
+            "Aucun inventaire physique des immobilisations n'a été réalisé depuis l'exercice 2022, alors que le manuel de procédures en prévoit un par an.",
+            "Le fichier centralisé des immobilisations n'est pas rapproché de la comptabilité générale (dernier rapprochement documenté : 31.12.2023) et les mises au rebut ne font l'objet d'aucune autorisation formalisée.",
+            "Ce défaut de rapprochement a permis que l'acquisition de 4 ordinateurs (facture INF-2025-102, 4 600 000 FCFA) soit recensée dans le fichier sans être enregistrée en comptabilité générale (cf. Recos revision-001).",
+            "Sur l'échantillon de vingt-cinq biens testés, trois équipements, d'une valeur d'acquisition cumulée de 9 400 000 FCFA, n'ont pu être localisés, leur incidence sur les comptes restant à apprécier après inventaire.",
+            "Déficience significative du contrôle de la fonction comptable sur l'exhaustivité et l'existence des immobilisations."
+            ],
+            "section_risques": [
+            "Risque d'omission d'acquisitions et de maintien à l'actif de biens cédés, détruits ou hors service, entraînant une mauvaise évaluation des immobilisations et des dotations aux amortissements.",
+            "Risque de détournement ou de perte de biens non détecté, en l'absence de suivi physique et d'étiquetage."
+            ],
+            "section_recommandations": {
+            "Introduction": "Afin de fiabiliser le processus de gestion des immobilisations, nous recommandons la mise en œuvre des actions suivantes :",
+            "Recommandations": [
+            {
+            "no": 1,
+            "action": "Réaliser un inventaire physique exhaustif des immobilisations avant la clôture de l'exercice 2026, contradictoire et signé par le comptable et un représentant de la direction",
+            "Responsable": "Directeur Administratif et Financier",
+            "Échéance": "31 décembre 2026"
+            },
+            {
+            "no": 2,
+            "action": "Étiqueter chaque bien d'un numéro d'identification unique reporté dans le fichier des immobilisations",
+            "Responsable": "Non renseigné",
+            "Échéance": "30 juin 2026"
+            },
+            {
+            "no": 3,
+            "action": "Formaliser un rapprochement mensuel entre le fichier des immobilisations et la balance générale, revu et signé par le Directeur Administratif et Financier",
+            "Responsable": "Non renseigné",
+            "Échéance": "dès le mois de mai 2026"
+            },
+            {
+            "no": 4,
+            "action": "Mettre en place une procédure d'autorisation préalable des mises au rebut et des cessions, avec information immédiate de la comptabilité",
+            "Responsable": "Directeur Général",
+            "Échéance": "30 juin 2026"
+            },
+            {
+            "no": 5,
+            "action": "Exiger la transmission de toute facture d'investissement à la comptabilité dans un délai de cinq jours ouvrés",
+            "Responsable": "Directeur Administratif et Financier",
+            "Échéance": "31 mai 2026"
+            }
+            ]
+            }
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Frap",
+            "Reference": "FRAP-CIC-002",
+            "Norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Méthode": "Méthode des recommandations par les constats d’audit",
+            "Note rattachée": "7. Trésorerie",
+            "Assertions": [
+            "Exhaustivité",
+            "Réalité",
+            "Séparation des exercices"
+            ]
+            },
+            "section_intitule": "Rapprochements bancaires non formalisés, réalisés avec retard et non revus par la hiérarchie",
+            "section_observation_analyse": [
+            "Les procédures de la société prévoient un rapprochement bancaire mensuel de chaque compte, revu par le Directeur Administratif et Financier, et l'apurement des éléments en suspens sous trente jours. Les normes ISA 315 (révisée) et ISA 265 imposent à l'auditeur de communiquer les déficiences identifiées.",
+            "Nos contrôles ont consisté à examiner les états de rapprochement des douze mois de l'exercice pour les quatre comptes bancaires, à vérifier leur périodicité, leur signature et l'apurement des éléments en suspens, puis à tester les encaissements des quinze derniers jours de l'exercice (feuille de travail D200), en vérifiant spécifiquement les assertions d'exhaustivité, de réalité et de séparation des exercices."
+            ],
+            "section_constat": [
+            "Les rapprochements bancaires sont établis trimestriellement et non mensuellement, avec un retard moyen de trente-cinq jours après la fin de chaque trimestre.",
+            "Les états de rapprochement ne sont ni revus ni signés par le Directeur Administratif et Financier et ne portent que la signature de leur préparateur.",
+            "Trois éléments en suspens, d'un montant cumulé de 9 830 500 FCFA (chèques émis non débités), ont une ancienneté supérieure à quatre-vingt-dix jours sans justification ni demande de régularisation auprès de la banque.",
+            "Le virement de 14 200 500 FCFA du client Distributeur Savane SARL, reçu le 29.12.2025, n'a pas été détecté avant notre intervention (cf. Recos revision-002).",
+            "Déficience du contrôle de rapprochement des comptes de trésorerie, de nature à affecter l'exhaustivité des encaissements."
+            ],
+            "section_risques": [
+            "Risque d'erreurs et d'omissions non détectées dans l'enregistrement des mouvements bancaires.",
+            "Risque de détournement de fonds ou de fraude par encaissement non comptabilisé ou par paiement irrégulier.",
+            "Risque de présentation d'une trésorerie et de créances clients erronées dans les états financiers."
+            ],
+            "section_recommandations": {
+            "Introduction": "Afin de sécuriser le suivi de la trésorerie, nous recommandons la mise en œuvre des actions suivantes :",
+            "Recommandations": [
+            {
+            "no": 1,
+            "action": "Établir un rapprochement bancaire mensuel de chaque compte, dans les dix jours suivant la réception du relevé",
+            "Responsable": "chef comptable",
+            "Échéance": "dès le mois de mai 2026"
+            },
+            {
+            "no": 2,
+            "action": "Faire valider chaque état de rapprochement par le Directeur Administratif et Financier, avec signature et date",
+            "Responsable": "Non renseigné",
+            "Échéance": "dès le mois de mai 2026"
+            },
+            {
+            "no": 3,
+            "action": "Justifier et apurer tout élément en suspens de plus de trente jours, avec escalade à la direction au-delà de quatre-vingt-dix jours",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 4,
+            "action": "Séparer les fonctions d'encaissement, de comptabilisation, de rapprochement et d'accès aux ordres de virement",
+            "Responsable": "Directeur Général",
+            "Échéance": "30 juin 2026"
+            },
+            {
+            "no": 5,
+            "action": "Régulariser sans délai l'écriture relative au virement du 29.12.2025 (cf. Recos revision-002)",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            ]
+            }
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Frap",
+            "Reference": "FRAP-CIC-005",
+            "Norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Méthode": "Méthode des recommandations par les constats d’audit",
+            "Note rattachée": "10. Dettes à long terme",
+            "Assertions": [
+            "Exhaustivité",
+            "Évaluation"
+            ]
+            },
+            "section_intitule": "Tableaux d'amortissement des emprunts non rapprochés de la comptabilité et absence de suivi des engagements bancaires",
+            "section_observation_analyse": [
+            "Les contrats de crédit de la société prévoient le respect d'échéances de remboursement et d'engagements contractuels (ratios de couverture, délais de communication des états financiers). Les normes ISA 315 (révisée) et ISA 265 imposent à l'auditeur d'évaluer les contrôles relatifs au suivi de la dette financière et de communiquer les déficiences identifiées.",
+            "Dans le cadre de l'évaluation du processus de financement, nos contrôles ont consisté à rapprocher les tableaux d'amortissement des emprunts avec les soldes des comptes de la classe 16, à recalculer les intérêts courus à la clôture, à examiner les contrats de crédit et à vérifier le suivi des engagements contractuels (feuille de travail K100), en vérifiant spécifiquement les assertions d'exhaustivité et d'évaluation des dettes financières."
+            ],
+            "section_constat": [
+            "Les tableaux d'amortissement des emprunts bancaires ne sont pas rapprochés des soldes du compte 162 — Emprunts auprès des établissements de crédit et des intérêts courus à la clôture.",
+            "Aucun responsable n'est désigné pour suivre les échéances et les engagements contractuels des contrats de crédit.",
+            "Le calcul des intérêts courus à la clôture est réalisé de manière approximative, sans pièce justificative ni revue par le Directeur Administratif et Financier.",
+            "La société ne dispose pas d'un échéancier consolidé de la dette ni d'un tableau de bord des ratios exigés par les prêteurs.",
+            "La part des emprunts remboursable à moins d'un an n'est pas identifiée dans le dossier de clôture.",
+            "Déficience du contrôle sur le suivi et l'évaluation des dettes financières."
+            ],
+            "section_risques": [
+            "Risque d'omission ou d'erreur dans l'évaluation des dettes financières et des charges d'intérêts de l'exercice.",
+            "Risque de non-respect d'engagements contractuels pouvant entraîner l'exigibilité anticipée des concours.",
+            "Risque de présentation inexacte des dettes à court et à long terme dans les états financiers.",
+            "Risque de dégradation de la relation avec les établissements financiers."
+            ],
+            "section_recommandations": {
+            "Introduction": "Afin de sécuriser le suivi de la dette financière, nous recommandons la mise en œuvre des actions suivantes :",
+            "Recommandations": [
+            {
+            "no": 1,
+            "action": "Établir un échéancier consolidé de la dette et le rapprocher chaque trimestre des soldes comptables, y compris les intérêts courus",
+            "Responsable": "chef comptable",
+            "Échéance": "30 juin 2026"
+            },
+            {
+            "no": 2,
+            "action": "Désigner un responsable du suivi des engagements contractuels et formaliser un tableau de bord des ratios et des échéances de communication",
+            "Responsable": "Directeur Administratif et Financier",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 3,
+            "action": "Faire valider par le Directeur Administratif et Financier le calcul des intérêts courus et de la part à moins d'un an à chaque clôture.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 4,
+            "action": "Archiver dans le dossier de clôture les tableaux d'amortissement et les confirmations bancaires.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 5,
+            "action": "Présenter chaque semestre à la direction générale la situation de la dette et le respect des engagements contractuels.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            ]
+            }
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Frap",
+            "Reference": "FRAP-CIC-003",
+            "Norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Méthode": "Méthode des recommandations par les constats d’audit",
+            "Note rattachée": "11. Autres dettes",
+            "Assertions": [
+            "Exhaustivité",
+            "Exactitude",
+            "Séparation des exercices"
+            ]
+            },
+            "section_intitule": "Absence de rapprochement à trois points (commande, réception, facture) et de contrôle de rattachement avant la comptabilisation des factures fournisseurs",
+            "section_observation_analyse": [
+            "Les procédures d'achat de la société prévoient qu'une facture fournisseur ne soit comptabilisée et réglée qu'après rapprochement de la commande, du bon de réception et de la facture, et qu'un recensement des charges à payer soit réalisé à chaque clôture. Les normes ISA 315 (révisée) et ISA 265 imposent à l'auditeur de communiquer les déficiences identifiées.",
+            "Nos contrôles ont consisté à suivre un échantillon de quarante factures depuis la commande jusqu'au règlement, à examiner les factures et règlements postérieurs à la clôture jusqu'au 31.03.2026 (feuille de travail G200) et à revoir les paramètres de validation du logiciel comptable, en vérifiant spécifiquement les assertions d'exhaustivité, d'exactitude et de séparation des exercices."
+            ],
+            "section_constat": [
+            "Les factures fournisseurs sont comptabilisées à réception sur la seule base de la facture et du visa du demandeur, sans rapprochement systématique avec le bon de commande et le bon de réception.",
+            "Sur l'échantillon testé, onze factures sur quarante ne comportent pas de bon de réception et six ne portent pas de référence de commande.",
+            "Le logiciel comptable permet la validation d'une facture et son règlement sans bon de réception rattaché.",
+            "Aucune procédure de recensement des charges à payer n'est mise en œuvre à la clôture, ce qui explique l'omission des factures de transport de janvier 2026 relatives à décembre 2025, d'un montant de 12 840 000 FCFA hors taxes (cf. Recos revision-006).",
+            "Le comptable fournisseurs, qui saisit les factures, prépare également les propositions de règlement.",
+            "Déficience significative du contrôle sur l'exhaustivité des dettes et sur l'exactitude des achats comptabilisés."
+            ],
+            "section_risques": [
+            "Risque de comptabilisation de factures fictives, non conformes ou en double, et de règlements indus.",
+            "Risque d'omission de charges et de dettes à la clôture, entraînant une surévaluation du résultat.",
+            "Risque de paiement de prestations non reçues ou non conformes à la commande."
+            ],
+            "section_recommandations": {
+            "Introduction": "Afin de fiabiliser le processus d'enregistrement des dettes fournisseurs, nous recommandons la mise en œuvre des actions suivantes :",
+            "Recommandations": [
+            {
+            "no": 1,
+            "action": "Instaurer un rapprochement à trois points obligatoire (commande, réception, facture) avant toute comptabilisation et tout règlement",
+            "Responsable": "Directeur Administratif et Financier",
+            "Échéance": "30 juin 2026"
+            },
+            {
+            "no": 2,
+            "action": "Paramétrer dans le logiciel comptable un blocage de la validation des factures dépourvues de bon de réception",
+            "Responsable": "responsable informatique",
+            "Échéance": "31 juillet 2026"
+            },
+            {
+            "no": 3,
+            "action": "Formaliser une procédure de clôture prévoyant le recensement des charges à payer sur la base des bons de réception et de transport non facturés, signée par le Directeur Administratif et Financier.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 4,
+            "action": "Examiner systématiquement les factures parvenues jusqu'à la date d'arrêté des comptes.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 5,
+            "action": "Séparer les fonctions de saisie des factures et de préparation des règlements.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 6,
+            "action": "Mettre en place un tableau de bord mensuel des factures sans bon de réception, suivi par la direction.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            ]
+            }
+            },
+            {
+            "section_entete": {
+            "Etape de mission": "Frap",
+            "Reference": "FRAP-CIC-004",
+            "Norme": "ISA 265 — Communication des déficiences du contrôle interne",
+            "Méthode": "Méthode des recommandations par les constats d’audit",
+            "Note rattachée": "14. Charges du personnel",
+            "Assertions": [
+            "Réalité",
+            "Exactitude"
+            ]
+            },
+            "section_intitule": "Défaut de séparation des tâches dans le processus de paie et absence de rapprochement entre la paie et la comptabilité",
+            "section_observation_analyse": [
+            "Le manuel de procédures de la société prévoit que la création et la modification des fiches des salariés soient autorisées par la Direction des Ressources Humaines et que l'état de paie soit validé de manière indépendante avant le virement. Les normes ISA 315 (révisée) et ISA 265 imposent à l'auditeur de communiquer les déficiences identifiées.",
+            "Nos contrôles ont consisté à examiner les droits d'accès au logiciel de paie, à suivre vingt-cinq bulletins de salaire de la création du salarié au virement, à analyser les modifications de coordonnées bancaires et à rapprocher la masse salariale du journal de paie avec la classe 66, en vérifiant spécifiquement les assertions de réalité et d'exactitude."
+            ],
+            "section_constat": [
+            "Le gestionnaire de paie dispose de l'ensemble des droits dans le logiciel : il crée et modifie les fiches des salariés, saisit les éléments variables et valide l'état de paie avant la transmission du fichier de virement.",
+            "Aucune revue indépendante des variations de paie d'un mois sur l'autre n'est réalisée.",
+            "Sur douze modifications de coordonnées bancaires analysées, trois ne sont appuyées d'aucune demande écrite du salarié.",
+            "Aucun rapprochement mensuel n'est réalisé entre le journal de paie, les déclarations sociales et la comptabilité générale.",
+            "Déficience significative du contrôle sur la réalité et l'exactitude des charges de personnel."
+            ],
+            "section_risques": [
+            "Risque de création de salariés fictifs et de détournement de fonds par modification non autorisée de rémunérations ou de coordonnées bancaires.",
+            "Risque d'erreurs de calcul des cotisations sociales et de redressement par les organismes sociaux.",
+            "Risque d'écarts entre la masse salariale et les charges de personnel comptabilisées dans les états financiers."
+            ],
+            "section_recommandations": {
+            "Introduction": "Afin de sécuriser le processus de paie, nous recommandons la mise en œuvre des actions suivantes :",
+            "Recommandations": [
+            {
+            "no": 1,
+            "action": "Séparer les droits de création et de modification des fiches salariés de ceux de validation de la paie, la validation étant confiée au Directeur des Ressources Humaines",
+            "Responsable": "Non renseigné",
+            "Échéance": "30 juin 2026"
+            },
+            {
+            "no": 2,
+            "action": "Exiger une demande écrite et signée du salarié pour toute modification de coordonnées bancaires, avec contre-appel de vérification.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 3,
+            "action": "Instituer une revue mensuelle des variations de paie, avec justification des écarts supérieurs à 5 %.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 4,
+            "action": "Formaliser un rapprochement mensuel entre le journal de paie, les déclarations sociales et la comptabilité générale",
+            "Responsable": "chef comptable",
+            "Échéance": "Non renseignée"
+            },
+            {
+            "no": 5,
+            "action": "Confronter chaque semestre la liste des salariés actifs aux effectifs réels et aux coordonnées bancaires.",
+            "Responsable": "Non renseigné",
+            "Échéance": "Non renseignée"
+            }
+            ]
+            }
+            }
+            ]
+            },
+            {
+            "table 9 - Visas et signature": {
+            "Cabinet": "KALAO Audit & Conseil",
+            "Signataire": "Aminata YAPO-KALAO",
+            "Qualité": "Commissaire aux comptes associée",
+            "Lieu et date": "Abidjan, le 24 avril 2026"
+            }
+            }
+            ]
+            },
+            "[Command_json_schema]": "[Command] = /Table rapport_cac\n[Command Manuel] = Étape mission\n[Processus] = Audit des états financiers annuels (exercice clos le 31 décembre 2025)\n[Etape de mission] = Rapport CAC\n[Nature de [Etape de mission]] = [Rapport CAC]\n[Style de [Etape de mission]] = [Recos], [Frap]\n[Etape précédente] = Rapport provisoire\n[Document etape sequentiel] = 1.Recos, 2.Frap, 3.Synthèse, 4.Rapport CAC\n[Modélisation design] = [Constat], [Évaluation du constat], [Plan d’action]\n[Modele] = no, Reference, Intitule, Nature, Note rattachée, Compte concerné, Assertions, Impact chiffré, Nombre d’actions, Responsable, Échéance\n[Pièces jointes] = Rapport_CAC_Ivoire_Choco_exemple.docx\n[Regles_modelisation_rendu] = Page 1: Couverture isolée puis saut de page; Page 2: Reference, Statut, Date d'émission + Rapport de l'auditeur indépendant; Page 3: États financiers annuels; Pages suivantes: Notes aux états financiers avec leurs constats rattachés (Recos et Frap) rendus hors tableau englobant; Table 6 - Synthèse obligatoirement en tableau structuré; Dernière page: Visas et signature; Zéro page blanche."
+            }
+            ]
+            
+    - k
+- J
